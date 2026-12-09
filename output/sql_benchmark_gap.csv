@@ -1,0 +1,15 @@
+dimension,category,unweighted_share,weighted_share,benchmark_share,weighted_gap_pp
+age_bracket,18-24,0.25,0.1287,0.1287,0.0
+age_bracket,25-34,0.181306,0.22405,0.22405,0.0
+age_bracket,35-44,0.177928,0.1945,0.1945,-0.0
+age_bracket,45-54,0.140766,0.17445,0.17445,-0.0
+age_bracket,55-64,0.117117,0.11915,0.11915,-0.0
+age_bracket,65+,0.132883,0.15915,0.15915,-0.0
+gender,F,0.502252,0.48895,0.48895,0.0
+gender,M,0.47973,0.49095,0.49095,-0.0
+gender,Other,0.018018,0.0201,0.0201,0.0
+region,Delhi,0.209459,0.12245,0.12245,0.0
+region,Karnataka,0.22973,0.25015,0.25015,0.0
+region,Kerala,0.170045,0.16915,0.16915,0.0
+region,Maharashtra,0.237613,0.27615,0.27615,0.0
+region,Tamil Nadu,0.153153,0.1821,0.1821,0.0

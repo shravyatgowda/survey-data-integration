@@ -1,0 +1,15 @@
+dimension,category,share
+age_bracket,25-34,0.22405
+age_bracket,35-44,0.1945
+age_bracket,45-54,0.17445
+age_bracket,65+,0.15915
+age_bracket,18-24,0.1287
+age_bracket,55-64,0.11915
+region,Maharashtra,0.27615
+region,Karnataka,0.25015
+region,Tamil Nadu,0.1821
+region,Kerala,0.16915
+region,Delhi,0.12245
+gender,M,0.49095
+gender,F,0.48895
+gender,Other,0.0201

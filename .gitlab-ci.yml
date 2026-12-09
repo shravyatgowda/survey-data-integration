@@ -1,0 +1,9 @@
+# Equivalent pipeline for GitLab CI (the GitHub Actions workflow is in .github/workflows).
+image: python:3.11
+stages: [test]
+test:
+  stage: test
+  script:
+    - pip install -r requirements.txt
+    - python -m pytest -q
+    - PYTHONPATH=src python -m survey_integration.pipeline > /dev/null

@@ -1,0 +1,8 @@
+check_name,value,max_allowed,description,status
+duplicate_respondent_ids,0.0,0.0,no respondent linked twice,pass
+duplicate_record_ids,0.0,0.0,no telemetry record linked twice,pass
+pct_rows_missing_weighting_keys,0.0,0.0,all weighting keys present,pass
+abs_diff_weight_sum_vs_row_count,0.0,1e-06,weights sum to the sample size,pass
+max_weight_to_mean_ratio,1.6243,5.0,no extreme weights,pass
+min_weight,0.277376,,,info
+max_abs_weighted_gap_pp,0.0,0.5,weighted shares match benchmarks,pass

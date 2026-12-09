@@ -1,0 +1,1801 @@
+record_id,age,region_name,gender,income_tier,weekly_hours_measured,household_size,primary_device,tenure_months
+B0000,29,Tamil Nadu ,Female,3,11.0,1,mobile,12
+B0001,42,Karnataka,Male,1,14.7,5,laptop,8
+B0002,25,Maharshtra,M,3,40.6,3,mobile,92
+B0003,29,Karnataka,Male,2,9.8,2,mobile,27
+B0004,26,Karnataka ,F,3,14.4,3,mobile,12
+B0005,47,Kerala ,Male,3,4.6,5,mobile,67
+B0006,47,Maharashtra,Male,2,8.8,1,tv,77
+B0007,40,Kerala,M,2,14.0,2,tv,9
+B0008,20,kerala,M,3,11.4,4,mobile,1
+B0009,42,Delhi,F,2,8.8,6,tv,29
+B0010,50,Delhi,F,3,11.0,2,mobile,46
+B0011,63,Karnataka,Male,1,5.0,2,tv,34
+B0012,62,karnataka,M,2,10.9,4,laptop,53
+B0013,32,Delhi,M,1,15.6,5,mobile,30
+B0014,67,Tamil Nadu,Female,3,7.1,2,laptop,79
+B0015,21,Maharashtra,Male,2,31.4,2,mobile,25
+B0016,43,Karnataka,Male,2,9.4,5,tablet,32
+B0017,39,Kerala,F,2,8.4,4,laptop,64
+B0018,26,Kerala,Female,2,17.8,5,laptop,17
+B0019,18,maharashtra,M,2,10.8,4,mobile,87
+B0020,44,Kerala,Female,3,16.8,2,tv,87
+B0021,28,Karntaka,F,1,31.5,3,mobile,57
+B0022,35,Maharashtra,Female,1,15.1,2,mobile,24
+B0023,23,Delhi,Male,1,36.8,4,tv,40
+B0024,30,Maharashtra,Female,1,8.5,2,laptop,21
+B0025,41,Maharashtra,Male,1,11.0,3,mobile,86
+B0026,74,Karnataka,F,2,8.8,2,laptop,13
+B0027,69,Karnataka,F,2,13.1,6,tv,60
+B0028,33,Kerala,Female,1,14.7,3,laptop,89
+B0029,42,Kerala,M,2,6.8,2,mobile,23
+B0030,62,Kerala,Female,1,2.8,1,laptop,35
+B0031,35,Kerala,F,1,18.1,1,tv,89
+B0032,21,Maharashtra,Other,1,11.2,2,laptop,89
+B0033,52,Maharashtra,Male,3,13.5,2,mobile,22
+B0034,52,Kerala,M,3,15.2,1,laptop,46
+B0035,66,Karnataka,Male,1,7.9,2,tv,87
+B0036,50,Maharashtra,F,3,10.0,5,mobile,5
+B0037,22,Maharashtra,M,3,15.3,2,tablet,45
+B0038,40,Karnataka,Male,1,21.8,3,tv,70
+B0039,21,Delhi,Female,1,17.0,3,mobile,60
+B0040,60,Maharashtra,Male,2,5.0,3,mobile,29
+B0041,24,Tamil Nadu,F,1,37.5,3,mobile,15
+B0042,44,Karnaaka,F,2,10.8,5,laptop,80
+B0043,24,Maharashtra,Male,3,18.5,4,mobile,93
+B0044,53,Maharashtra,Male,2,18.3,5,mobile,88
+B0045,72,Tamil Nadu,M,2,3.7,5,laptop,40
+B0046,34,maharashtra,Female,3,2.2,2,mobile,95
+B0047,75,Delhi,Female,1,10.2,3,mobile,82
+B0048,38,Karnatka,F,2,19.5,4,laptop,60
+B0049,46,Maharashtra ,M,1,6.8,6,tv,41
+B0050,26,Delhi,Male,1,30.9,5,laptop,35
+B0051,21,Karnataka,Female,2,10.6,2,mobile,60
+B0052,28,delhi,M,3,16.5,4,mobile,7
+B0053,49,Maharashtra,Female,2,22.5,3,mobile,77
+B0054,40,maharashtra,F,3,8.4,3,mobile,61
+B0055,54,Delhi,M,2,8.7,2,tablet,89
+B0056,60,Tamil Nadu,F,2,8.7,5,laptop,66
+B0057,30,Karnataka,Male,1,15.8,6,mobile,85
+B0058,45,Tamil Nadu,Female,1,3.5,3,laptop,24
+B0059,46,Karnataka,Female,2,5.4,3,mobile,33
+B0060,57,Maharashtra,F,2,4.5,2,mobile,52
+B0061,67,Kanataka,Female,2,14.0,2,tablet,33
+B0062,32,Kerala,F,2,8.7,5,mobile,69
+B0063,78,Kerala,Female,1,2.8,3,tv,3
+B0064,51,Karnataka ,F,2,15.5,3,mobile,12
+B0065,42,Maharashtra,M,3,22.4,5,mobile,95
+B0066,43,Delhi,M,1,13.5,1,mobile,9
+B0067,46,Karnataka,M,2,5.1,4,tv,22
+B0068,32,Karnataka,Female,1,9.0,5,mobile,25
+B0069,48,Maharashtra,Male,2,5.2,3,mobile,46
+B0070,23,Kerala,F,1,16.2,2,mobile,74
+B0071,23,Karnataka,Male,2,12.9,5,mobile,59
+B0072,46,Karnataka,F,2,8.5,4,tablet,60
+B0073,27,Maharashtra,Female,2,24.5,1,mobile,41
+B0074,43,Tamil Nadu,Other,3,1.6,2,tv,35
+B0075,41,Delhi,Other,2,28.0,5,tv,37
+B0076,68,Karnataka,M,2,8.0,3,tv,66
+B0077,33,Kerala,M,2,22.3,2,mobile,65
+B0078,27,Kerala ,Female,1,9.9,4,mobile,21
+B0079,46,Kerala,Female,2,12.4,4,tv,13
+B0080,72,Maharashtra,Male,2,14.6,2,mobile,22
+B0081,37,Maharashtra,F,1,5.7,2,laptop,39
+B0082,18,Delhi,Male,3,17.3,5,laptop,23
+B0083,50,Maharashtra,F,2,12.5,1,mobile,64
+B0084,23,Maharashtra,Male,3,12.4,1,mobile,87
+B0085,49,Maharashtra,Male,1,11.5,2,mobile,74
+B0086,22,Maharashtra,F,2,21.4,4,mobile,91
+B0087,20,Karnataka,Male,2,3.9,4,laptop,90
+B0088,61,Kerala,Male,1,5.8,5,laptop,93
+B0089,68,Karnataka,Female,2,7.4,4,laptop,94
+B0090,40,Karnataka,Female,1,11.2,4,tv,58
+B0091,33,Kerala,Male,1,9.3,3,mobile,89
+B0092,27,Maharashtra,F,2,19.8,3,mobile,32
+B0093,34,Maharashtra,F,1,16.9,1,mobile,27
+B0094,52,Maharashtra,F,2,14.0,4,laptop,72
+B0095,47,Deli,Male,2,11.7,5,laptop,60
+B0096,68,Maharashtra,Female,3,16.5,2,tv,91
+B0097,65,Kerala,M,2,6.3,2,laptop,76
+B0098,36,kerala,Female,3,7.6,2,tv,81
+B0099,40,Tamil Nadu,F,3,4.6,2,mobile,22
+B0100,25,Tamil Nadu,Female,1,12.5,2,mobile,27
+B0101,51,TamilNadu,M,3,6.1,3,mobile,17
+B0102,24,Kerala,Male,3,17.7,3,tv,90
+B0103,60,Maharashtra,Male,2,11.8,2,laptop,55
+B0104,37,Delhi,F,1,12.7,2,tv,92
+B0105,31,Tamil Nadu,Female,2,28.9,4,mobile,69
+B0106,58,TamilNadu,Female,1,7.0,2,mobile,91
+B0107,32,Kerala ,M,2,12.4,4,mobile,42
+B0108,70,Tamil Nadu,Female,3,2.9,2,mobile,45
+B0109,49,Delhi,Other,2,20.9,4,mobile,41
+B0110,40,Karnataka,Male,3,14.4,2,tablet,48
+B0111,35,Kerala,Female,1,3.8,2,laptop,9
+B0112,53,Karnataka,F,3,12.9,4,tv,90
+B0113,22,Karnataka,M,3,27.2,3,laptop,12
+B0114,64,Delhi,F,1,4.2,6,tablet,29
+B0115,45,Delhi ,Male,2,17.7,4,laptop,68
+B0116,53,Tamil Nadu,Male,3,8.1,3,mobile,18
+B0117,32,Kerala,Female,1,18.7,4,tv,89
+B0118,35,kerala,Female,2,13.7,3,laptop,42
+B0119,19,Karnataka,M,2,26.1,5,mobile,27
+B0120,28,Tamil Nadu,Female,2,9.1,3,tv,67
+B0121,24,Maharashtra,F,3,20.8,1,tv,3
+B0122,26,Karnataka,Male,3,8.2,3,laptop,74
+B0123,72,Maharashtra,F,2,6.4,3,mobile,43
+B0124,65,Delhi,Female,2,10.6,1,tv,71
+B0125,56,Maharashtra,Female,2,2.9,1,tv,16
+B0126,57,Tamil Nadu,M,1,3.3,4,tv,79
+B0127,34,maharashtra,M,3,23.6,2,mobile,32
+B0128,48,Delhi ,Female,3,5.4,2,tv,59
+B0129,56,Tamil Nadu,Female,1,3.1,2,mobile,51
+B0130,73,Delhi,Female,3,5.4,3,tv,22
+B0131,55,Kerala,M,2,7.7,4,tv,39
+B0132,19,Karntaka,Other,2,16.1,2,tablet,10
+B0133,53,Delhi,Female,1,19.4,4,tv,75
+B0134,59,Karnataka ,Female,2,6.4,4,mobile,42
+B0135,22,Maharashtra,Female,1,18.4,3,mobile,43
+B0136,18,Kerala,Male,1,7.1,3,mobile,13
+B0137,36,Tamil Nadu,Male,1,7.9,1,tv,71
+B0138,44,Karnataka,Female,2,23.4,1,tv,18
+B0139,21,Karnataka,F,2,18.3,6,tv,84
+B0140,28,Maharashtra,Male,1,17.6,5,mobile,34
+B0141,77,maharashtra,Female,2,10.4,3,mobile,84
+B0142,70,Tamil Nadu,Female,2,7.7,2,tablet,56
+B0143,77,Karnataka,Male,3,2.4,3,mobile,75
+B0144,76,Karnataka,Male,2,7.3,4,tv,33
+B0145,36,Maarashtra,F,1,10.2,5,mobile,21
+B0146,29,kerala,F,3,24.7,2,laptop,34
+B0147,34,Kerala,M,2,4.5,6,mobile,83
+B0148,76,Tamil Nadu ,Male,1,6.0,3,tablet,87
+B0149,32,Delhi,Female,3,13.4,2,tv,71
+B0150,28,maharashtra,Male,2,19.4,3,tv,92
+B0151,37,Tamil Nadu,Female,3,28.0,4,mobile,47
+B0152,27,Maharashra,M,1,20.7,3,tv,84
+B0153,38,Tamil Nadu,Female,2,3.5,4,mobile,91
+B0154,63,Karnataka,F,2,8.7,5,mobile,16
+B0155,28,Maharashtra,Male,2,32.4,1,mobile,13
+B0156,45,Tamil Nadu,Male,1,3.6,1,tablet,71
+B0157,55,Karnataka,M,1,6.2,3,tv,93
+B0158,40,Kerala,Male,2,19.2,5,tablet,66
+B0159,39,maharashtra,Male,3,10.6,3,mobile,16
+B0160,47,delhi,F,3,14.5,4,tv,55
+B0161,27,Tamil Nadu,Female,1,23.8,2,mobile,79
+B0162,30,Maharashtra,M,2,16.6,4,laptop,27
+B0163,53,Tamil Nadu,Male,2,13.8,2,laptop,60
+B0164,19,karnataka,Female,2,15.0,4,tv,96
+B0165,47,Maharashra,Male,1,6.0,5,tablet,24
+B0166,39,karnataka,Male,1,14.6,3,laptop,81
+B0167,28,delhi,Female,1,11.7,4,laptop,39
+B0168,70,Tamil Nadu,Male,1,4.3,6,tv,69
+B0169,72,Karnataka,F,2,6.2,3,tv,60
+B0170,20,Delhi ,F,2,12.4,4,tv,52
+B0171,30,Tamil Nadu,Female,1,11.1,2,mobile,14
+B0172,34,Maharashtra,Male,3,17.4,4,mobile,15
+B0173,31,Delhi,F,2,10.5,2,tv,67
+B0174,40,maharashtra,F,1,11.9,2,laptop,84
+B0175,69,Karnataka,M,1,7.8,4,tv,13
+B0176,35,Kerala,M,2,12.6,4,mobile,8
+B0177,75,Tamil Nadu,F,2,6.1,4,mobile,45
+B0178,18,Delhi,Female,2,8.6,3,mobile,93
+B0179,59,Delhi,M,2,21.1,5,mobile,88
+B0180,49,Karnataka,Male,3,17.9,2,laptop,46
+B0181,21,tamil nadu,Male,2,34.7,3,tv,22
+B0182,52,tamil nadu,Female,1,19.7,3,tv,66
+B0183,32,Maharshtra,F,2,16.0,5,mobile,29
+B0184,36,Delhi,F,2,6.3,2,mobile,66
+B0185,65,maharashtra,F,2,5.8,5,tv,76
+B0186,18,Karnataka,F,3,26.5,2,laptop,14
+B0187,24,Maharashtra,Male,3,24.9,3,tv,78
+B0188,32,Karnataka,Male,1,10.9,4,tv,24
+B0189,18,Tamil Nadu,Male,1,19.0,4,mobile,21
+B0190,53,Maharashtra,Female,1,6.9,5,laptop,18
+B0191,30,Maharashtra,F,2,11.3,3,laptop,56
+B0192,38,Karnataka,F,3,12.6,3,tv,47
+B0193,20,Maharashtra,Female,2,20.5,1,mobile,72
+B0194,33,Kerala,M,1,5.1,3,mobile,90
+B0195,38,Tamil Nadu,Male,2,6.2,2,laptop,42
+B0196,27,Tamil Nadu ,Male,3,9.7,4,tv,60
+B0197,48,Karnataka,Male,3,8.9,3,tv,52
+B0198,24,Keala,M,1,17.8,3,mobile,54
+B0199,19,Karnataka ,F,2,39.2,1,laptop,51
+B0200,34,Karnataka,Female,2,6.0,2,mobile,23
+B0201,60,Maharashtra,M,2,5.2,2,laptop,2
+B0202,47,Delhi,Female,1,16.1,5,mobile,95
+B0203,59,Delhi,M,2,4.0,4,tv,80
+B0204,25,Karnataka,Male,3,17.3,1,tv,70
+B0205,45,Kerala,Male,2,13.1,2,laptop,40
+B0206,35,Maharashtra,Male,1,18.4,3,tv,21
+B0207,24,Kerala,Male,1,9.3,3,mobile,68
+B0208,18,karnataka,M,2,15.0,2,mobile,15
+B0209,23,Karnataka,Male,1,20.6,4,mobile,74
+B0210,70,Karnataka,Male,3,5.5,4,mobile,34
+B0211,36,Tamil Nadu,M,1,21.9,3,mobile,94
+B0212,32,Tamil Nadu ,Male,2,10.8,3,mobile,78
+B0213,26,Delhi,Male,2,5.7,1,mobile,39
+B0214,41,Maharashtra,Male,1,2.8,2,mobile,46
+B0215,63,Delhi,M,1,3.7,2,tv,8
+B0216,61,Maharashtra,Female,2,8.0,6,mobile,87
+B0217,37,Karnataka,F,1,15.4,2,tv,34
+B0218,59,Delhi,F,2,10.9,5,mobile,61
+B0219,39,delhi,Male,3,10.6,2,mobile,3
+B0220,59,Maharashtra,Female,1,6.5,2,mobile,79
+B0221,53,Maharashtra,Female,1,14.7,6,tv,72
+B0222,41,tamil nadu,M,1,17.7,3,mobile,36
+B0223,18,Kerala,Male,2,10.1,1,tv,44
+B0224,19,Tamil Nadu,F,2,17.7,2,tv,40
+B0225,22,karnataka,M,2,9.6,4,tv,68
+B0226,45,Maharashtra,Female,3,6.6,6,tv,45
+B0227,52,Maharashtra,M,1,8.8,5,tv,30
+B0228,18,Kerala,F,3,14.6,2,mobile,15
+B0229,69,Karnataka,F,1,12.7,1,mobile,43
+B0230,60,Delhi,M,1,11.4,6,tv,46
+B0231,25,Karnataka,M,2,16.4,3,tv,90
+B0232,69,Maharashtra,Female,2,6.7,2,tv,58
+B0233,18,Kerala,M,2,13.6,3,mobile,59
+B0234,23,tamil nadu,M,1,18.4,4,mobile,80
+B0235,25,Maharashtra,Female,2,15.7,1,tablet,18
+B0236,63,Tamil Nadu,F,1,7.4,5,laptop,25
+B0237,62,Delhi,Female,2,5.6,2,tablet,89
+B0238,22,Karnataka,M,1,14.4,1,tv,45
+B0239,24,Maharashtra,Female,2,8.8,3,mobile,10
+B0240,27,Karnataka,Male,3,19.7,2,tv,23
+B0241,30,Tamil Nadu,M,1,17.5,4,laptop,22
+B0242,19,Karnataka,Female,2,21.1,5,mobile,14
+B0243,20,Kerala,Male,1,15.9,3,mobile,42
+B0244,58,kerala,Male,1,13.3,1,tv,26
+B0245,28,maharashtra,M,1,16.6,2,tv,24
+B0246,27,Maharashra,F,3,12.3,2,mobile,10
+B0247,37,kerala,Female,2,14.5,3,mobile,80
+B0248,40,Tamil Nadu,Male,3,17.1,3,laptop,55
+B0249,48,Delhi,Female,1,5.4,4,mobile,2
+B0250,25,Kanataka,Female,2,23.0,4,mobile,15
+B0251,23,Maharashtra,F,2,28.3,2,tv,13
+B0252,51,Delhi,F,1,9.7,4,mobile,15
+B0253,60,Maharashtra ,Female,1,15.1,6,mobile,10
+B0254,21,Maharashtra ,F,2,22.4,4,tv,29
+B0255,59,Kerala,Female,2,5.9,3,laptop,55
+B0256,36,karnataka,F,3,5.2,2,mobile,74
+B0257,56,Karnataka,M,1,7.0,2,tv,1
+B0258,27,Maharashtra,F,2,20.6,4,laptop,12
+B0259,39,Maharashtra,M,2,7.7,4,tv,91
+B0260,28,Karnataka ,M,1,10.3,3,mobile,33
+B0261,29,Maharashtra,M,1,17.8,1,tv,14
+B0262,32,Maharashtra,M,1,4.3,5,mobile,55
+B0263,32,Kerala ,Male,3,10.4,4,tv,58
+B0264,27,Mahaashtra,Male,3,10.3,4,tablet,90
+B0265,22,Kerala,Male,2,9.8,6,mobile,19
+B0266,18,Maharashtra,M,3,17.5,1,mobile,2
+B0267,79,maharashtra,Male,2,5.6,3,mobile,41
+B0268,31,Karnataka,M,2,2.7,5,tv,39
+B0269,51,tamil nadu,M,2,7.5,3,mobile,21
+B0270,27,Karnataka,Female,2,2.6,4,laptop,6
+B0271,56,Maharastra,F,1,7.4,2,laptop,47
+B0272,64,Kerala,F,1,2.4,3,mobile,34
+B0273,48,Tamil Nadu,Male,1,18.7,1,tv,56
+B0274,26,Kerala,Female,1,14.9,5,mobile,29
+B0275,54,delhi,Female,3,15.3,2,tv,57
+B0276,23,Kerala,Male,3,3.9,3,mobile,64
+B0277,64,Delhi,M,2,18.5,1,mobile,94
+B0278,29,Delhi,Male,1,12.4,3,mobile,25
+B0279,51,Maharashtra,M,1,9.1,1,tv,75
+B0280,22,tamil nadu,M,1,24.1,1,tv,51
+B0281,35,maharashtra,Female,3,6.3,2,tv,45
+B0282,41,Maharashtra,Female,2,10.7,1,mobile,52
+B0283,65,Karnataka,Male,1,10.1,3,tv,29
+B0284,39,Karnataka,F,1,10.7,5,mobile,14
+B0285,23,Delhi,Female,2,31.5,2,mobile,29
+B0286,30,tamil nadu,F,1,22.4,1,mobile,55
+B0287,42,Maharashtra,Male,2,3.2,2,mobile,12
+B0288,74,Tamil Nadu,F,1,5.8,1,tablet,66
+B0289,72,Maharashtra,F,2,7.3,2,mobile,94
+B0290,29,tamil nadu,M,3,13.9,1,tv,33
+B0291,26,Karnataka,Male,1,16.2,4,tv,96
+B0292,26,Kerala,M,3,14.3,1,mobile,5
+B0293,24,Kerala,Female,1,18.0,4,mobile,31
+B0294,18,Delhi,Female,1,26.7,4,mobile,65
+B0295,27,Kerala,Male,1,15.2,4,laptop,77
+B0296,21,Delhi,Female,1,39.4,2,mobile,38
+B0297,54,Kerala,M,1,12.3,3,mobile,66
+B0298,80,Karnataka,F,1,5.2,2,laptop,30
+B0299,54,Maharashtra,Female,2,10.9,5,tv,64
+B0300,35,Delhi,Male,2,11.9,2,mobile,46
+B0301,38,Maharashtra,Female,2,24.9,2,tablet,77
+B0302,69,Maharashtra,M,2,11.3,6,tv,64
+B0303,19,Maharashtra,Female,2,23.0,5,tablet,9
+B0304,23,Delhi,Male,2,14.4,4,tv,16
+B0305,44,Delhi,F,1,7.0,3,mobile,89
+B0306,46,Karnataka,F,1,12.8,1,tv,74
+B0307,31,Maharashtra,Male,2,13.6,3,tv,16
+B0308,61,Karnataka,Male,2,6.5,4,mobile,58
+B0309,31,Maharashra,M,2,24.8,4,mobile,47
+B0310,58,Karnataka,F,2,5.7,2,mobile,52
+B0311,42,Tamil Nadu,F,1,17.5,3,tablet,82
+B0312,59,Kerala,F,2,17.7,1,mobile,76
+B0313,45,Delhi,Male,3,11.6,1,tablet,38
+B0314,52,Kerala,M,1,13.6,3,laptop,36
+B0315,45,Tamil Nadu,Female,2,10.5,3,mobile,27
+B0316,24,Tamil Nadu,Female,2,16.2,5,mobile,88
+B0317,49,Delhi,Male,3,13.1,5,mobile,25
+B0318,79,Kerala,Female,1,12.0,5,mobile,38
+B0319,72,Karnataka,F,3,6.4,2,tv,31
+B0320,19,Maharashtra,F,1,18.4,1,tv,24
+B0321,28,Kerala,Female,2,7.5,6,laptop,49
+B0322,20,Delhi,Male,3,8.4,5,tv,38
+B0323,37,Maharashtra,Male,1,7.3,5,tv,16
+B0324,47,Dlhi,M,2,15.0,3,mobile,84
+B0325,55,Maharashtra,M,2,1.3,4,mobile,71
+B0326,45,Kerala,Female,3,7.7,5,tv,62
+B0327,43,Karnataka,Male,1,7.0,3,mobile,46
+B0328,25,Tamil Nadu ,F,2,17.3,3,mobile,71
+B0329,73,Maharashtra,Female,1,6.2,6,mobile,28
+B0330,50,Tamil Nadu,Female,3,7.6,4,mobile,68
+B0331,18,Delhi,M,1,12.0,1,mobile,78
+B0332,37,Delhi,F,2,5.6,2,laptop,85
+B0333,36,Delhi,F,1,5.0,5,mobile,78
+B0334,81,Karnataka,Female,2,20.3,5,tablet,46
+B0335,38,Karnataka,Female,1,5.2,2,tv,79
+B0336,18,Delhi,M,3,10.7,1,mobile,47
+B0337,32,Maharshtra,M,1,11.0,2,tv,53
+B0338,51,Delhi ,F,1,3.7,2,mobile,90
+B0339,58,Maharashtra,M,1,8.0,2,tv,75
+B0340,49,Maharashtra ,Male,2,39.9,1,tv,38
+B0341,21,Kerala,Male,1,11.5,5,mobile,29
+B0342,20,Karnataka,F,2,12.5,1,tv,22
+B0343,18,Karnataka,Female,2,13.8,2,tablet,45
+B0344,74,Delhi,Other,3,3.8,4,tv,68
+B0345,30,tamil nadu,M,2,14.4,2,mobile,78
+B0346,75,Karnataka,M,1,9.1,4,tv,46
+B0347,74,Kerala,F,2,2.3,2,laptop,52
+B0348,47,Kerala,M,2,7.4,2,mobile,39
+B0349,38,Delhi,Male,3,3.6,4,mobile,94
+B0350,24,Maharashtra,M,2,17.6,1,tv,76
+B0351,37,maharashtra,F,2,10.1,2,tv,95
+B0352,32,Tamil Nadu,Male,2,19.7,4,tablet,90
+B0353,45,Kerala,M,2,8.6,3,tv,26
+B0354,39,Tamil Nadu,M,2,4.3,4,tv,41
+B0355,55,Delhi ,M,1,4.7,2,laptop,62
+B0356,23,kerala,Male,1,17.6,3,laptop,36
+B0357,79,Tamil Nadu,F,3,7.0,3,mobile,92
+B0358,62,Tamil Nadu,Female,1,9.7,4,tv,56
+B0359,40,Maharashtra,Male,3,7.9,4,laptop,56
+B0360,73,Kerala,Male,1,12.0,2,tablet,17
+B0361,51,Delhi,Male,2,5.8,1,mobile,29
+B0362,75,Delhi,Male,3,7.8,4,tv,49
+B0363,18,Krala,M,1,27.2,3,tv,12
+B0364,50,Tamil Nadu,M,2,4.5,2,mobile,11
+B0365,50,Karnataka,Male,2,4.0,2,mobile,37
+B0366,43,Kerala,Male,1,7.6,2,tablet,19
+B0367,43,Maharashtra,Female,2,6.6,3,mobile,82
+B0368,22,Delhi,F,1,17.6,4,tv,32
+B0369,67,maharashtra,F,1,2.1,3,tv,91
+B0370,31,Delhi,M,3,6.2,1,mobile,68
+B0371,26,Karnataka,M,2,9.2,4,mobile,42
+B0372,28,Kerala ,M,2,12.8,1,mobile,22
+B0373,55,Maharashtra,Female,2,7.1,3,mobile,10
+B0374,24,Maharashtra ,Male,3,16.3,3,mobile,79
+B0375,59,Delhi,Male,1,13.3,4,mobile,71
+B0376,35,Maharashtra,Male,2,11.9,3,tv,80
+B0377,35,Tamil Nadu ,F,1,5.7,3,tablet,90
+B0378,43,delhi,Male,1,6.0,1,laptop,8
+B0379,18,Tamil Nadu,F,3,22.4,1,laptop,12
+B0380,25,Delhi,Male,1,12.2,4,mobile,86
+B0381,50,Delhi,Female,1,4.7,6,mobile,13
+B0382,25,Maharashtra ,Female,1,29.8,3,mobile,12
+B0383,29,karnataka,M,2,7.2,2,mobile,42
+B0384,29,Delhi,Female,2,8.5,2,tablet,59
+B0385,56,Kerala,F,3,15.2,2,mobile,4
+B0386,68,Karnataka,F,1,8.6,2,mobile,52
+B0387,33,Maharashtra,Male,2,8.4,4,mobile,69
+B0388,60,Karnataka,F,2,3.2,5,tv,77
+B0389,40,Delhi,M,2,2.5,2,tv,91
+B0390,42,Karnataka ,Female,1,8.2,5,mobile,57
+B0391,21,Karnataka,Male,2,24.0,4,tv,22
+B0392,21,karnataka,M,3,11.1,3,laptop,84
+B0393,43,Tamil Nadu,Male,2,3.6,1,mobile,63
+B0394,19,maharashtra,F,3,19.1,2,laptop,22
+B0395,43,Maharashtra,Female,1,8.9,5,mobile,27
+B0396,42,Dlhi,M,1,5.2,4,laptop,78
+B0397,30,Kerala,Female,1,12.4,1,laptop,87
+B0398,37,Maharashtra,M,2,16.6,2,mobile,12
+B0399,58,Delhi,Other,1,8.6,2,tv,31
+B0400,50,Tamil Nadu,F,2,17.0,1,tv,31
+B0401,56,kerala,M,2,13.3,3,tv,41
+B0402,26,Delhi,Male,2,18.7,5,mobile,83
+B0403,19,Tamil Nadu,M,2,9.8,2,mobile,84
+B0404,46,Maharashtra,M,2,14.0,5,mobile,14
+B0405,36,Kerala,Male,1,11.9,3,mobile,64
+B0406,80,Karnataka,Female,2,4.1,3,mobile,80
+B0407,23,Maharashtra,F,1,12.6,1,mobile,50
+B0408,24,Kerala ,Male,2,12.5,4,tv,22
+B0409,38,Delhi,M,2,12.2,4,tv,5
+B0410,55,Karnataka,M,2,3.4,3,mobile,72
+B0411,35,Maharashtra,M,1,13.2,3,tv,88
+B0412,49,Karnataka,Female,2,6.9,3,mobile,35
+B0413,37,Kerala,Female,2,20.4,2,tv,32
+B0414,22,Tamil Nadu,F,2,14.0,2,mobile,68
+B0415,18,tamil nadu,M,2,4.9,4,laptop,82
+B0416,53,Tamil Nadu,M,1,3.9,3,mobile,46
+B0417,21,Kerala,Female,1,30.8,1,tv,16
+B0418,19,Maharashtra,Female,3,17.1,2,laptop,59
+B0419,38,karnataka,M,1,8.7,4,tv,46
+B0420,30,Tamil Nadu,Female,2,11.2,3,tv,25
+B0421,44,Kerala,M,1,14.2,3,tv,9
+B0422,51,kerala,Female,1,7.9,2,tv,77
+B0423,69,Maharashtra,Female,2,3.8,4,laptop,1
+B0424,29,Keraa,F,2,16.0,4,tv,84
+B0425,29,Maharashtra,M,2,10.9,2,mobile,43
+B0426,19,Karnataka,Male,2,32.2,1,tablet,3
+B0427,32,Maharashtra,Female,2,16.7,5,tablet,55
+B0428,34,Delhi,M,2,21.3,3,laptop,79
+B0429,64,Maharashtra,Female,1,1.6,4,tv,5
+B0430,78,Delhi,Male,3,2.0,1,tv,82
+B0431,39,Kerala,M,2,15.2,1,laptop,92
+B0432,18,Kerala,F,1,17.7,5,tv,27
+B0433,71,Tamil Nadu,Other,3,11.2,3,mobile,96
+B0434,57,Karnataka,M,3,11.6,4,tablet,14
+B0435,67,Tamil Nadu,F,2,3.3,3,mobile,19
+B0436,34,karnataka,Other,3,7.5,1,mobile,54
+B0437,54,Tamil Nadu,F,2,9.2,2,tv,80
+B0438,42,tamil nadu,M,2,6.4,2,mobile,21
+B0439,26,karnataka,Male,2,26.7,5,tv,39
+B0440,59,Tamil Nadu,Male,2,6.7,4,laptop,85
+B0441,56,Karnataka ,Female,1,3.2,5,mobile,7
+B0442,43,Delhi,M,3,11.1,2,mobile,89
+B0443,44,Tamil Nadu,F,2,22.8,3,laptop,30
+B0444,27,Maharashtra,Female,3,24.8,2,mobile,19
+B0445,23,Delhi,M,2,13.0,5,mobile,7
+B0446,44,Karnataka,F,2,9.7,4,mobile,49
+B0447,64,Maharashtra,Female,2,6.7,3,mobile,43
+B0448,27,Delhi,Male,2,16.3,5,tv,54
+B0449,26,Maharashtra,Male,2,9.7,5,mobile,8
+B0450,22,maharashtra,F,2,34.0,5,laptop,11
+B0451,24,maharashtra,M,2,10.5,3,mobile,13
+B0452,19,Tamil Nadu,F,1,10.8,3,tablet,49
+B0453,41,Maharashtra,F,1,6.4,6,mobile,30
+B0454,33,Tamil Nadu,Male,2,40.5,3,mobile,60
+B0455,35,maharashtra,Female,2,3.0,3,mobile,49
+B0456,26,Kerala,Female,1,15.0,5,tv,63
+B0457,19,Karnataka,Male,1,14.6,3,laptop,88
+B0458,20,Tamil Nadu,F,2,36.2,3,laptop,62
+B0459,22,Karnataka ,F,2,10.2,1,mobile,43
+B0460,74,Karnataka,F,2,15.1,1,laptop,52
+B0461,47,Delhi,Female,1,14.0,5,mobile,73
+B0462,45,Delhi,M,3,18.9,3,mobile,52
+B0463,70,Kerala,F,2,11.0,2,tv,79
+B0464,69,Tamil Nadu,F,3,5.4,3,laptop,85
+B0465,62,kerala,F,2,7.4,3,mobile,18
+B0466,42,Maharashtra,Male,1,4.7,4,mobile,35
+B0467,25,Maharashtra,Male,1,20.8,6,mobile,49
+B0468,39,Delhi,M,1,12.9,1,laptop,43
+B0469,78,Karnataka,M,1,7.4,3,tablet,40
+B0470,23,Karnataka,F,1,13.5,2,tv,63
+B0471,49,Kerala,F,2,5.9,4,tv,10
+B0472,72,Delhi,Female,1,6.7,3,mobile,70
+B0473,32,Krnataka,Female,2,18.1,5,mobile,54
+B0474,78,Tamil Nadu,Male,2,5.7,3,mobile,82
+B0475,77,Maharashtra,F,1,12.8,1,tv,85
+B0476,43,Karnataka,F,1,4.7,4,mobile,35
+B0477,43,Karnataka,Female,3,8.4,4,mobile,32
+B0478,19,Maharashtra,Male,2,16.8,3,tv,72
+B0479,45,Kerala ,Male,1,14.1,1,mobile,72
+B0480,22,Kerala,M,3,16.4,2,tv,92
+B0481,74,Kerala,M,1,4.5,6,mobile,62
+B0482,41,maharashtra,F,2,17.6,5,laptop,50
+B0483,31,Delhi ,M,1,25.7,4,mobile,15
+B0484,34,Karataka,M,1,5.2,3,mobile,53
+B0485,61,Karnataka,F,1,12.7,4,laptop,52
+B0486,27,kerala,Female,2,17.2,1,mobile,75
+B0487,21,Karnataka,Female,3,11.4,4,tv,2
+B0488,29,Delhi,M,3,14.7,2,laptop,63
+B0489,69,Karnataka,Female,2,2.1,2,mobile,2
+B0490,25,Delhi,Male,3,16.4,4,tv,79
+B0491,23,Delhi,Male,2,16.6,2,tv,7
+B0492,30,Tamil Nadu,M,3,5.7,4,mobile,58
+B0493,18,Karnataka,F,2,11.5,2,mobile,85
+B0494,54,Karnataka,Female,1,11.8,4,tv,78
+B0495,36,Karnataka,Female,1,8.9,3,laptop,93
+B0496,77,Delhi,M,2,5.8,1,tv,1
+B0497,61,Karnataa,Female,2,11.0,2,mobile,79
+B0498,52,Maharashtra,Female,2,2.4,6,laptop,41
+B0499,40,Maharashtra,Female,1,3.4,3,mobile,42
+B0500,50,Karnataka,Female,1,13.4,3,mobile,51
+B0501,66,Karnataka,M,2,5.5,2,mobile,20
+B0502,53,Delhi,M,3,16.8,2,mobile,87
+B0503,46,Kerala,M,2,22.0,4,laptop,24
+B0504,79,Deli,F,2,8.3,3,laptop,74
+B0505,26,tamil nadu,M,2,11.8,4,tv,92
+B0506,21,Tamil Nadu,M,2,7.1,4,laptop,26
+B0507,24,Karnataka,M,2,13.3,3,mobile,67
+B0508,23,Maharashtra,M,2,40.2,4,laptop,77
+B0509,42,Delhi,F,3,10.5,6,tablet,57
+B0510,26,Tamil Nadu,F,1,15.7,4,mobile,74
+B0511,18,kerala,Male,2,8.1,1,mobile,5
+B0512,21,Maharashtra,F,2,7.0,6,tv,43
+B0513,42,Tamil Nadu,Male,1,5.0,3,laptop,71
+B0514,48,Tamil Nadu,F,1,5.1,1,mobile,39
+B0515,54,Tamil Nadu,Male,3,19.0,3,mobile,13
+B0516,77,Tamil Nadu,Female,1,5.9,2,tablet,86
+B0517,20,Tamil Nadu,M,2,13.4,6,tablet,74
+B0518,26,Kerala,F,2,9.2,3,mobile,21
+B0519,26,Karnataka,M,2,9.0,5,mobile,24
+B0520,48,Delhi,F,2,11.8,4,tv,73
+B0521,46,Tamil Nadu,Male,2,11.4,1,mobile,45
+B0522,26,karnataka,Female,2,5.3,3,tv,12
+B0523,63,Delhi,M,1,1.7,3,tv,55
+B0524,19,Tamil Nadu,Male,2,14.8,1,tv,89
+B0525,29,Maharashtra,Female,2,8.2,3,tv,19
+B0526,59,Delhi,Male,2,15.3,3,tv,4
+B0527,66,Tamil Nadu,M,1,8.5,1,tv,42
+B0528,23,Delhi,M,3,28.4,3,laptop,29
+B0529,52,Karnataka,Male,2,3.2,1,mobile,72
+B0530,26,Kerala,F,1,14.4,4,laptop,26
+B0531,78,Tamil Nadu,Male,2,4.0,2,tv,26
+B0532,21,Karnataka,M,2,6.9,4,mobile,71
+B0533,26,Maharashtra,Other,1,11.4,4,mobile,86
+B0534,52,Karnataka,Male,1,12.3,6,laptop,89
+B0535,50,Maharashtra,Male,2,8.0,2,laptop,87
+B0536,39,Delhi,Female,1,5.1,1,tv,21
+B0537,28,Tamil Nau,Male,1,20.5,4,laptop,52
+B0538,21,Maharashtra,M,2,12.5,1,mobile,30
+B0539,34,Maharashtra,Female,1,17.2,2,tablet,37
+B0540,39,Kerala,M,3,8.5,4,tv,30
+B0541,37,Taml Nadu,M,1,8.7,4,mobile,67
+B0542,40,Tamil Nadu,F,3,16.8,2,mobile,69
+B0543,26,Kerala,M,1,4.0,5,tablet,80
+B0544,72,Karnataka,M,2,6.2,5,mobile,35
+B0545,23,Tamil Nadu,M,2,19.3,4,tv,83
+B0546,65,Maharashtra,Male,1,11.7,1,tv,91
+B0547,41,Karnataka,Female,1,10.4,2,mobile,34
+B0548,37,Maharashtra,Female,1,15.1,4,laptop,70
+B0549,28,Maharashtra,Female,3,7.4,5,tv,6
+B0550,77,Tamil Nadu,F,2,4.1,2,tv,8
+B0551,65,Kerala,Male,2,11.7,2,mobile,49
+B0552,50,Mahaashtra,Male,2,4.8,2,mobile,40
+B0553,21,Delhi,M,2,36.5,4,mobile,74
+B0554,19,delhi,M,2,24.1,4,mobile,15
+B0555,19,Maharashtra,M,3,14.7,3,mobile,11
+B0556,24,Maharashtra ,Female,1,35.0,3,mobile,60
+B0557,65,delhi,M,2,3.7,2,laptop,46
+B0558,50,Delhi,Female,1,6.3,3,mobile,11
+B0559,23,Tamil Nadu ,Other,1,10.2,3,mobile,44
+B0560,31,karnataka,Male,3,22.0,2,mobile,93
+B0561,20,Tamil Nadu ,Female,2,12.3,5,tv,60
+B0562,56,maharashtra,F,2,4.4,6,mobile,8
+B0563,32,Kerala ,M,1,4.4,3,mobile,41
+B0564,20,Maharashtra,F,2,32.4,4,tablet,86
+B0565,50,Maharashtra ,Female,3,4.6,4,tablet,25
+B0566,41,Maharashtra,F,2,17.1,4,mobile,59
+B0567,29,Maharashtra ,M,2,9.8,1,laptop,37
+B0568,41,Delhi,F,3,14.1,2,mobile,13
+B0569,59,Maharashtra,M,2,4.0,1,mobile,68
+B0570,63,Tamil Nadu,Female,1,10.8,2,laptop,35
+B0571,52,Mharashtra,M,1,10.8,2,tv,20
+B0572,62,Delhi,M,1,12.5,2,laptop,52
+B0573,18,maharashtra,Female,2,21.4,3,laptop,63
+B0574,65,delhi,Male,3,7.5,3,mobile,69
+B0575,41,Kerala,Male,2,8.9,2,tv,37
+B0576,52,Kerala,Other,1,14.9,2,mobile,17
+B0577,20,maharashtra,Female,1,17.0,4,mobile,66
+B0578,20,Karnataka,Female,1,39.7,2,mobile,93
+B0579,28,Tamil Nadu,F,1,11.1,3,tv,48
+B0580,49,maharashtra,Other,2,12.0,2,mobile,23
+B0581,21,Maharashtra,F,2,4.8,2,tv,4
+B0582,43,Karnataka,Female,1,13.0,5,tablet,93
+B0583,28,Tamil Nadu,M,2,26.3,1,mobile,89
+B0584,30,Delhi,Male,1,18.5,1,laptop,75
+B0585,81,Maharashtra,F,2,7.6,4,mobile,60
+B0586,47,Maharashtra ,Male,2,5.0,3,tv,61
+B0587,31,Maharashtra,Female,2,25.2,2,mobile,71
+B0588,25,Delhi,Female,2,8.4,2,mobile,44
+B0589,21,Karnataka,Female,3,29.8,1,tv,95
+B0590,75,Tamil Nadu,Male,3,6.5,2,tv,60
+B0591,27,Maharashtra,Female,1,15.5,1,mobile,56
+B0592,76,Karnataka,F,2,6.4,3,mobile,36
+B0593,30,Karnataka,F,2,4.8,3,mobile,84
+B0594,67,Karnataka,M,1,6.5,5,mobile,44
+B0595,30,Maharashtra,M,2,8.9,2,mobile,12
+B0596,55,Maharashtra,Male,3,7.7,3,tv,8
+B0597,18,Delhi,M,2,16.4,4,tv,39
+B0598,78,Maharashtra,Female,1,9.4,3,mobile,46
+B0599,67,Tamil Nadu,Female,1,8.8,4,laptop,53
+B0600,34,Tamil Nadu ,F,1,12.8,4,mobile,57
+B0601,57,tamil nadu,Male,2,5.0,3,mobile,56
+B0602,44,Karnataka,M,1,4.8,3,tv,13
+B0603,22,Maharashtra,Male,3,27.9,3,tv,44
+B0604,76,Maharashtra,M,1,4.9,5,tv,92
+B0605,58,Maharashtra,F,1,10.8,4,tv,32
+B0606,19,Maharashtra,Male,1,11.3,1,laptop,80
+B0607,33,Kerala,Female,2,7.0,4,tv,55
+B0608,45,kerala,Male,2,22.0,1,laptop,95
+B0609,48,Tamil Nadu,M,2,13.2,3,tablet,40
+B0610,49,Karnataka,F,1,6.3,4,tv,93
+B0611,61,Maharashtra,F,2,6.3,2,laptop,69
+B0612,77,Tamil Nadu,Female,2,7.1,3,tablet,21
+B0613,70,Tamil Nadu,Male,1,6.8,5,laptop,19
+B0614,48,Tamil Nadu,Female,2,9.5,2,mobile,74
+B0615,42,Karnataka ,Female,1,6.0,2,mobile,66
+B0616,51,Karnataka,Female,3,10.7,1,mobile,56
+B0617,49,Delhi,Female,3,6.7,5,mobile,25
+B0618,18,Kerala,M,1,3.1,2,tv,3
+B0619,29,Karnataka,Other,3,9.9,2,mobile,82
+B0620,23,Tamil Nadu,Male,3,14.2,2,mobile,52
+B0621,19,Tamil Nadu,Male,1,4.9,4,mobile,75
+B0622,50,maharashtra,F,1,14.9,3,mobile,84
+B0623,60,Tamil Nadu,M,2,9.8,6,mobile,11
+B0624,31,Delhi,Male,2,18.1,5,tv,53
+B0625,51,Kerala,F,2,2.8,2,mobile,20
+B0626,45,Karnataka,F,2,6.9,5,tv,35
+B0627,26,Maharashtra ,M,2,21.5,2,laptop,17
+B0628,25,Tamil Nau,F,1,11.8,3,tv,21
+B0629,22,Tamil Nadu,M,1,33.0,2,tv,15
+B0630,23,Kanataka,M,3,8.8,3,tablet,13
+B0631,49,Karnataka,Male,2,11.3,2,mobile,93
+B0632,69,Maharashtra,M,2,5.0,3,tv,18
+B0633,29,Karnataka,Female,1,25.5,2,laptop,86
+B0634,45,Karnataka,F,1,9.8,5,tablet,79
+B0635,49,Maharashtra,Female,2,10.3,5,tv,38
+B0636,74,Maharashtra,M,3,12.3,2,laptop,20
+B0637,68,Karnataka,F,2,15.3,1,laptop,70
+B0638,39,Karnataka,F,2,10.5,4,tv,31
+B0639,72,Delhi,Female,1,8.9,5,tv,46
+B0640,40,Karnataka,M,2,22.8,3,laptop,56
+B0641,41,Maharashtra,Female,1,21.3,2,mobile,15
+B0642,32,Kerala,Male,2,21.1,5,mobile,43
+B0643,61,Delhi,F,3,6.7,4,mobile,19
+B0644,50,Tamil Nadu,M,1,10.4,2,mobile,40
+B0645,43,Karnataka,F,2,16.4,3,tv,89
+B0646,18,Karnataka,Male,1,12.3,4,tv,74
+B0647,26,Tamil Nadu,Female,2,14.0,5,mobile,17
+B0648,28,Tamil Nadu,F,1,11.3,2,tablet,57
+B0649,19,Tamil Nadu,M,1,19.3,4,tv,8
+B0650,51,Delhi,M,2,19.1,6,tablet,65
+B0651,26,Karnataka,M,2,17.0,3,mobile,96
+B0652,56,Kerala,Female,3,8.8,5,tv,53
+B0653,31,Tamil Nadu,M,2,24.9,5,tv,47
+B0654,32,Kerala,Male,3,19.3,1,mobile,63
+B0655,25,Maharashtra,M,2,11.4,4,mobile,20
+B0656,23,Delhi,Female,1,30.1,4,tv,10
+B0657,41,Delhi,F,2,5.8,2,tv,10
+B0658,57,Kerala,Male,1,5.9,4,tv,82
+B0659,20,maharashtra,Male,1,24.5,1,laptop,30
+B0660,31,Tamil Nadu,Female,2,20.5,5,laptop,55
+B0661,30,Tamil Nadu,M,2,18.8,3,mobile,89
+B0662,22,Tamil Nadu,Female,2,16.1,3,mobile,51
+B0663,69,Maharashtra,F,2,1.5,2,tv,56
+B0664,24,Maharashtra,M,3,30.3,4,mobile,10
+B0665,57,Karnataka,F,1,4.2,1,mobile,30
+B0666,65,delhi,M,2,9.0,2,mobile,82
+B0667,22,Kerala,F,3,14.9,5,laptop,77
+B0668,41,Kerala,Male,3,3.0,5,mobile,43
+B0669,21,Maharashtra,M,1,18.9,5,mobile,65
+B0670,24,maharashtra,M,1,13.8,1,mobile,63
+B0671,78,Karnataka,Male,2,5.5,1,mobile,48
+B0672,18,Maharashtra,Female,2,17.3,6,mobile,50
+B0673,61,Delhi ,Female,1,7.3,2,tablet,12
+B0674,71,Maharashtra,Male,1,4.4,2,laptop,92
+B0675,44,maharashtra,F,2,9.8,5,mobile,78
+B0676,56,Delhi ,Other,2,5.2,2,tv,92
+B0677,50,Delhi,F,2,10.1,3,laptop,31
+B0678,28,Tamil Nadu,M,2,12.0,1,mobile,1
+B0679,36,Karnataka,F,2,13.7,2,mobile,29
+B0680,29,Delhi,Female,3,4.2,2,mobile,83
+B0681,58,Delhi,Female,1,5.3,5,mobile,12
+B0682,19,Delhi,M,2,10.8,2,laptop,85
+B0683,45,Delhi,F,1,6.9,2,mobile,10
+B0684,35,Maarashtra,Male,1,38.9,1,tv,54
+B0685,44,Kerala,Other,1,7.6,1,mobile,14
+B0686,18,Delhi,M,2,30.4,1,tablet,60
+B0687,28,Kanataka,Male,2,13.2,1,tv,27
+B0688,18,Maharashtra,Male,3,27.4,3,mobile,43
+B0689,19,Tamil Nadu,Female,1,22.3,4,tv,94
+B0690,26,tamil nadu,M,1,10.7,3,mobile,59
+B0691,51,tamil nadu,Female,2,16.4,3,laptop,46
+B0692,19,Kerala,Female,3,20.9,4,mobile,23
+B0693,46,Kerala ,M,2,8.2,1,mobile,82
+B0694,41,Tamil Nadu,Female,2,20.0,3,mobile,75
+B0695,77,Kerala,Female,1,5.0,1,mobile,24
+B0696,28,Karnataka ,M,2,18.4,2,tv,66
+B0697,19,Kerala,F,3,13.9,3,tablet,73
+B0698,66,maharashtra,F,3,11.5,4,laptop,84
+B0699,41,Karnataka,F,1,10.8,3,tv,22
+B0700,41,Tamil Nadu,Male,2,9.3,3,laptop,77
+B0701,45,Maharashtra,Male,3,7.0,4,tv,32
+B0702,41,Maharashtra,Female,1,7.6,2,tablet,59
+B0703,79,Tamil Nadu,Female,2,10.5,3,laptop,57
+B0704,20,Maharashtra,Male,1,10.1,5,mobile,52
+B0705,46,Tamil Nadu,Female,1,16.5,5,tv,85
+B0706,33,Tamil Nadu,M,2,8.6,4,laptop,95
+B0707,43,Maharashtra,Female,2,10.0,4,laptop,29
+B0708,66,Delhi,F,3,5.7,4,mobile,13
+B0709,58,Karnataka ,Female,3,5.6,2,laptop,21
+B0710,40,Maharashtra,Male,1,18.2,4,tablet,27
+B0711,63,Kerala,Male,2,5.8,2,mobile,54
+B0712,68,Tamil Nadu,Female,2,8.1,4,tv,10
+B0713,53,tamil nadu,F,3,15.6,2,mobile,4
+B0714,24,Kerala,Female,2,17.9,2,tv,3
+B0715,72,Maharashtra,F,1,5.7,4,laptop,16
+B0716,40,Maharashtra,Female,1,5.2,3,mobile,80
+B0717,50,Tamil Nadu,Male,3,10.1,3,mobile,65
+B0718,58,Maharashtra,Female,1,6.8,3,tv,71
+B0719,35,Maharashtra,F,2,13.2,2,tv,32
+B0720,53,Dlhi,Female,2,7.3,4,laptop,38
+B0721,40,Maharashtra,Male,1,12.6,3,tablet,86
+B0722,35,Tamil Nadu,F,1,15.8,2,mobile,86
+B0723,56,Delhi ,Female,2,18.0,3,mobile,71
+B0724,40,Tamil Nadu,Male,2,9.2,3,mobile,18
+B0725,58,Tamil Nadu,Female,2,4.6,2,tv,83
+B0726,55,Maharashtra ,M,3,18.7,4,mobile,56
+B0727,31,delhi,Male,1,13.5,3,laptop,63
+B0728,38,Maharashtra,M,2,13.6,2,mobile,81
+B0729,20,Maharashtra,Female,2,18.3,3,laptop,85
+B0730,47,Kerala,M,1,7.3,4,tv,79
+B0731,27,Kerala,Other,3,5.0,4,laptop,95
+B0732,25,Delhi,F,1,24.5,2,laptop,40
+B0733,65,Maharashtra,Male,2,3.7,2,mobile,28
+B0734,50,Kerala,Male,1,17.7,4,mobile,58
+B0735,65,Tamil Nadu,Male,1,11.6,3,tv,35
+B0736,46,Tamil Nadu,M,1,3.3,1,mobile,94
+B0737,22,Karnataka,M,3,14.7,2,tv,51
+B0738,20,Kerala,Male,2,21.4,4,mobile,22
+B0739,19,maharashtra,Male,2,13.3,5,mobile,72
+B0740,57,maharashtra,Male,2,11.8,2,tv,2
+B0741,18,Delhi,Female,2,9.1,5,mobile,67
+B0742,21,Maharashtra,Female,3,24.5,5,tv,7
+B0743,30,Karnataka,F,1,10.1,2,tablet,76
+B0744,75,karnataka,M,2,3.9,1,tablet,95
+B0745,38,Delhi,M,2,27.5,2,tv,71
+B0746,36,Tamil Nadu,F,2,11.1,2,mobile,24
+B0747,34,kerala,Female,2,7.8,3,mobile,68
+B0748,45,Maharashtra,M,1,9.3,6,tv,92
+B0749,77,Karnaaka,M,3,10.1,2,laptop,43
+B0750,72,Karnataka,F,1,13.7,4,mobile,22
+B0751,37,Karnataka,Male,3,11.9,1,tablet,86
+B0752,23,Karnataka,F,2,14.3,4,tv,63
+B0753,71,Maharashtra,Male,1,7.3,5,tv,40
+B0754,40,Maharashtra,Female,1,9.3,2,laptop,88
+B0755,18,Maharashtra,Female,2,19.1,6,mobile,18
+B0756,53,Tamil Nadu,Male,1,4.1,3,tv,38
+B0757,18,Kerala,Male,3,22.3,2,tablet,49
+B0758,63,Karnataka ,F,3,2.3,5,mobile,44
+B0759,71,Kerala,Male,1,8.9,2,mobile,54
+B0760,18,Maharashtra,M,1,14.8,2,tablet,84
+B0761,29,Delhi ,Male,3,32.5,5,tv,68
+B0762,61,Kerala,Male,1,7.6,2,mobile,80
+B0763,37,Maharashtra,M,2,13.2,2,mobile,90
+B0764,30,Kerala,Other,1,6.2,4,tv,45
+B0765,44,karnataka,F,2,29.6,3,mobile,64
+B0766,52,Karnataka,F,2,26.8,3,tv,88
+B0767,22,Karnataka,M,2,20.8,2,laptop,18
+B0768,51,Kerala,F,2,12.5,2,tv,73
+B0769,64,Karnataka,Male,3,14.4,2,laptop,95
+B0770,76,Tamil Nadu,Female,2,11.5,3,tv,47
+B0771,24,Tamil Nadu,Male,2,19.2,3,tv,58
+B0772,46,Karnataka,Female,1,20.1,2,tv,59
+B0773,71,Kerala,F,2,7.9,5,laptop,20
+B0774,44,Maharashtra,Female,2,7.3,3,tv,64
+B0775,70,Karnataka,F,2,19.6,4,tablet,13
+B0776,46,kerala,Female,1,18.6,3,mobile,52
+B0777,45,maharashtra,Male,2,6.7,5,mobile,65
+B0778,31,Maharashtra,M,2,10.6,5,mobile,29
+B0779,42,Kerala,M,2,13.2,3,mobile,40
+B0780,64,Maharashtra,Other,2,10.3,1,laptop,64
+B0781,67,Maharashtra,M,1,7.8,3,tv,59
+B0782,62,Karnataka,Female,2,14.3,3,laptop,91
+B0783,55,Delhi,Female,1,7.4,2,laptop,44
+B0784,43,delhi,Male,2,7.2,4,mobile,36
+B0785,35,Kerala,Male,2,9.1,3,mobile,5
+B0786,19,Tamil Nadu,Female,3,11.5,3,mobile,6
+B0787,80,Kerala,Female,2,3.4,5,tv,23
+B0788,62,kerala,Male,1,4.5,3,mobile,10
+B0789,55,Kerala,Female,2,12.9,3,mobile,70
+B0790,26,Maharashtra,Female,2,6.2,3,tv,70
+B0791,28,Keala,Male,2,11.0,1,mobile,91
+B0792,49,Maharashtra,M,1,10.1,5,laptop,44
+B0793,41,Maharashtra,M,1,5.5,5,mobile,53
+B0794,41,Karnataka,Female,2,1.7,3,mobile,10
+B0795,40,Tamil Nadu,Female,2,17.7,4,tablet,68
+B0796,49,Delhi,Male,2,8.1,6,tv,80
+B0797,41,Maharashtra,Male,1,16.6,1,tablet,33
+B0798,18,delhi,F,3,16.9,3,tablet,40
+B0799,52,Maharashtra ,Male,1,15.0,4,tv,13
+B0800,32,Tamil Nadu,Male,2,7.3,2,tv,77
+B0801,66,Maharashtra,Male,2,5.6,3,mobile,45
+B0802,76,Karnataka,Female,2,3.4,2,mobile,51
+B0803,20,Tamil Nadu,Male,1,2.4,1,mobile,11
+B0804,53,Delhi,M,1,9.0,1,tv,85
+B0805,33,Kerala,F,1,21.5,6,mobile,23
+B0806,22,Karnataka,Male,2,10.9,6,tv,77
+B0807,51,Karnataka,M,1,9.0,3,tv,7
+B0808,77,Maharashtra ,Male,2,8.9,2,mobile,76
+B0809,54,Maharashtra,Female,2,10.2,4,laptop,50
+B0810,39,Kerala,F,2,11.8,5,tv,15
+B0811,21,kerala,Female,1,18.0,2,tv,60
+B0812,34,Tamil Nadu,F,2,10.3,1,tv,85
+B0813,22,delhi,Male,3,7.4,2,mobile,66
+B0814,23,Kerala,Female,1,24.0,3,tv,23
+B0815,76,tamil nadu,F,1,6.5,4,mobile,54
+B0816,67,Delhi,Male,2,4.6,1,mobile,38
+B0817,61,Karnataka,Male,3,2.5,4,tablet,87
+B0818,57,karnataka,Male,1,10.6,4,mobile,13
+B0819,18,Maharashtra,Female,1,11.6,2,mobile,35
+B0820,27,Maharashtra,M,2,20.6,3,laptop,61
+B0821,49,Delhi,Male,2,13.0,4,tablet,51
+B0822,48,Maharashtra,Male,2,12.9,1,mobile,38
+B0823,40,Maharashtra,M,2,10.5,6,mobile,92
+B0824,53,Karnataka,F,2,19.7,2,mobile,7
+B0825,63,Karnataka,Male,3,5.2,4,mobile,21
+B0826,66,Kanataka,Other,2,3.5,2,laptop,65
+B0827,42,Kerala,M,3,9.7,2,mobile,53
+B0828,33,Karnataka,F,1,8.6,2,laptop,24
+B0829,47,Delhi,Female,2,3.3,5,laptop,69
+B0830,44,Delhi,Female,2,40.4,1,tv,32
+B0831,18,Delhi,F,2,12.9,4,laptop,34
+B0832,78,Kerala,Female,3,10.2,2,mobile,61
+B0833,21,Kerala,F,2,14.2,2,mobile,68
+B0834,32,Maharashtra,F,1,16.8,3,laptop,71
+B0835,69,Karnataka,Female,1,5.9,3,tv,84
+B0836,47,Maharashtra,Male,2,13.5,3,mobile,53
+B0837,41,Delhi,Male,3,6.8,2,laptop,93
+B0838,21,Tamil Nadu,Male,3,23.9,4,tv,61
+B0839,38,Karnataka,Male,1,6.1,2,tv,84
+B0840,34,Tamil Nadu,F,1,9.4,4,mobile,61
+B0841,34,Maharashtra,M,2,35.4,2,tv,30
+B0842,45,Delhi,Female,3,21.8,5,mobile,11
+B0843,74,Karnataka,Male,2,5.9,5,tv,36
+B0844,49,Karnataka,M,2,10.5,4,tv,21
+B0845,30,Kerala,F,3,18.6,4,tv,8
+B0846,19,Maharashtra,Male,3,13.9,6,mobile,8
+B0847,51,Keala,M,1,15.1,4,tv,21
+B0848,18,Karnataka,Male,2,14.1,3,mobile,23
+B0849,53,Maharashtra,M,2,14.1,2,tv,33
+B0850,48,Maharashtra,Male,1,0.6,1,mobile,13
+B0851,20,karnataka,Female,2,27.5,3,laptop,80
+B0852,40,Tamil Nau,Male,2,14.6,2,tv,88
+B0853,21,Keala,M,2,16.6,2,tv,84
+B0854,26,Karnataka,F,2,10.6,3,tv,13
+B0855,58,Maharashtra ,F,3,10.5,2,tv,85
+B0856,20,Delhi,Female,2,35.1,2,mobile,35
+B0857,28,Kerala,F,2,9.8,3,tv,88
+B0858,79,kerala,F,1,6.1,2,mobile,32
+B0859,20,Maharashtra,F,2,9.3,4,tv,80
+B0860,61,kerala,Male,2,4.0,2,laptop,45
+B0861,71,kerala,F,2,8.9,4,tv,92
+B0862,25,delhi,Male,1,7.0,4,tablet,71
+B0863,28,Delhi,Female,2,9.8,4,tv,61
+B0864,19,Tamil adu,Female,1,18.1,3,mobile,29
+B0865,46,delhi,Female,2,3.2,2,tv,48
+B0866,67,Delhi,M,1,8.3,5,laptop,76
+B0867,48,Maharashtra,F,2,18.5,6,mobile,23
+B0868,20,Delhi,F,3,11.5,3,mobile,78
+B0869,18,Maharashtra,Female,2,22.8,3,tv,42
+B0870,21,Delhi,Female,1,23.5,1,mobile,67
+B0871,26,Maharashtra,F,1,40.4,2,tv,32
+B0872,36,Maharashtra,F,2,7.6,2,mobile,77
+B0873,18,Kerala,F,2,19.6,2,tv,55
+B0874,45,Kerala,M,2,30.5,5,tv,8
+B0875,50,Maharashtra,Female,2,14.4,4,mobile,52
+B0876,51,Karnataka,Male,3,11.1,3,mobile,20
+B0877,41,Maharashtra,Female,1,5.4,3,mobile,58
+B0878,65,Maharashtra,M,1,8.1,6,mobile,72
+B0879,73,delhi,M,1,7.8,2,mobile,13
+B0880,72,Tamil Nadu,Male,1,5.5,4,mobile,25
+B0881,42,Karnataka,Female,3,9.6,3,mobile,26
+B0882,68,Kerala,F,3,13.6,4,tv,34
+B0883,33,Maharashtra,M,3,6.8,3,tv,4
+B0884,32,Delhi,F,1,14.5,4,tv,7
+B0885,75,Keraa,Female,3,6.8,3,mobile,87
+B0886,46,Kerala,Male,2,4.7,5,tv,52
+B0887,74,maharashtra,M,1,7.7,6,mobile,15
+B0888,19,Tamil Nadu,Male,1,12.7,3,tv,73
+B0889,34,Tamil Nadu,Female,3,20.2,3,tablet,33
+B0890,40,Maharashtra,F,3,11.2,2,tv,59
+B0891,44,Delhi,F,2,5.6,4,tv,85
+B0892,52,maharashtra,Male,1,12.4,4,mobile,44
+B0893,38,Karnataka,M,1,7.3,3,tablet,21
+B0894,60,Kerala,M,3,4.3,3,mobile,64
+B0895,43,Delhi,Female,3,22.9,1,mobile,37
+B0896,76,Kerala,Female,1,5.1,3,tablet,36
+B0897,72,Karnataka,M,2,5.1,2,tv,74
+B0898,56,Karnataka,F,1,3.9,1,laptop,83
+B0899,25,Kerala,M,2,40.8,5,mobile,24
+B0900,63,Karnataka,F,2,13.9,4,mobile,88
+B0901,29,Tamil Nadu,M,1,15.6,3,mobile,51
+B0902,70,delhi,M,3,8.7,4,tv,62
+B0903,79,Maharashtra,Male,1,6.9,3,tablet,78
+B0904,63,Delhi,Male,2,7.2,1,laptop,91
+B0905,37,Delhi,F,1,8.6,4,tv,8
+B0906,32,Karnataka,F,3,25.0,2,laptop,53
+B0907,65,Maharashtra,Male,1,10.4,1,tv,9
+B0908,51,Kerala,Female,1,8.8,4,mobile,17
+B0909,39,Tamil Nadu,M,2,11.4,2,laptop,92
+B0910,38,Tamil Nadu,F,1,9.5,5,laptop,72
+B0911,42,Maharashtra,F,2,4.9,3,tv,12
+B0912,35,Tamil Nadu,Male,2,8.2,1,tablet,1
+B0913,23,Delhi,Male,2,32.1,4,tv,24
+B0914,29,Karnataka,Male,3,12.5,4,mobile,85
+B0915,49,Kerala ,F,2,9.4,4,laptop,63
+B0916,52,Karnataka,Female,2,11.8,5,mobile,78
+B0917,46,Karnataka,Male,1,8.9,4,tablet,5
+B0918,48,Karnataka,M,1,14.2,4,laptop,88
+B0919,44,Tamil Nadu,Female,2,14.3,1,tablet,27
+B0920,24,Karnataka,F,1,18.5,1,mobile,55
+B0921,19,Kerala,M,2,20.1,3,tv,82
+B0922,25,Kerala,Male,2,4.7,4,tv,70
+B0923,55,Maharashtra,F,3,8.2,6,tv,48
+B0924,59,Tamil Nadu,F,2,6.0,4,tablet,37
+B0925,76,Tamil Nadu,Male,2,11.8,1,tv,32
+B0926,63,Delhi ,Male,1,6.0,3,tv,45
+B0927,37,Deli,M,2,9.0,2,mobile,73
+B0928,58,kerala,Male,1,20.0,4,tv,19
+B0929,43,Dlhi,Female,2,5.0,4,mobile,80
+B0930,56,Tamil Nadu,M,2,3.7,2,laptop,6
+B0931,56,Delhi,F,2,10.3,3,mobile,88
+B0932,33,Karnataka,F,1,9.7,5,laptop,74
+B0933,22,Delhi,M,2,2.5,3,tablet,48
+B0934,23,delhi,Female,2,13.2,4,tv,63
+B0935,46,Delhi,F,1,11.6,3,tv,2
+B0936,27,tamil nadu,F,1,6.0,2,mobile,65
+B0937,35,Karnataka,F,2,15.4,2,mobile,39
+B0938,77,karnataka,Female,2,16.4,4,tv,84
+B0939,40,Karnataka,F,2,3.8,2,tv,80
+B0940,18,Maharashtra,M,1,5.1,2,mobile,83
+B0941,26,Kerala,F,3,18.3,4,mobile,74
+B0942,55,Karnataka ,Male,1,8.3,5,tv,89
+B0943,74,Maharashtra,M,1,8.1,4,tv,40
+B0944,26,kerala,Male,2,26.3,1,mobile,81
+B0945,21,Delhi ,Female,3,17.4,2,laptop,92
+B0946,69,Karnataka,M,3,6.4,2,mobile,40
+B0947,52,Tamil Nadu,Female,2,11.1,5,mobile,94
+B0948,51,Karnataka,Female,3,13.3,1,mobile,16
+B0949,65,Maharashtra,Male,2,11.6,4,laptop,8
+B0950,43,Tamil Nadu,M,1,9.0,4,mobile,40
+B0951,18,Maharashtra ,Male,2,17.1,4,tv,74
+B0952,21,Maharashtra,Male,3,11.7,5,tablet,59
+B0953,20,Karnataka,Male,1,18.4,3,tablet,85
+B0954,76,Maharashtra,Female,2,6.1,1,mobile,80
+B0955,42,delhi,M,2,6.1,2,tv,71
+B0956,60,Tamil Nadu,Female,2,5.1,2,mobile,95
+B0957,73,Karnataka,Female,1,3.9,2,mobile,19
+B0958,49,Tamil Nadu,F,2,38.4,4,laptop,95
+B0959,29,Karnataka,F,2,12.1,1,laptop,79
+B0960,37,Maharashtra,M,2,11.8,5,mobile,54
+B0961,74,Tamil Nadu,Female,2,4.3,3,tv,73
+B0962,28,Maharashtra,M,1,7.0,3,tv,43
+B0963,47,Tamil Nadu,M,1,1.6,4,mobile,12
+B0964,19,Maharashtra,Male,2,13.2,5,tv,26
+B0965,33,Delhi,Female,2,27.8,1,laptop,53
+B0966,49,Karnataka,Female,3,13.4,3,mobile,86
+B0967,57,Delhi,F,1,6.2,3,mobile,62
+B0968,24,Maharashtra,F,1,22.3,5,tv,59
+B0969,50,Tamil Nadu,M,3,11.7,3,mobile,91
+B0970,43,Tamil Nadu,Female,1,6.8,3,mobile,58
+B0971,23,Karnataka,Female,2,15.7,3,mobile,67
+B0972,75,Maharashtra,Female,3,11.3,4,mobile,7
+B0973,31,Karnataka ,F,2,13.1,3,mobile,34
+B0974,20,Karnataka,M,2,23.2,4,laptop,57
+B0975,71,Kerala,M,2,19.2,4,mobile,89
+B0976,70,Kerala,F,2,2.1,4,tv,1
+B0977,27,Delhi,M,2,15.7,4,mobile,59
+B0978,18,Kerala,Male,2,18.0,4,laptop,93
+B0979,54,Kerala,Male,3,28.5,1,mobile,59
+B0980,32,Tamil Nadu,Male,2,24.6,4,laptop,50
+B0981,29,Keraa,Male,3,7.2,6,tv,31
+B0982,31,Maharashtra,M,2,12.0,2,tv,52
+B0983,42,Maharashtra,Male,2,8.6,2,mobile,67
+B0984,28,maharashtra,F,1,5.0,2,mobile,11
+B0985,55,karnataka,Female,1,5.2,5,mobile,55
+B0986,31,Maharashtra,Female,2,9.9,6,tv,92
+B0987,30,Delhi,M,2,8.9,4,laptop,68
+B0988,60,Tamil Nadu,Male,1,9.2,2,laptop,73
+B0989,28,maharashtra,F,3,9.0,2,mobile,66
+B0990,20,Tamil Nadu,F,2,34.4,3,tv,33
+B0991,26,Kerala,Male,3,9.6,4,mobile,80
+B0992,25,Delhi,Female,1,6.2,5,mobile,19
+B0993,50,Karnataka,Female,1,30.6,1,mobile,42
+B0994,63,Maharashtra,M,2,17.1,1,mobile,63
+B0995,49,Tamil Nadu,Female,3,9.5,2,mobile,47
+B0996,28,Karnataka,Female,3,14.3,1,mobile,44
+B0997,37,Maharashtra,Male,1,7.9,3,mobile,6
+B0998,75,Maharashtra,Male,2,16.6,2,mobile,95
+B0999,55,Tamil Ndu,Female,3,5.1,2,mobile,63
+B1000,42,Karnataka,M,1,5.9,1,mobile,69
+B1001,27,Kerala,F,2,12.9,2,mobile,64
+B1002,25,Karnataka,Male,2,23.0,4,tablet,21
+B1003,35,Kerala,F,1,8.3,5,tv,54
+B1004,41,Kerala,Female,1,9.2,2,laptop,76
+B1005,57,Tail Nadu,Female,2,2.2,2,mobile,24
+B1006,23,Kerala,F,1,6.5,2,mobile,51
+B1007,23,Tamil Nadu,M,2,15.5,5,tv,78
+B1008,46,Tamil Nadu,F,1,22.5,2,mobile,79
+B1009,27,karnataka,F,2,16.2,2,mobile,18
+B1010,30,Maharashtra,Male,3,12.4,4,mobile,1
+B1011,45,delhi,F,3,9.8,3,tv,3
+B1012,54,Maharashtra,Female,2,7.9,5,tablet,66
+B1013,37,Kerala,F,1,13.6,2,mobile,92
+B1014,33,Tmil Nadu,F,2,11.8,3,mobile,21
+B1015,29,Maharashtra,M,2,9.6,2,mobile,81
+B1016,34,Delhi,Female,1,17.1,3,tv,44
+B1017,50,Maharashtra,F,2,18.9,4,mobile,2
+B1018,70,Maharashtra,Male,2,3.7,1,laptop,41
+B1019,52,Kerala,Female,2,8.5,5,mobile,37
+B1020,43,Kerala,Female,1,5.5,4,tv,48
+B1021,34,Maharashtra ,Female,2,6.0,6,laptop,58
+B1022,25,Maharashtra,Female,1,9.6,2,mobile,93
+B1023,22,Maharashtra,M,2,12.2,3,tv,55
+B1024,53,Tamil Nadu,F,2,18.5,4,mobile,17
+B1025,72,Karnataka,F,2,15.2,4,mobile,41
+B1026,31,karnataka,Female,2,3.6,2,mobile,13
+B1027,22,Kerala,M,1,14.0,3,mobile,30
+B1028,23,Delhi,Male,1,26.5,1,tv,37
+B1029,34,Maharashtra,F,3,11.2,4,tablet,21
+B1030,41,Delhi,M,3,19.2,1,mobile,24
+B1031,50,Karnataka,Male,3,26.0,2,tv,48
+B1032,29,Tamil Nadu,Female,1,22.5,2,mobile,65
+B1033,60,Maharashtra,F,2,2.2,3,tv,36
+B1034,19,Delhi,Female,1,7.9,3,laptop,56
+B1035,74,Karnataka,M,2,14.7,4,mobile,22
+B1036,21,Maharashtra,F,2,33.3,4,laptop,40
+B1037,29,Kerala,Male,1,8.0,4,mobile,3
+B1038,24,Maharashtra,Female,1,31.6,3,mobile,24
+B1039,23,Karnataka,F,1,8.5,4,laptop,86
+B1040,46,Kerala,Other,2,36.6,2,mobile,88
+B1041,72,Maharashtra,M,2,2.9,4,mobile,46
+B1042,19,Delhi ,Female,2,26.0,5,mobile,92
+B1043,61,delhi,M,1,8.7,2,laptop,40
+B1044,31,Maharashta,M,1,27.4,1,mobile,58
+B1045,38,Maharashtra,Male,2,10.2,1,laptop,31
+B1046,33,Karnataka,Male,1,14.4,3,tv,83
+B1047,23,Tamil Nadu,F,1,36.3,2,tv,52
+B1048,54,Kerala,Male,1,6.1,2,mobile,3
+B1049,36,Karnataka,Female,3,8.1,3,mobile,7
+B1050,34,Kerala,Male,1,26.6,1,mobile,42
+B1051,39,Kerala,M,2,23.2,2,tv,24
+B1052,55,kerala,F,2,5.3,4,laptop,9
+B1053,21,Kerala,M,1,16.7,4,tv,43
+B1054,29,delhi,Female,1,6.5,2,tv,20
+B1055,41,Karnataka,F,3,10.9,2,laptop,66
+B1056,78,Tamil Nadu,Male,2,9.7,3,tv,63
+B1057,19,Kerla,M,3,11.3,2,tablet,57
+B1058,22,Tamil Nadu,F,2,8.4,6,tv,34
+B1059,25,Karnataka,M,3,14.1,1,mobile,3
+B1060,58,Maharashtra,F,3,5.7,5,laptop,47
+B1061,23,Kerala ,Male,2,17.9,3,tablet,50
+B1062,46,Kerala,F,1,6.2,2,tv,29
+B1063,23,Karnataka,M,2,29.8,3,tv,4
+B1064,57,Maharashtra,Female,2,5.8,3,laptop,96
+B1065,56,kerala,Female,2,9.1,6,laptop,93
+B1066,36,Karnataka,Male,2,9.7,5,mobile,58
+B1067,33,Tamil Nadu,Male,1,8.4,4,tv,58
+B1068,49,Tamil Nadu,M,1,13.4,3,tv,69
+B1069,28,Kerala,F,3,16.7,4,laptop,8
+B1070,22,Tamil Nadu,M,2,19.1,5,mobile,59
+B1071,26,Karnataka,M,2,16.0,4,tv,63
+B1072,57,Kerala,M,1,8.3,5,mobile,89
+B1073,41,Maharashtra,F,2,12.1,2,tablet,14
+B1074,71,Karnataka,Other,1,13.6,4,tv,32
+B1075,22,Kerala,M,2,9.4,3,tv,38
+B1076,29,Kerala,Female,3,3.1,5,laptop,12
+B1077,41,Karnataka,Female,3,14.4,2,laptop,9
+B1078,18,Maharashra,Male,1,7.8,3,tv,80
+B1079,22,Karnataka,Male,2,25.4,4,laptop,6
+B1080,40,Karnataka,F,1,9.0,3,mobile,45
+B1081,36,Delhi,Male,2,7.3,2,mobile,76
+B1082,52,Karnataka,F,2,17.6,2,tablet,66
+B1083,80,tamil nadu,Female,3,14.1,3,tv,88
+B1084,45,Delhi,Male,3,17.0,5,mobile,1
+B1085,38,Tail Nadu,M,2,10.5,1,tablet,13
+B1086,45,kerala,Male,1,10.5,5,mobile,19
+B1087,31,Tamil Nadu,M,3,10.2,2,tablet,72
+B1088,20,Tamil Nadu,M,2,22.1,3,tv,92
+B1089,52,Maharashtra,Other,2,11.0,3,laptop,62
+B1090,30,Tamil Nadu,M,3,21.7,3,tablet,30
+B1091,75,delhi,F,2,7.2,3,tv,44
+B1092,63,Delhi,M,3,6.8,3,laptop,76
+B1093,79,Karnataka,F,3,7.5,2,mobile,45
+B1094,19,Maharashtra,Male,1,19.9,4,tablet,82
+B1095,56,Maharashtra,Female,3,4.9,3,mobile,34
+B1096,46,Delhi,Female,2,5.6,6,mobile,4
+B1097,20,Maarashtra,Male,2,17.7,3,mobile,3
+B1098,26,Maharshtra,Female,3,11.1,3,mobile,33
+B1099,53,Tamil Nadu,F,2,14.3,3,tv,85
+B1100,57,Karnataka,Male,2,7.6,5,tv,45
+B1101,23,Kerala,Male,3,36.7,2,mobile,95
+B1102,32,Delhi,M,2,19.3,1,tv,55
+B1103,22,Karnataka,Male,2,6.9,3,mobile,35
+B1104,26,tamil nadu,F,2,16.4,5,tv,81
+B1105,76,Dlhi,F,2,4.4,4,tablet,85
+B1106,28,Karnataka,Other,1,14.8,5,tv,36
+B1107,67,Maharashtra,M,1,8.2,5,tablet,43
+B1108,24,Maharashtra,Male,2,11.6,3,laptop,45
+B1109,74,Kerala,Male,1,12.7,1,tablet,4
+B1110,28,maharashtra,M,2,23.8,3,tv,2
+B1111,37,Karnataka,Female,3,4.0,2,mobile,38
+B1112,66,tamil nadu,F,2,9.3,3,laptop,20
+B1113,51,Deli,Male,1,2.3,3,mobile,65
+B1114,79,tamil nadu,F,3,7.3,3,laptop,24
+B1115,42,Tamil Nadu,Female,2,8.0,3,tv,68
+B1116,62,Karnataka,M,2,4.5,4,tv,68
+B1117,38,Kerala,Male,3,10.6,2,tablet,96
+B1118,29,karnataka,M,2,15.3,3,tv,60
+B1119,22,Tamil Nadu,Female,1,20.9,2,tv,10
+B1120,24,delhi,Male,2,7.5,2,tv,86
+B1121,21,Karnataka,M,1,8.0,2,mobile,50
+B1122,19,Maharashtra,Female,2,22.4,2,tv,32
+B1123,57,Kerala,Male,3,5.0,2,tv,10
+B1124,66,Delhi,F,2,7.1,2,tv,91
+B1125,24,Karnataka,Male,1,6.1,4,tv,39
+B1126,30,Kerala,F,3,5.8,6,laptop,70
+B1127,47,Maharashtra,Female,1,5.8,5,laptop,13
+B1128,31,Delhi,F,1,34.1,3,tv,7
+B1129,73,Karnataka,F,1,6.6,4,mobile,96
+B1130,50,Karnataka,Male,2,15.2,3,tablet,54
+B1131,52,Delhi ,M,2,7.5,1,mobile,46
+B1132,20,Delhi,Female,1,14.1,5,mobile,62
+B1133,57,Delhi,F,2,8.9,4,mobile,15
+B1134,20,Karnataka,Female,1,14.7,3,laptop,85
+B1135,32,Maharashtra,Female,2,22.7,5,mobile,94
+B1136,66,Kerala,Female,2,10.1,4,tv,74
+B1137,57,karnataka,Male,2,13.8,2,laptop,19
+B1138,29,Karnataka,Male,1,23.2,4,mobile,1
+B1139,25,Kerala,F,1,22.4,5,mobile,93
+B1140,77,Maharashtra,Male,3,7.2,4,mobile,12
+B1141,33,Tamil Nadu,Male,1,30.1,1,mobile,58
+B1142,27,kerala,Other,2,17.6,4,mobile,24
+B1143,34,Kerala,M,1,15.2,3,laptop,8
+B1144,48,kerala,M,2,5.2,2,mobile,47
+B1145,78,Maharashtra,F,2,7.8,3,laptop,67
+B1146,54,Karnataka,Male,1,6.7,5,tv,82
+B1147,23,Karnataka,Male,2,12.9,1,mobile,54
+B1148,23,Tamil Nadu,Female,1,18.4,2,mobile,66
+B1149,78,Kerala,F,2,10.7,4,tv,83
+B1150,79,Delhi,Female,1,6.0,4,laptop,11
+B1151,68,Tamil Nadu,F,2,4.5,4,laptop,51
+B1152,35,Deli,Female,2,5.8,3,tv,22
+B1153,18,Maharashtra,F,1,16.9,5,mobile,17
+B1154,67,Maharashtra ,Male,2,4.1,1,mobile,62
+B1155,48,delhi,M,1,8.8,5,mobile,30
+B1156,29,Kerala,F,2,15.7,3,mobile,83
+B1157,58,Karnataka,M,2,14.0,2,mobile,75
+B1158,50,tamil nadu,Female,2,3.7,3,mobile,40
+B1159,42,Tamil Nadu,Male,3,12.2,2,mobile,94
+B1160,24,Karnataka ,M,2,18.0,5,mobile,60
+B1161,66,Maharashtra ,Female,3,6.4,3,mobile,69
+B1162,18,Maharashtra,F,1,23.5,4,tv,78
+B1163,40,Karnataka,M,1,12.2,3,mobile,52
+B1164,49,Tamil Nadu,F,1,9.4,2,tv,92
+B1165,31,Kerala ,M,1,29.2,2,laptop,78
+B1166,77,Tamil Nadu,Male,1,9.7,2,mobile,11
+B1167,41,Maharashtra,Male,1,11.8,2,mobile,37
+B1168,30,Delhi,M,1,9.7,4,mobile,35
+B1169,78,Maharashtra,Male,2,6.5,2,laptop,66
+B1170,35,Kerala,F,1,8.2,1,mobile,49
+B1171,52,Delhi,Female,2,10.2,1,mobile,69
+B1172,48,Maharashtra,F,2,5.8,3,tv,94
+B1173,21,Dlhi,Other,1,37.9,5,tv,17
+B1174,43,Maharashtra,Male,2,10.4,5,mobile,80
+B1175,63,Kerala,Male,1,11.1,3,tv,22
+B1176,77,Maharashtra,F,2,14.5,1,tv,56
+B1177,20,Delhi,M,2,18.3,3,mobile,82
+B1178,51,Delhi,F,1,13.3,5,tablet,47
+B1179,23,karnataka,Female,1,11.5,3,mobile,90
+B1180,63,Kerala ,F,2,6.4,4,mobile,65
+B1181,34,maharashtra,Female,2,14.3,6,tv,5
+B1182,36,Karnataka ,Female,1,16.9,3,mobile,35
+B1183,57,Karnataka,F,2,11.6,1,mobile,96
+B1184,24,Mahaashtra,F,3,12.8,3,tv,90
+B1185,30,karnataka,Male,3,7.5,2,mobile,60
+B1186,38,Delhi,M,1,14.4,1,mobile,56
+B1187,63,Maharashtra,M,1,16.8,4,tv,53
+B1188,18,Kerala,M,1,20.4,2,mobile,94
+B1189,47,Karnataka ,M,3,9.4,3,tv,20
+B1190,19,Karnataka,Other,2,25.4,6,mobile,25
+B1191,21,Maharashtra,F,1,15.8,6,tablet,44
+B1192,32,Maharashtra,Male,2,24.4,2,tv,47
+B1193,21,Tamil Nadu,Female,1,15.4,4,mobile,96
+B1194,22,Maharashtra ,M,2,6.0,2,tablet,42
+B1195,59,Karnataka,Female,2,3.8,2,mobile,84
+B1196,54,Tamil Nadu,F,3,16.2,2,tv,47
+B1197,40,Kerala,M,2,6.2,3,mobile,79
+B1198,18,karnataka,F,3,26.4,1,laptop,85
+B1199,48,Maharashtra,Male,2,16.1,2,laptop,74
+B1200,36,Krnataka,Male,3,6.4,4,laptop,59
+B1201,35,kerala,F,2,13.6,5,mobile,62
+B1202,31,Tamil Nadu,Male,1,18.0,3,tablet,94
+B1203,70,Maharashtra,M,2,9.2,2,tv,92
+B1204,34,Delhi,F,1,12.5,4,tablet,47
+B1205,67,Kerala,M,3,18.8,4,laptop,44
+B1206,47,Kerala,Female,1,9.6,1,laptop,89
+B1207,21,Maharashtra ,M,3,33.6,3,tv,29
+B1208,22,Maharashtra,F,2,22.8,3,mobile,41
+B1209,73,delhi,Female,1,8.0,3,mobile,87
+B1210,28,Karnataka,Female,2,5.0,3,laptop,33
+B1211,43,Kerala,Female,2,6.4,1,laptop,62
+B1212,61,Maharashtra,Female,1,2.3,1,mobile,40
+B1213,45,Tamil Nadu,Male,2,11.9,4,mobile,64
+B1214,23,Tamil Nadu,Female,2,14.7,1,mobile,53
+B1215,44,karnataka,M,2,20.9,4,mobile,75
+B1216,22,delhi,F,1,10.0,4,mobile,65
+B1217,73,Karnataka,Female,2,3.9,3,tablet,5
+B1218,70,Kerala,M,3,4.1,4,tv,34
+B1219,46,Karnataka ,Male,2,12.2,3,laptop,60
+B1220,70,Karnataka,F,1,3.8,2,mobile,14
+B1221,18,karnataka,M,3,40.6,3,laptop,17
+B1222,23,Karnataka,F,2,14.0,4,tv,68
+B1223,43,Maharashtra,M,2,9.5,3,mobile,64
+B1224,58,Maharashtra,Female,1,2.4,4,mobile,28
+B1225,58,Maharashtra,M,2,4.7,3,laptop,4
+B1226,54,Maharashtra,Male,1,9.6,6,laptop,2
+B1227,32,Maharashtra,Female,1,5.6,3,mobile,51
+B1228,21,Kerala,Female,3,16.2,2,laptop,62
+B1229,20,Kerala,Female,1,13.2,4,tv,9
+B1230,47,Karnataka,Male,2,5.2,4,mobile,20
+B1231,30,Kerala,Female,2,1.5,3,mobile,7
+B1232,39,Maharashtra,Male,2,10.1,4,tablet,87
+B1233,50,Maharashtra,Male,1,10.3,1,mobile,34
+B1234,78,Karnataka,Female,1,6.4,1,mobile,21
+B1235,30,Kerala,M,2,21.6,1,tv,30
+B1236,18,Delhi,M,2,2.7,5,tv,39
+B1237,46,Delhi,M,2,9.5,2,mobile,70
+B1238,52,Delhi,F,1,5.4,3,tablet,10
+B1239,19,Maharashtra,Female,1,6.9,4,laptop,71
+B1240,26,Tamil Nadu,Male,2,14.6,2,mobile,62
+B1241,18,Tamil Nadu,Female,2,19.1,2,tv,26
+B1242,27,maharashtra,Female,1,9.2,1,laptop,78
+B1243,31,Karnataka,F,2,17.7,3,tv,39
+B1244,44,Maharashtra,Male,2,8.7,2,laptop,95
+B1245,42,Maharashtra,F,1,6.7,3,mobile,24
+B1246,36,Maharashtra,Male,2,6.4,4,mobile,10
+B1247,56,Kerala,Male,1,4.6,6,laptop,37
+B1248,36,Delhi,F,3,12.6,3,mobile,52
+B1249,23,Maharashtra,Female,1,17.9,2,tv,49
+B1250,59,delhi,F,2,3.9,5,tv,64
+B1251,34,karnataka,M,3,18.9,4,laptop,90
+B1252,23,Maharashtra,Other,2,14.3,4,tv,72
+B1253,22,Maharashtra,F,1,14.8,2,tv,8
+B1254,38,delhi,Male,1,11.3,3,tv,23
+B1255,23,Delhi,F,2,18.2,4,tv,95
+B1256,47,Tamil Nadu,F,1,14.0,4,tv,1
+B1257,46,Kerala,Female,2,10.5,5,mobile,92
+B1258,22,Tamil Nadu,F,1,7.1,2,mobile,69
+B1259,69,karnataka,F,2,6.3,3,tv,68
+B1260,20,Maharashtra,M,3,12.3,2,laptop,40
+B1261,35,tamil nadu,Male,1,7.9,4,laptop,22
+B1262,54,tamil nadu,Male,2,16.9,4,laptop,29
+B1263,56,Karnataka,Male,2,9.1,3,mobile,10
+B1264,18,Krala,Male,3,34.3,2,mobile,14
+B1265,36,Karnataka,M,1,7.2,5,mobile,37
+B1266,53,Karnataka,Female,2,16.4,5,laptop,1
+B1267,63,Karnataka,Male,3,8.0,5,mobile,42
+B1268,26,Kerala,Other,2,11.1,4,laptop,90
+B1269,47,Tamil Nadu ,Male,1,17.2,1,tv,21
+B1270,54,Kerala,M,2,20.5,5,tv,75
+B1271,37,Maharashtra,M,2,12.3,2,tv,43
+B1272,63,Deli,Female,1,5.0,2,mobile,9
+B1273,57,Karnataka,F,2,15.3,5,mobile,61
+B1274,70,karnataka,F,2,3.9,2,tablet,64
+B1275,18,Tamil Nadu,Female,2,16.8,3,laptop,64
+B1276,61,Delhi,M,1,7.9,2,tv,68
+B1277,20,Karnataka ,M,2,13.2,1,tablet,10
+B1278,77,Karnataka,Male,1,5.4,1,laptop,32
+B1279,20,Keala,M,2,41.4,1,mobile,55
+B1280,43,Karnataka,F,2,11.1,2,mobile,49
+B1281,46,Tamil Nadu,F,3,6.5,1,tablet,55
+B1282,20,Maharashtra,M,2,35.1,2,mobile,89
+B1283,52,Tamil Nadu,Female,1,16.1,4,tablet,21
+B1284,28,Karnataka,Female,3,3.5,1,mobile,32
+B1285,48,Maharashtra,F,2,4.1,4,mobile,52
+B1286,19,Mharashtra,Male,1,16.0,5,tv,31
+B1287,40,Tamil Nadu,Female,2,6.3,2,tv,50
+B1288,55,Delhi,Female,2,5.2,4,mobile,64
+B1289,29,Delhi,F,2,9.7,2,tablet,55
+B1290,64,Maharashtra,Male,1,3.5,3,mobile,77
+B1291,48,Tamil Nadu,Male,1,26.1,4,mobile,68
+B1292,44,Karnataka,Female,2,7.1,6,mobile,15
+B1293,49,Karnataka,F,1,15.1,3,laptop,16
+B1294,41,Delhi,Male,1,11.6,3,tablet,49
+B1295,61,Karnataka,Female,2,5.8,4,mobile,47
+B1296,37,Kerala,F,1,8.5,2,laptop,61
+B1297,35,Kerala,Female,1,7.8,2,mobile,70
+B1298,37,Delhi,Male,2,13.9,3,mobile,70
+B1299,35,karnataka,Male,2,16.5,2,tv,31
+B1300,32,Maharashtra,M,1,9.5,2,tv,75
+B1301,19,Karnataka ,Female,1,18.6,5,mobile,95
+B1302,24,Karnataka ,Male,1,21.1,2,laptop,78
+B1303,54,Delhi ,F,1,9.5,2,mobile,37
+B1304,29,Maharashtra,Female,2,16.5,5,tv,61
+B1305,31,Karnataka,M,1,23.6,2,mobile,77
+B1306,23,Tamil Nadu,F,2,10.4,2,mobile,50
+B1307,29,Delhi,M,2,18.2,2,tv,30
+B1308,37,Karnataka,M,3,23.4,3,mobile,26
+B1309,74,Kerala,Male,3,15.3,3,mobile,18
+B1310,54,Maharashtra,F,2,7.2,2,tv,91
+B1311,75,Maharashtra ,M,1,12.5,3,mobile,76
+B1312,46,Delhi,F,3,21.4,2,tv,74
+B1313,30,Karataka,Male,1,10.3,4,tablet,66
+B1314,29,Maharashtra,Male,2,8.1,2,tv,41
+B1315,47,Tamil Nadu,Female,1,16.1,2,laptop,31
+B1316,21,Tamil Nadu,Female,1,17.3,4,mobile,84
+B1317,47,Delhi,Female,3,19.2,1,tv,54
+B1318,18,Tamil Nadu,Female,1,23.1,4,tv,10
+B1319,69,Karnataka,Female,3,8.4,5,tv,1
+B1320,49,Dlhi,F,1,7.2,4,tv,42
+B1321,57,Maharashtra,Female,2,5.2,3,tablet,29
+B1322,49,Maharashtra,F,1,8.3,3,tv,42
+B1323,23,Maharashtra,M,2,14.3,4,mobile,41
+B1324,22,Kerala ,M,2,11.2,2,mobile,51
+B1325,79,Kerala,Female,2,11.7,1,tv,48
+B1326,44,Delhi,M,1,16.6,6,tablet,15
+B1327,23,Karnataka,Male,1,33.1,5,mobile,27
+B1328,25,kerala,M,1,9.5,2,tablet,58
+B1329,61,Tamil Nadu,Female,2,4.3,1,mobile,38
+B1330,39,Maharashtra,M,2,7.1,3,mobile,51
+B1331,74,Tamil Nadu,Male,3,2.9,5,tv,14
+B1332,50,Karnataka,Male,2,5.9,3,tv,64
+B1333,52,Maharashtra,F,1,10.2,4,laptop,38
+B1334,44,Kerala,M,1,7.7,5,tablet,73
+B1335,77,Maharashtra,F,2,4.3,1,mobile,62
+B1336,50,Delhi,Female,3,11.6,4,tablet,50
+B1337,23,Maharashtra,Male,3,15.0,1,tablet,19
+B1338,50,Tamil Nadu,F,1,13.3,1,mobile,31
+B1339,21,Maharashtra,Female,3,4.2,5,laptop,33
+B1340,69,Karnataka,Female,1,6.3,4,laptop,18
+B1341,27,Kerala,F,3,21.4,3,laptop,5
+B1342,39,Karntaka,Male,2,7.1,4,tablet,42
+B1343,19,Maarashtra,M,3,39.6,3,tv,75
+B1344,21,Tamil Nadu,M,2,27.7,1,mobile,29
+B1345,30,Delhi,Male,3,14.7,4,laptop,73
+B1346,78,Kerala,Male,2,13.3,1,tv,34
+B1347,22,Delhi,F,2,31.1,2,mobile,38
+B1348,22,Karnataka,F,1,21.6,2,mobile,72
+B1349,68,Tamil Nadu,Male,1,8.1,2,mobile,30
+B1350,21,Karnataka,F,2,5.0,1,mobile,27
+B1351,41,Karnataka,M,3,14.9,4,tv,82
+B1352,42,Maharashtra,Female,3,9.2,1,mobile,75
+B1353,62,Tamil Nadu,M,2,3.2,3,tv,21
+B1354,45,Maharashtra ,Female,2,9.5,2,mobile,41
+B1355,61,Karnataka,Female,1,6.6,6,tv,41
+B1356,23,Karnataka,Male,3,14.6,4,mobile,82
+B1357,18,tamil nadu,Female,1,9.6,1,mobile,79
+B1358,78,Maharashtra,M,1,16.5,4,tv,83
+B1359,27,Karnataka,Female,2,9.6,3,tv,29
+B1360,24,Maharashtra,Male,1,16.8,2,tv,37
+B1361,21,Karnataka,Male,1,17.6,3,laptop,69
+B1362,67,Kerala,F,1,11.0,3,tv,10
+B1363,26,Maharashtra,Female,1,25.0,4,tablet,57
+B1364,20,Maharashtra,Male,3,31.3,1,mobile,68
+B1365,22,Kerala,F,3,14.9,3,mobile,60
+B1366,58,Delhi,M,2,14.1,3,tv,43
+B1367,64,Kerala,M,1,13.3,3,mobile,52
+B1368,80,Kerala,Female,3,9.4,3,mobile,38
+B1369,31,Tamil Nadu,Male,1,6.2,4,mobile,35
+B1370,69,Kerala,Female,3,2.0,2,mobile,56
+B1371,51,Karnataka,M,2,6.8,4,laptop,65
+B1372,22,Karnataka,Female,2,9.8,3,mobile,74
+B1373,39,Karnataka,M,1,8.9,2,tv,11
+B1374,57,kerala,Male,2,15.5,4,tv,76
+B1375,23,Delhi,Male,2,10.8,1,tv,20
+B1376,62,Maharashtra,M,1,17.8,2,tv,2
+B1377,29,Maharashtra,M,2,26.4,2,mobile,64
+B1378,19,Maharashtra ,Male,2,40.3,4,tv,15
+B1379,28,maharashtra,Female,2,9.3,1,tablet,62
+B1380,64,Karnataa,Male,1,6.3,3,tv,90
+B1381,29,Delhi,F,2,8.3,4,mobile,50
+B1382,20,Kerala,Female,1,12.7,3,mobile,87
+B1383,47,Delhi,M,1,11.8,3,tv,47
+B1384,29,Delhi,M,2,22.2,1,mobile,30
+B1385,21,Karnataka,F,1,22.8,4,tv,43
+B1386,18,Tamil Nadu,F,3,12.6,1,mobile,8
+B1387,34,Karnataka,F,2,8.3,5,mobile,72
+B1388,80,Delhi ,M,1,6.1,4,mobile,7
+B1389,18,Delhi,Male,1,21.3,3,tv,21
+B1390,41,Delhi,Female,1,12.5,2,laptop,29
+B1391,50,maharashtra,Male,2,10.7,4,laptop,33
+B1392,31,Karnataka,Female,1,8.7,2,laptop,18
+B1393,40,Tamil Nadu,Female,3,5.3,2,mobile,76
+B1394,43,Karnataka,M,3,7.4,4,laptop,64
+B1395,31,Karnataka,Female,1,28.7,4,laptop,72
+B1396,78,Tamil Nadu,M,2,5.3,2,mobile,81
+B1397,19,Delhi,Female,3,20.8,3,mobile,44
+B1398,70,Karnataka,F,1,10.6,2,tablet,68
+B1399,67,Delhi,Female,2,5.6,6,tv,69
+B1400,50,maharashtra,Male,1,23.9,4,mobile,24
+B1401,49,kerala,Female,3,6.1,4,mobile,7
+B1402,36,Delhi,M,2,20.4,4,tablet,38
+B1403,73,Tamil Nadu,M,2,12.6,5,mobile,65
+B1404,46,Tamil Nadu,Male,1,8.3,2,tv,34
+B1405,43,Maharashtra,Female,2,8.6,4,laptop,83
+B1406,77,Maharashtra,Male,3,5.7,3,mobile,9
+B1407,39,Karnataka,Male,2,3.6,2,mobile,21
+B1408,59,Delhi,Female,3,12.0,2,tablet,65
+B1409,56,Delhi,Female,3,2.1,4,mobile,69
+B1410,41,Kerala ,Female,1,6.4,2,tv,90
+B1411,50,Deli,F,1,26.8,3,mobile,41
+B1412,42,Maharashtra,M,2,8.1,2,mobile,54
+B1413,34,Karnataka,F,1,28.8,2,tv,41
+B1414,25,Kerala,Male,3,21.3,3,mobile,35
+B1415,45,Maharashtra,Female,2,24.3,3,mobile,83
+B1416,51,Maharashtra,F,2,4.1,2,tv,81
+B1417,18,Delhi,M,1,22.2,6,tv,71
+B1418,48,Delhi,M,1,11.8,2,mobile,25
+B1419,24,Maharashtra,Male,2,16.3,6,tv,87
+B1420,24,Delhi,Male,1,10.5,2,mobile,77
+B1421,19,Maharashtra,Female,2,32.4,2,mobile,56
+B1422,19,Kerala,M,2,15.2,4,laptop,30
+B1423,35,Delhi,F,1,18.9,2,laptop,63
+B1424,32,Maharashtra,M,2,17.3,2,laptop,21
+B1425,75,Kerala,Female,3,11.4,5,mobile,51
+B1426,65,Delhi,Male,1,6.9,2,mobile,45
+B1427,55,Karnataka,Female,1,4.5,1,mobile,35
+B1428,32,Tamil Nadu,F,2,10.0,2,tablet,46
+B1429,58,Tamil Nadu ,M,1,9.5,4,tv,32
+B1430,21,Tamil Nadu,M,1,33.0,1,tablet,32
+B1431,26,Maharashtra,M,1,23.9,2,mobile,91
+B1432,77,Delhi,Female,2,4.0,3,mobile,27
+B1433,67,kerala,Female,2,10.5,3,tv,82
+B1434,73,maharashtra,F,2,6.3,5,tv,64
+B1435,24,Kerala,Female,1,9.9,5,laptop,23
+B1436,57,Kerala ,Female,1,4.4,2,mobile,10
+B1437,40,Kerala,M,1,11.0,2,mobile,76
+B1438,24,Karnataka,F,1,14.0,3,mobile,36
+B1439,37,Karnataka,Male,2,11.0,3,tablet,34
+B1440,42,Karnataka,F,2,5.6,3,mobile,21
+B1441,49,Kerala,Female,3,12.1,2,mobile,18
+B1442,23,Maharashtra,Female,1,9.2,4,tablet,79
+B1443,77,Tamil Nadu,Female,1,6.7,1,mobile,86
+B1444,37,maharashtra,F,3,12.3,2,tv,92
+B1445,43,karnataka,M,2,12.8,2,mobile,50
+B1446,34,Karnataka,F,1,18.5,4,mobile,25
+B1447,22,Karnataka,Male,2,9.1,3,mobile,27
+B1448,29,Delhi,Female,2,14.6,2,laptop,49
+B1449,26,Tamil Nadu,M,1,12.4,6,tv,72
+B1450,35,Maharashtra,Male,1,8.7,3,mobile,93
+B1451,36,Karnaaka,F,1,12.3,5,laptop,3
+B1452,25,Maharashtra,Male,1,26.0,1,mobile,18
+B1453,37,Tamil Nadu,Male,1,7.3,4,tv,93
+B1454,39,Delhi,Female,3,3.2,5,tv,14
+B1455,79,Tamil Nadu,M,1,11.0,2,mobile,40
+B1456,38,Maharashtra,F,1,6.0,3,tv,12
+B1457,51,Karnataka,Female,2,10.0,3,tablet,72
+B1458,68,Karnataka,Male,2,7.2,4,mobile,21
+B1459,48,Karnataka,Male,2,15.8,2,mobile,28
+B1460,21,Karnataka,F,2,10.8,6,tv,2
+B1461,46,Delhi,F,1,5.8,4,mobile,90
+B1462,34,Tamil Nadu ,M,1,15.7,3,mobile,42
+B1463,31,Delhi,M,2,30.4,3,tv,39
+B1464,50,Delhi,Male,2,24.1,2,tv,50
+B1465,21,Karnataka,F,2,8.1,3,mobile,28
+B1466,27,Maharashtra,F,2,8.0,3,tablet,86
+B1467,71,Karnataka,Male,2,7.0,3,mobile,72
+B1468,23,Maharashtra,F,1,9.9,2,laptop,83
+B1469,74,Kerala,Male,2,15.3,3,tablet,16
+B1470,60,karnataka,Female,1,5.1,3,laptop,31
+B1471,33,Karnataka,M,1,4.6,5,tablet,80
+B1472,33,Tamil Nadu,M,2,19.9,2,tv,65
+B1473,59,Karnataka,Male,2,9.5,6,tv,52
+B1474,52,Maharashtra,M,3,9.1,5,mobile,24
+B1475,62,Delhi,M,1,6.3,4,tv,64
+B1476,21,Maharashra,Female,1,21.3,4,laptop,57
+B1477,41,Karnataka,F,1,8.7,3,tv,38
+B1478,28,Maharashtra,Female,1,7.3,3,laptop,96
+B1479,60,Delhi,M,2,2.3,4,tv,80
+B1480,50,Kerala,F,1,6.7,3,laptop,88
+B1481,69,Karnataka,Female,2,8.0,2,mobile,26
+B1482,37,Maharashtra,Male,2,12.1,3,mobile,43
+B1483,34,Maharashtra,Male,1,6.4,5,mobile,15
+B1484,66,Maharashtra,F,3,4.7,1,laptop,49
+B1485,54,Karnataka,M,3,30.2,1,laptop,66
+B1486,28,Tamil Nadu,F,1,31.5,2,mobile,59
+B1487,67,Kerala,F,1,8.2,2,mobile,57
+B1488,48,Maharashtra,F,1,6.2,3,tv,47
+B1489,68,Maharashtra,Male,3,7.9,5,tv,10
+B1490,54,Tamil Nadu,M,3,7.9,2,tablet,82
+B1491,51,Kerala,F,1,8.7,2,laptop,69
+B1492,52,Maharashtra,F,1,8.7,2,mobile,36
+B1493,25,Karnataka,Female,2,24.4,2,tv,61
+B1494,52,Tamil Nadu,Male,2,15.5,4,mobile,92
+B1495,26,Karnataka,M,2,21.7,3,mobile,2
+B1496,68,Kerala,F,2,12.4,4,mobile,23
+B1497,42,Delhi,Male,2,8.0,3,mobile,24
+B1498,43,Kerala,Female,3,12.3,2,tv,38
+B1499,21,Karnataka,Male,2,14.9,4,tv,58
+B1500,63,Tamil Nadu,Male,1,7.0,2,tablet,29
+B1501,32,Maharashtra,M,2,11.0,1,tablet,74
+B1502,32,Karnataka ,M,3,7.8,1,laptop,16
+B1503,67,karnataka,Male,2,4.6,4,mobile,62
+B1504,22,delhi,Female,2,18.5,4,tv,94
+B1505,29,maharashtra,F,3,3.8,1,tv,26
+B1506,26,Delhi,Female,2,21.1,1,mobile,47
+B1507,23,Kerala,Male,1,8.7,4,laptop,53
+B1508,36,Maharashtra,F,2,26.4,2,tv,31
+B1509,74,Maharashtra,Female,2,8.2,2,mobile,94
+B1510,77,Delhi,M,2,4.0,3,tv,50
+B1511,25,Delhi,Male,2,5.0,3,tv,40
+B1512,50,Kerala,F,1,7.9,2,mobile,29
+B1513,28,Karnataka,Male,1,12.1,3,mobile,62
+B1514,18,Maharashtra,F,3,27.6,3,tv,55
+B1515,20,Delhi,F,1,20.3,3,tv,51
+B1516,20,Karnataka,Female,2,13.5,2,mobile,36
+B1517,61,Maharashtra,Female,2,11.8,1,mobile,31
+B1518,31,kerala,F,2,21.4,3,mobile,68
+B1519,39,Karnataka,Female,2,24.4,3,mobile,4
+B1520,21,karnataka,Female,3,13.7,3,mobile,28
+B1521,79,Delhi ,Male,1,2.0,3,laptop,27
+B1522,41,Kerala,Male,1,16.7,3,mobile,87
+B1523,78,Kerala,Male,2,6.1,3,tv,63
+B1524,49,Maharashtra,F,1,10.2,4,mobile,74
+B1525,46,Maharashtra,Female,2,10.6,3,tv,29
+B1526,31,Delhi,F,2,14.0,4,tv,84
+B1527,55,Tamil Nadu ,Male,3,14.7,4,tv,66
+B1528,31,Maharashtra,M,2,14.1,6,mobile,49
+B1529,37,Delhi,M,1,8.4,1,laptop,9
+B1530,35,Karnataka,Male,1,6.9,5,laptop,30
+B1531,65,Tamil Nadu,Male,3,24.7,2,mobile,40
+B1532,34,Taml Nadu,Male,2,16.0,2,mobile,8
+B1533,65,Tamil Nadu,Female,2,11.2,2,mobile,53
+B1534,46,kerala,M,1,13.3,4,laptop,49
+B1535,75,Maharashtra,M,1,3.3,1,mobile,48
+B1536,32,Maharashtra,Female,3,9.9,1,laptop,49
+B1537,75,Maharashtra,F,2,19.2,2,mobile,45
+B1538,30,Karnataka,Male,2,21.0,3,laptop,61
+B1539,40,Karnataka,Female,1,9.1,2,mobile,66
+B1540,18,Maharashtra,Female,2,13.8,3,laptop,88
+B1541,61,Kerala ,Female,2,4.5,2,tv,84
+B1542,24,karnataka,Female,2,10.2,2,mobile,4
+B1543,49,Kerala,M,2,17.7,1,tv,23
+B1544,20,Maharashtra,M,3,19.6,2,tv,16
+B1545,21,Karnataka,F,2,18.3,4,laptop,66
+B1546,31,Karnataka,F,2,18.2,5,tv,3
+B1547,35,Maharashtra,M,2,40.2,3,mobile,57
+B1548,75,Tamil Nadu,F,1,16.5,3,mobile,61
+B1549,33,Karnataka,F,2,18.9,2,mobile,79
+B1550,34,Maharashtra,Male,1,10.0,2,tablet,25
+B1551,51,Maharashtra,Male,3,15.3,2,mobile,68
+B1552,33,Karnataka,F,2,13.0,6,laptop,68
+B1553,31,Keala,M,1,12.9,2,tv,91
+B1554,39,Karnataka,M,2,6.2,3,tv,89
+B1555,70,delhi,Male,2,6.1,4,mobile,14
+B1556,54,Karnataka,Female,2,5.8,3,laptop,48
+B1557,35,Karnataka,Male,1,9.5,3,tablet,93
+B1558,76,Maharashtra ,F,1,6.8,1,laptop,48
+B1559,25,Maharashtra,F,3,14.9,5,mobile,77
+B1560,24,Karnataka,M,2,5.2,4,mobile,19
+B1561,35,Karnataka,Female,1,11.8,3,tv,21
+B1562,23,Keala,M,2,14.8,1,laptop,22
+B1563,58,Dlhi,F,2,10.8,6,tv,15
+B1564,52,Karnataka,Female,3,14.3,3,tv,26
+B1565,23,Maharashtra,Male,2,18.7,5,tv,75
+B1566,29,Delhi,Male,2,23.3,2,tablet,18
+B1567,60,Karnataka,F,1,16.3,4,tv,96
+B1568,33,Maharashtra,M,2,23.8,2,mobile,36
+B1569,80,Maharashtra,Male,2,24.2,4,tv,85
+B1570,54,Delhi,F,1,11.0,4,tv,72
+B1571,36,Tamil Nadu,F,2,8.7,1,tv,56
+B1572,70,Karnataka,F,2,18.3,5,tv,74
+B1573,35,Karnataka,Female,2,7.2,2,tv,25
+B1574,63,Karnataka,F,1,9.6,5,mobile,76
+B1575,18,Kerala,M,2,36.9,4,mobile,54
+B1576,41,Tamil Nadu,M,3,15.1,6,mobile,61
+B1577,47,Maharashtra,M,1,16.8,4,tv,85
+B1578,66,Maharashtra,F,1,8.1,1,tv,76
+B1579,20,Maharashtra,M,2,17.4,3,mobile,22
+B1580,47,Tamil Nadu,M,2,9.3,2,tv,70
+B1581,61,Karnataka,M,2,9.5,1,tv,11
+B1582,22,Kerala,F,3,26.9,2,tv,59
+B1583,43,Mahaashtra,Female,1,10.5,3,mobile,57
+B1584,23,Maharashtra,F,1,12.2,4,tv,18
+B1585,41,Maharashtra,Male,1,14.7,3,tv,66
+B1586,62,Maharashtra,Male,1,12.1,1,mobile,57
+B1587,22,Delhi,Male,2,13.5,2,tablet,79
+B1588,42,Maharashtra,Male,3,19.7,3,tablet,34
+B1589,62,Karnataka ,Other,3,3.9,4,mobile,3
+B1590,24,maharashtra,F,2,10.6,2,tv,4
+B1591,28,Delhi,F,1,11.2,2,tv,13
+B1592,75,Karnataka,F,1,13.3,3,tv,94
+B1593,22,Maharashtra,F,2,33.4,4,mobile,39
+B1594,44,Kerala,Male,1,7.3,4,mobile,33
+B1595,42,Kerala ,Female,2,5.5,5,tv,6
+B1596,75,Karnataka,Female,1,3.9,3,tablet,94
+B1597,21,Delhi,Male,2,22.4,5,mobile,71
+B1598,31,Karnataka,Female,1,22.0,4,tv,39
+B1599,28,Delhi,Female,3,12.1,5,tv,87
+B1600,29,Karnataka,Male,2,6.1,3,tv,79
+B1601,39,maharashtra,Female,1,18.0,5,mobile,62
+B1602,29,Maharashtra,F,2,12.2,5,mobile,79
+B1603,30,delhi,F,2,14.7,2,tv,22
+B1604,73,Tamil Ndu,Female,2,6.5,2,tv,13
+B1605,55,Karnataka,Female,1,15.6,2,mobile,78
+B1606,58,Delhi ,Female,2,10.5,4,mobile,94
+B1607,62,Maharashtra,Male,2,5.2,6,tablet,90
+B1608,40,Tamil Nadu,Male,1,16.2,6,tv,29
+B1609,50,Karnataka,Male,2,9.9,4,mobile,17
+B1610,37,Karnatka,F,1,5.2,5,laptop,67
+B1611,60,delhi,Male,2,12.4,5,mobile,51
+B1612,65,Kerala,Female,1,13.4,4,tv,51
+B1613,74,Maharashtra,Female,3,10.5,1,mobile,86
+B1614,35,Maharashtra,M,1,6.6,3,tv,74
+B1615,80,Tamil Nadu,Male,1,5.7,1,mobile,50
+B1616,33,maharashtra,Male,3,16.1,6,mobile,37
+B1617,67,Karnataka,M,1,8.1,3,tv,74
+B1618,44,Karnataka,M,3,9.9,5,mobile,75
+B1619,19,Karnataka,Male,1,9.3,5,tv,2
+B1620,80,Tamil Nadu,Female,1,9.4,3,tv,86
+B1621,45,Maharashtra,Male,2,8.0,5,mobile,41
+B1622,62,Karnataka,F,2,4.7,2,mobile,18
+B1623,51,delhi,F,2,9.4,3,tv,44
+B1624,77,Keraa,M,2,6.2,1,tv,91
+B1625,50,maharashtra,F,3,22.3,3,mobile,13
+B1626,27,Maharashtra,Male,2,7.5,3,tv,72
+B1627,39,karnataka,Male,2,3.6,5,tablet,17
+B1628,42,Maharashtra ,Female,2,7.5,2,mobile,42
+B1629,47,Delhi,M,1,13.3,1,laptop,25
+B1630,22,Kerala,F,1,4.6,3,mobile,93
+B1631,46,Tamil Nadu,F,2,11.4,4,mobile,24
+B1632,55,Kerala,F,2,7.9,2,mobile,65
+B1633,23,Maharashtra,F,2,11.1,2,mobile,58
+B1634,47,Delhi,M,2,11.1,3,mobile,78
+B1635,30,Maharashtra,M,2,28.6,2,mobile,13
+B1636,44,Kerala,F,2,2.8,5,tv,87
+B1637,45,Maharashtra,Male,3,6.4,3,mobile,91
+B1638,31,Karnataka,Female,1,10.5,4,tablet,67
+B1639,79,Kerala,F,3,4.1,4,mobile,83
+B1640,25,tamil nadu,M,2,3.3,5,mobile,7
+B1641,73,Delhi,Female,2,9.3,1,tv,38
+B1642,52,Kerala,F,2,14.5,3,mobile,79
+B1643,70,delhi,F,1,7.9,3,tv,71
+B1644,24,Tamil Nadu,Male,1,2.9,4,tablet,62
+B1645,39,Delhi,Male,2,12.8,4,mobile,61
+B1646,20,Maharashtra,Female,1,6.0,2,mobile,70
+B1647,24,Delhi,Female,1,7.9,5,tv,40
+B1648,67,Maharashtra,Female,2,12.9,3,mobile,30
+B1649,53,Delhi,M,2,11.5,1,tv,91
+B1650,70,Maharashtra,Male,1,9.5,3,tv,19
+B1651,77,Kerala,Male,1,7.0,3,laptop,35
+B1652,31,Kerla,Male,2,10.5,2,tv,64
+B1653,69,Maharashtra,M,1,8.1,3,mobile,90
+B1654,34,Delhi,Female,1,12.8,3,tv,72
+B1655,58,Delhi,Female,1,6.1,3,laptop,95
+B1656,35,Maharashtra,F,1,13.2,2,mobile,16
+B1657,23,delhi,Male,1,34.5,2,laptop,19
+B1658,42,Maharashtra,M,2,22.7,1,tv,84
+B1659,63,Karnataka,Female,2,8.6,4,tv,72
+B1660,22,Tamil Nadu,M,1,23.0,2,mobile,6
+B1661,23,Delhi,Male,2,19.1,2,tv,74
+B1662,70,Delhi ,Female,2,6.8,4,laptop,77
+B1663,29,Maarashtra,F,1,6.5,4,mobile,71
+B1664,29,Karnataka,Female,3,14.9,2,tv,12
+B1665,57,Maharashra,M,3,7.1,5,mobile,20
+B1666,80,Kerala,M,2,9.1,3,mobile,21
+B1667,23,Kerala,Female,2,16.9,1,mobile,14
+B1668,80,Kerala,Female,2,9.9,2,laptop,1
+B1669,55,Tamil Nadu,Female,1,12.0,1,laptop,9
+B1670,20,Karnataka,Female,1,38.3,2,tv,85
+B1671,38,Maharashtra,Female,1,16.6,5,laptop,40
+B1672,37,Kerala,Female,2,4.3,1,tablet,4
+B1673,58,Maharashtra,Male,1,11.0,3,laptop,52
+B1674,42,Maharashtra,Female,2,5.2,2,mobile,65
+B1675,41,Delhi,F,3,9.8,2,mobile,92
+B1676,34,Tamil Nadu,F,1,5.0,2,mobile,57
+B1677,56,Karnataka ,F,2,7.6,3,tv,36
+B1678,52,Maharashtra,M,1,8.2,1,mobile,51
+B1679,19,Maharashtra,Male,1,39.8,1,tv,52
+B1680,32,Kerala,Female,1,19.5,5,mobile,28
+B1681,23,Maharashtra,F,2,36.2,3,mobile,28
+B1682,47,Maharashtra,Female,1,4.2,2,mobile,32
+B1683,75,Karnataka,M,3,4.9,1,tv,26
+B1684,41,Kerala,Male,2,13.8,5,tv,94
+B1685,28,Tamil Nadu,Female,2,18.4,2,mobile,2
+B1686,75,Tamil Nadu,Female,2,6.0,4,laptop,61
+B1687,27,Delhi,F,1,10.6,5,mobile,16
+B1688,30,Delhi,Female,2,9.7,3,mobile,86
+B1689,60,Karnataka,Female,3,13.9,2,mobile,62
+B1690,54,maharashtra,Male,1,4.7,1,laptop,92
+B1691,79,Karnatka,Female,1,1.5,3,mobile,50
+B1692,23,Kerala,Female,1,20.3,3,tv,32
+B1693,21,Kerala,M,1,17.0,2,mobile,69
+B1694,43,Kerala,Female,2,12.8,4,tv,47
+B1695,57,Maharashtra,Other,1,18.0,5,mobile,60
+B1696,62,Karnataka,F,2,2.5,2,laptop,79
+B1697,39,Karnataka,Other,2,5.7,4,laptop,79
+B1698,31,Delhi,Other,1,39.5,6,mobile,59
+B1699,39,Delhi,M,1,10.7,4,mobile,46
+B1700,22,Tamil Nadu,Male,2,8.2,3,mobile,36
+B1701,63,Karnataka,M,2,16.8,3,mobile,20
+B1702,76,Delhi,F,2,18.5,2,mobile,47
+B1703,26,Maharashtra,F,1,14.8,2,tv,3
+B1704,48,Maharashtra ,F,1,14.6,4,mobile,75
+B1705,51,karnataka,F,2,5.1,5,tv,80
+B1706,29,Tamil Nadu,F,3,13.3,3,tv,61
+B1707,53,Maharashtra,Male,1,5.1,2,laptop,84
+B1708,23,Delhi ,M,1,37.6,5,tv,39
+B1709,60,Tamil Nadu,M,2,5.7,1,tv,12
+B1710,23,Delhi,M,2,20.6,3,tv,29
+B1711,47,Keala,F,2,4.6,3,laptop,68
+B1712,63,delhi,Female,3,5.5,4,laptop,64
+B1713,28,maharashtra,Female,1,10.1,3,laptop,70
+B1714,37,Karnataka,F,1,15.7,3,tv,80
+B1715,47,Karnataka,Male,1,11.9,2,mobile,43
+B1716,37,Maharashtra,F,3,19.7,2,tv,40
+B1717,21,Maharastra,F,2,24.9,5,tv,38
+B1718,22,Kerala,F,1,36.4,3,mobile,67
+B1719,20,Karnataka,Male,2,9.9,3,laptop,77
+B1720,23,karnataka,Female,2,7.4,3,mobile,75
+B1721,42,Delhi,M,2,5.6,4,laptop,48
+B1722,23,Karnataka,F,1,5.6,2,mobile,62
+B1723,32,Karnataka,M,2,13.9,5,laptop,44
+B1724,34,Tamil Nadu,F,1,31.9,1,tablet,89
+B1725,24,Maharashtra,M,3,21.8,3,laptop,82
+B1726,18,Karnataka ,Male,1,28.2,4,mobile,41
+B1727,37,Maharashtra,Male,1,7.6,2,tv,16
+B1728,58,Karnataka,Male,1,13.5,4,mobile,80
+B1729,59,Maharashtra,Female,1,11.5,2,mobile,73
+B1730,30,Maharashtra,M,3,10.4,4,mobile,64
+B1731,67,Maharashtra,F,3,13.3,2,tv,56
+B1732,27,Maharashtra,F,1,15.9,5,tv,60
+B1733,27,Maharashtra,F,2,9.0,2,tv,18
+B1734,44,Maharashtra ,M,3,3.8,3,tv,70
+B1735,22,Karnataka,M,1,17.2,2,mobile,61
+B1736,25,kerala,Female,3,20.4,3,tv,91
+B1737,27,Taml Nadu,M,3,10.2,3,tv,78
+B1738,23,Karnataka,F,3,14.6,3,tv,19
+B1739,29,tamil nadu,Other,2,8.5,3,laptop,96
+B1740,18,Tamil Nadu,M,2,18.2,2,laptop,94
+B1741,24,Kerala,Female,2,19.7,4,tv,8
+B1742,30,Kerala,F,3,6.9,4,mobile,95
+B1743,71,Maharashtra,Female,1,2.9,2,mobile,21
+B1744,30,kerala,F,3,15.8,1,tv,81
+B1745,25,Karnataka,Male,1,6.3,2,tv,1
+B1746,19,Maharashtra,F,2,26.4,3,mobile,33
+B1747,39,Maharashtra,Male,1,25.3,1,tv,1
+B1748,27,Maharashtra,Male,3,17.0,4,mobile,41
+B1749,68,Karnataka,Male,3,4.4,3,tv,30
+B1750,25,karnataka,Female,3,21.2,2,mobile,84
+B1751,29,Maharashtra,Female,3,7.5,2,tv,43
+B1752,49,Delhi,M,3,8.8,3,tv,31
+B1753,74,Maharashtra,M,2,12.4,4,tv,83
+B1754,36,Karnataka,Male,2,3.6,3,tv,9
+B1755,20,Kerala,F,3,23.6,4,mobile,79
+B1756,75,Maharashtra,Male,1,4.2,2,mobile,9
+B1757,20,Tamil Nadu,F,2,16.0,3,laptop,11
+B1758,58,Tamil Nadu,Male,1,7.3,5,tablet,83
+B1759,76,maharashtra,Female,1,1.7,1,tablet,82
+B1760,56,Kerala,Male,1,5.7,4,tv,84
+B1761,78,tamil nadu,F,3,6.2,2,tablet,74
+B1762,28,Delhi,F,2,10.9,4,mobile,55
+B1763,29,Karnataka,Male,3,10.8,1,tv,82
+B1764,54,Maharashtra,M,3,22.4,4,laptop,78
+B1765,41,Delhi ,F,2,5.3,2,tv,60
+B1766,32,Tamil Nadu,Female,1,9.7,3,mobile,5
+B1767,21,Tamil Ndu,Female,2,7.2,1,tv,33
+B1768,39,Tamil Nadu,Male,2,18.1,6,tablet,2
+B1769,60,Karnataka ,M,2,10.9,2,mobile,56
+B1770,28,Tamil Nadu ,F,1,3.4,3,laptop,36
+B1771,19,Kerala,F,1,14.6,6,tv,60
+B1772,21,Kerala,M,2,13.6,5,mobile,15
+B1773,53,Tamil Nadu,M,2,11.0,6,mobile,80
+B1774,55,karnataka,F,1,7.3,2,laptop,3
+B1775,29,Karnataka,F,2,18.7,4,tv,5
+B1776,58,Karataka,Male,2,3.9,4,laptop,76
+B1777,53,Maharashtra,Male,1,18.7,2,mobile,88
+B1778,40,tamil nadu,F,2,10.4,5,tv,57
+B1779,68,Maharashtra,Male,1,10.0,4,tv,93
+B1780,35,Maharashtra,F,2,7.9,4,tablet,59
+B1781,18,Tamil Nadu,Male,2,26.0,3,mobile,71
+B1782,54,Maharashtra,Female,2,9.4,3,mobile,40
+B1783,54,Delhi ,F,1,4.1,1,mobile,65
+B1784,54,Delhi,M,1,15.3,3,mobile,68
+B1785,75,Tamil Nadu,Female,1,8.3,2,tv,73
+B1786,54,Maharashtra,Female,1,5.9,2,mobile,57
+B1787,28,Tamil Nadu,Female,1,11.2,4,mobile,38
+B1788,34,karnataka,Female,2,6.9,3,laptop,41
+B1789,80,Maharashtra,Male,1,7.4,4,tv,96
+B1790,64,Delhi,M,1,3.0,6,tv,84
+B1791,73,Karnataka,F,1,9.3,6,laptop,58
+B1792,57,Maharastra,Male,2,7.4,6,tv,10
+B1793,69,Maharashtra,Female,2,10.6,1,tv,66
+B1794,71,Tamil Nadu,Male,2,17.2,1,mobile,15
+B1795,26,Maharashtra,F,3,19.9,1,tv,41
+B1796,35,Karnataka ,M,1,10.9,4,mobile,7
+B1797,66,Delhi,Male,1,5.6,4,laptop,31
+B1798,39,Tamil Nadu,Female,1,4.3,4,mobile,6
+B1799,55,Kerala,M,1,14.5,2,tv,63

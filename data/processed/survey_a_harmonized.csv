@@ -1,0 +1,2501 @@
+respondent_id,age_bracket,age,region,gender,income_band,weekly_hours,household_size,primary_device,tenure_months
+A0000,25-34,29.5,Tamil Nadu,M,Low,9.5,2,mobile,60.0
+A0001,65+,70.0,Maharashtra,M,Low,7.0,5,tv,12.0
+A0002,18-24,21.0,Tamil Nadu,F,Medium,24.0,4,tv,72.0
+A0003,18-24,21.0,Maharashtra,F,Low,13.5,3,mobile,42.0
+A0004,25-34,29.5,Tamil Nadu,F,Medium,16.0,3,tv,24.0
+A0005,35-44,39.5,Kerala,F,Medium,7.0,5,tv,6.0
+A0006,18-24,21.0,Karnataka,F,Medium,11.5,2,tablet,48.0
+A0007,25-34,29.5,Tamil Nadu,F,Low,7.5,4,mobile,18.0
+A0008,18-24,21.0,Maharashtra,F,High,21.5,5,tv,6.0
+A0009,18-24,21.0,Delhi,M,High,49.5,3,laptop,30.0
+A0010,25-34,29.5,Maharashtra,M,Low,14.0,5,mobile,48.0
+A0011,45-54,49.5,Kerala,F,Medium,22.0,5,laptop,90.0
+A0012,18-24,21.0,Karnataka,M,Medium,4.0,3,mobile,18.0
+A0013,25-34,29.5,Delhi,M,High,25.5,4,laptop,48.0
+A0014,18-24,21.0,Karnataka,Other,Medium,25.0,2,laptop,30.0
+A0015,35-44,39.5,Karnataka,M,Low,10.0,6,laptop,90.0
+A0016,35-44,39.5,Karnataka,M,High,9.0,3,mobile,24.0
+A0017,35-44,39.5,Maharashtra,F,Medium,8.0,5,mobile,84.0
+A0018,45-54,49.5,Kerala,F,Low,6.5,3,mobile,48.0
+A0019,35-44,39.5,Karnataka,M,Low,6.0,2,tv,84.0
+A0020,18-24,21.0,Delhi,F,Medium,5.5,3,laptop,36.0
+A0021,55-64,59.5,Maharashtra,F,Medium,5.5,2,mobile,48.0
+A0022,18-24,21.0,Delhi,M,Medium,23.0,5,mobile,72.0
+A0023,55-64,59.5,Kerala,F,Medium,7.0,3,mobile,18.0
+A0024,65+,70.0,Karnataka,M,High,11.5,2,laptop,42.0
+A0025,18-24,21.0,Delhi,M,Low,9.5,3,mobile,18.0
+A0026,65+,70.0,Karnataka,F,Low,8.0,6,laptop,60.0
+A0027,25-34,29.5,Karnataka,F,Low,10.0,3,tv,24.0
+A0028,18-24,21.0,Maharashtra,M,High,6.5,2,mobile,12.0
+A0029,35-44,39.5,Karnataka,M,High,9.0,5,tablet,0.0
+A0030,45-54,49.5,Kerala,F,Medium,5.5,2,mobile,24.0
+A0031,25-34,29.5,Maharashtra,F,Medium,25.5,3,mobile,60.0
+A0032,18-24,21.0,Delhi,M,Medium,14.0,2,tablet,84.0
+A0033,35-44,39.5,Delhi,M,Medium,4.0,1,tv,90.0
+A0034,35-44,39.5,Karnataka,M,Medium,26.0,3,mobile,12.0
+A0035,18-24,21.0,Maharashtra,M,Medium,17.0,2,tablet,42.0
+A0036,45-54,49.5,Kerala,M,Medium,5.0,2,mobile,24.0
+A0037,35-44,39.5,Karnataka,F,High,5.0,2,mobile,36.0
+A0038,18-24,21.0,Karnataka,F,Low,13.0,3,mobile,30.0
+A0039,35-44,39.5,Delhi,M,Low,17.5,2,tv,42.0
+A0040,35-44,39.5,Karnataka,F,High,9.5,2,laptop,66.0
+A0041,35-44,39.5,Karnataka,F,High,10.0,3,mobile,24.0
+A0042,25-34,29.5,Kerala,M,High,15.0,4,mobile,78.0
+A0043,25-34,29.5,Maharashtra,F,Medium,24.5,1,mobile,42.0
+A0044,18-24,21.0,Delhi,F,High,4.5,4,mobile,84.0
+A0045,55-64,59.5,Karnataka,M,Low,5.5,2,tv,36.0
+A0046,55-64,59.5,Karnataka,M,Low,6.0,2,tv,0.0
+A0047,65+,70.0,Tamil Nadu,F,Medium,13.0,3,tv,48.0
+A0048,45-54,49.5,Delhi,M,Medium,6.5,1,mobile,48.0
+A0049,45-54,49.5,Tamil Nadu,F,High,12.0,2,mobile,48.0
+A0050,55-64,59.5,Karnataka,M,Medium,7.5,4,mobile,60.0
+A0051,35-44,39.5,Delhi,F,Low,16.0,5,mobile,0.0
+A0052,18-24,21.0,Karnataka,M,High,7.5,1,mobile,72.0
+A0053,18-24,21.0,Kerala,M,Medium,13.5,3,mobile,18.0
+A0054,45-54,49.5,Tamil Nadu,F,High,6.5,5,tv,84.0
+A0055,18-24,21.0,Karnataka,M,Medium,4.5,3,tv,6.0
+A0056,18-24,21.0,Maharashtra,F,Low,26.0,1,laptop,42.0
+A0057,45-54,49.5,Maharashtra,F,Low,15.0,4,tv,48.0
+A0058,35-44,39.5,Maharashtra,M,Low,11.5,1,tv,36.0
+A0059,55-64,59.5,Delhi,M,High,5.5,2,tv,0.0
+A0060,25-34,29.5,Maharashtra,F,Medium,24.5,2,laptop,60.0
+A0061,25-34,29.5,Maharashtra,M,High,27.5,4,tv,60.0
+A0062,45-54,49.5,Tamil Nadu,M,Low,3.0,1,mobile,96.0
+A0063,18-24,21.0,Tamil Nadu,F,Low,17.0,4,laptop,96.0
+A0064,45-54,49.5,Karnataka,M,Medium,8.0,4,mobile,18.0
+A0065,25-34,29.5,Maharashtra,M,Medium,8.5,1,tv,36.0
+A0066,65+,70.0,Karnataka,F,Low,10.0,2,tv,54.0
+A0067,18-24,21.0,Maharashtra,F,Low,30.5,3,mobile,12.0
+A0068,25-34,29.5,Maharashtra,F,Medium,13.5,4,mobile,54.0
+A0069,45-54,49.5,Karnataka,M,Medium,9.5,6,mobile,72.0
+A0070,35-44,39.5,Delhi,M,Medium,18.5,2,mobile,90.0
+A0071,18-24,21.0,Kerala,M,Low,15.5,2,tv,84.0
+A0072,25-34,29.5,Maharashtra,F,Medium,8.5,2,tv,30.0
+A0073,55-64,59.5,Karnataka,M,High,7.0,4,tablet,24.0
+A0074,35-44,39.5,Karnataka,F,Medium,4.0,2,mobile,12.0
+A0075,18-24,21.0,Delhi,M,Medium,26.5,3,mobile,96.0
+A0076,35-44,39.5,Delhi,F,Medium,10.0,6,mobile,6.0
+A0077,25-34,29.5,Delhi,M,Medium,7.0,1,mobile,36.0
+A0078,18-24,21.0,Delhi,M,Medium,19.0,3,mobile,84.0
+A0079,18-24,21.0,Karnataka,M,Low,5.5,4,mobile,72.0
+A0080,65+,70.0,Kerala,F,Low,4.0,2,tablet,48.0
+A0081,18-24,21.0,Delhi,F,Medium,51.5,2,mobile,36.0
+A0082,55-64,59.5,Delhi,F,Medium,17.0,3,mobile,72.0
+A0083,45-54,49.5,Delhi,M,High,14.0,3,mobile,54.0
+A0084,18-24,21.0,Maharashtra,F,Medium,27.0,1,tv,72.0
+A0085,25-34,29.5,Maharashtra,F,Medium,15.5,5,tv,6.0
+A0086,18-24,21.0,Maharashtra,F,Medium,14.5,6,mobile,18.0
+A0087,18-24,21.0,Karnataka,F,Medium,29.5,1,tablet,60.0
+A0088,25-34,29.5,Maharashtra,M,Medium,27.5,2,tv,0.0
+A0089,18-24,21.0,Tamil Nadu,M,Low,23.5,4,mobile,24.0
+A0090,45-54,49.5,Maharashtra,F,Low,18.0,6,tv,72.0
+A0091,18-24,21.0,Kerala,M,High,23.5,2,laptop,90.0
+A0092,45-54,49.5,Maharashtra,F,Medium,4.0,2,mobile,84.0
+A0093,18-24,21.0,Karnataka,F,Medium,15.0,1,mobile,60.0
+A0094,45-54,49.5,Karnataka,M,Medium,8.5,2,mobile,96.0
+A0095,45-54,49.5,Kerala,F,High,6.0,4,mobile,6.0
+A0096,18-24,21.0,Kerala,F,Low,20.5,3,tv,30.0
+A0097,65+,70.0,Kerala,M,Medium,4.5,5,tv,30.0
+A0098,25-34,29.5,Delhi,F,Medium,10.0,4,tv,84.0
+A0099,18-24,21.0,Maharashtra,F,Low,14.0,1,laptop,90.0
+A0100,18-24,21.0,Karnataka,M,Low,21.5,2,mobile,60.0
+A0101,65+,70.0,Karnataka,F,Low,12.0,3,tv,96.0
+A0102,25-34,29.5,Maharashtra,F,Medium,18.0,5,tv,60.0
+A0103,45-54,49.5,Tamil Nadu,M,Low,8.5,3,laptop,30.0
+A0104,18-24,21.0,Karnataka,F,Low,14.5,2,mobile,72.0
+A0105,35-44,39.5,Delhi,F,High,14.0,1,tv,78.0
+A0106,55-64,59.5,Tamil Nadu,F,Low,6.5,2,mobile,90.0
+A0107,18-24,21.0,Delhi,M,Low,29.5,4,mobile,60.0
+A0108,35-44,39.5,Tamil Nadu,M,Low,9.0,4,mobile,42.0
+A0109,25-34,29.5,Kerala,M,Low,9.0,3,mobile,84.0
+A0110,65+,70.0,Kerala,F,Medium,5.5,2,mobile,30.0
+A0111,18-24,21.0,Karnataka,F,Low,17.0,5,mobile,18.0
+A0112,55-64,59.5,Maharashtra,M,Medium,5.5,4,tv,66.0
+A0113,55-64,59.5,Delhi,M,Low,7.0,3,tv,48.0
+A0114,18-24,21.0,Maharashtra,M,Low,6.5,3,tv,78.0
+A0115,18-24,21.0,Tamil Nadu,F,Low,8.0,3,tv,48.0
+A0116,35-44,39.5,Maharashtra,M,Low,16.5,3,tablet,24.0
+A0117,18-24,21.0,Tamil Nadu,M,Low,34.5,2,mobile,12.0
+A0118,35-44,39.5,Karnataka,F,Low,9.0,3,tv,24.0
+A0119,55-64,59.5,Tamil Nadu,F,Medium,2.0,2,laptop,24.0
+A0120,65+,70.0,Maharashtra,M,Low,13.0,3,mobile,78.0
+A0121,25-34,29.5,Kerala,F,Medium,18.5,6,tv,36.0
+A0122,35-44,39.5,Delhi,M,Low,6.5,6,tv,84.0
+A0123,65+,70.0,Kerala,M,High,12.0,4,mobile,6.0
+A0124,45-54,49.5,Delhi,M,High,12.0,2,mobile,84.0
+A0125,35-44,39.5,Maharashtra,F,Low,9.5,5,mobile,36.0
+A0126,45-54,49.5,Delhi,F,Medium,12.5,4,mobile,12.0
+A0127,25-34,29.5,Karnataka,F,Low,15.0,3,tv,72.0
+A0128,18-24,21.0,Delhi,F,Medium,22.5,1,tv,30.0
+A0129,25-34,29.5,Delhi,F,Low,13.0,4,laptop,36.0
+A0130,65+,70.0,Kerala,F,Medium,7.5,3,mobile,18.0
+A0131,18-24,21.0,Delhi,F,Low,6.0,5,mobile,18.0
+A0132,65+,70.0,Delhi,F,Medium,9.5,3,laptop,60.0
+A0133,45-54,49.5,Delhi,F,Low,3.5,6,mobile,12.0
+A0134,55-64,59.5,Delhi,M,Low,7.5,2,tv,66.0
+A0135,25-34,29.5,Delhi,F,High,7.5,1,laptop,30.0
+A0136,45-54,49.5,Karnataka,F,Low,12.0,3,tv,48.0
+A0137,35-44,39.5,Maharashtra,M,Medium,8.5,2,tv,84.0
+A0138,55-64,59.5,Karnataka,M,High,11.5,5,mobile,42.0
+A0139,35-44,39.5,Maharashtra,F,Low,6.0,3,mobile,24.0
+A0140,18-24,21.0,Kerala,F,Low,28.0,3,tv,66.0
+A0141,35-44,39.5,Kerala,F,Medium,14.5,3,mobile,78.0
+A0142,45-54,49.5,Karnataka,M,High,10.0,1,tv,72.0
+A0143,55-64,59.5,Delhi,F,High,8.5,4,tablet,36.0
+A0144,55-64,59.5,Karnataka,M,Medium,3.0,4,laptop,78.0
+A0145,18-24,21.0,Kerala,F,Medium,23.0,4,tv,6.0
+A0146,18-24,21.0,Karnataka,M,Low,29.5,3,tablet,18.0
+A0147,18-24,21.0,Maharashtra,F,Medium,9.0,4,tv,78.0
+A0148,45-54,49.5,Maharashtra,M,Low,6.0,6,tv,42.0
+A0149,45-54,49.5,Delhi,F,Low,6.5,3,tablet,12.0
+A0150,25-34,29.5,Kerala,M,Low,16.0,5,mobile,54.0
+A0151,18-24,21.0,Delhi,F,High,12.0,3,mobile,60.0
+A0152,45-54,49.5,Tamil Nadu,F,Medium,11.5,5,mobile,96.0
+A0153,55-64,59.5,Delhi,F,Medium,8.5,5,mobile,60.0
+A0154,18-24,21.0,Tamil Nadu,F,Medium,4.0,3,laptop,0.0
+A0155,35-44,39.5,Delhi,F,Medium,34.5,1,tv,30.0
+A0156,65+,70.0,Karnataka,F,Medium,12.0,1,tv,12.0
+A0157,25-34,29.5,Delhi,M,Medium,24.0,1,mobile,30.0
+A0158,55-64,59.5,Tamil Nadu,M,Low,7.5,2,mobile,30.0
+A0159,18-24,21.0,Maharashtra,F,High,9.0,2,mobile,60.0
+A0160,18-24,21.0,Karnataka,F,Medium,11.0,4,tv,66.0
+A0161,18-24,21.0,Maharashtra,F,Medium,38.5,1,tablet,84.0
+A0162,65+,70.0,Tamil Nadu,M,Medium,5.5,5,laptop,42.0
+A0163,25-34,29.5,Kerala,F,Low,12.5,4,tv,90.0
+A0164,45-54,49.5,Maharashtra,F,Low,12.0,3,tv,42.0
+A0165,65+,70.0,Delhi,F,Medium,5.5,2,mobile,48.0
+A0166,55-64,59.5,Karnataka,F,Low,7.5,5,mobile,54.0
+A0167,55-64,59.5,Kerala,F,Medium,2.0,5,laptop,60.0
+A0168,25-34,29.5,Kerala,M,Low,11.5,4,laptop,72.0
+A0169,25-34,29.5,Delhi,F,Medium,13.0,2,tablet,60.0
+A0170,45-54,49.5,Delhi,F,High,13.0,2,mobile,48.0
+A0171,25-34,29.5,Karnataka,F,Low,12.5,4,tv,30.0
+A0172,25-34,29.5,Maharashtra,M,High,22.5,3,mobile,12.0
+A0173,35-44,39.5,Delhi,F,High,18.0,5,mobile,12.0
+A0174,65+,70.0,Delhi,F,Medium,7.0,2,mobile,78.0
+A0175,25-34,29.5,Maharashtra,M,High,25.0,3,mobile,0.0
+A0176,55-64,59.5,Karnataka,M,Medium,14.0,3,mobile,18.0
+A0177,45-54,49.5,Karnataka,M,Low,8.5,4,tablet,6.0
+A0178,55-64,59.5,Karnataka,M,High,7.5,4,tablet,12.0
+A0179,35-44,39.5,Kerala,M,High,12.0,2,mobile,54.0
+A0180,25-34,29.5,Delhi,M,Medium,10.0,5,tv,72.0
+A0181,35-44,39.5,Maharashtra,M,Medium,6.5,4,tv,90.0
+A0182,25-34,29.5,Maharashtra,F,Medium,11.0,2,tv,24.0
+A0183,55-64,59.5,Maharashtra,F,Low,15.0,6,mobile,12.0
+A0184,25-34,29.5,Delhi,F,Low,32.0,4,mobile,78.0
+A0185,45-54,49.5,Delhi,F,High,18.0,1,tv,54.0
+A0186,18-24,21.0,Kerala,F,Low,10.0,5,tv,66.0
+A0187,18-24,21.0,Delhi,M,High,20.0,4,mobile,36.0
+A0188,18-24,21.0,Maharashtra,M,Medium,14.0,5,mobile,72.0
+A0189,35-44,39.5,Delhi,F,High,20.0,3,tv,72.0
+A0190,65+,70.0,Tamil Nadu,F,Medium,6.5,2,tv,12.0
+A0191,65+,70.0,Delhi,M,Medium,10.0,2,laptop,84.0
+A0192,25-34,29.5,Maharashtra,M,High,18.0,4,mobile,78.0
+A0193,18-24,21.0,Kerala,M,Medium,36.5,4,mobile,54.0
+A0194,25-34,29.5,Maharashtra,F,Low,7.5,2,laptop,24.0
+A0195,65+,70.0,Delhi,F,High,4.5,4,mobile,12.0
+A0196,35-44,39.5,Karnataka,F,Medium,7.5,1,mobile,96.0
+A0197,35-44,39.5,Delhi,F,Medium,6.0,2,laptop,84.0
+A0198,25-34,29.5,Karnataka,M,Medium,20.5,4,mobile,30.0
+A0199,25-34,29.5,Karnataka,F,High,33.0,2,tv,96.0
+A0200,25-34,29.5,Karnataka,F,Medium,14.0,2,laptop,96.0
+A0201,25-34,29.5,Kerala,F,Medium,15.0,4,tv,84.0
+A0202,35-44,39.5,Karnataka,M,High,9.5,3,laptop,18.0
+A0203,25-34,29.5,Tamil Nadu,F,Low,15.5,4,mobile,60.0
+A0204,45-54,49.5,Maharashtra,M,High,9.5,3,tv,42.0
+A0205,25-34,29.5,Tamil Nadu,M,Medium,8.0,4,tv,66.0
+A0206,18-24,21.0,Karnataka,M,Low,35.5,5,mobile,24.0
+A0207,18-24,21.0,Tamil Nadu,M,Low,3.5,5,mobile,72.0
+A0208,18-24,21.0,Delhi,M,Medium,3.5,3,tv,6.0
+A0209,65+,70.0,Karnataka,M,Low,10.5,1,laptop,12.0
+A0210,18-24,21.0,Tamil Nadu,M,Low,29.0,2,tv,12.0
+A0211,18-24,21.0,Delhi,M,Medium,16.5,4,tv,36.0
+A0212,25-34,29.5,Kerala,M,Low,17.0,4,mobile,78.0
+A0213,18-24,21.0,Maharashtra,F,High,12.0,3,mobile,84.0
+A0214,25-34,29.5,Delhi,F,Medium,11.0,3,mobile,84.0
+A0215,18-24,21.0,Maharashtra,F,Low,22.5,4,laptop,12.0
+A0216,18-24,21.0,Kerala,F,Medium,19.5,2,tv,60.0
+A0217,55-64,59.5,Kerala,F,Low,4.5,3,laptop,84.0
+A0218,35-44,39.5,Karnataka,F,High,9.0,3,mobile,6.0
+A0219,55-64,59.5,Karnataka,F,High,5.0,5,tv,60.0
+A0220,25-34,29.5,Karnataka,M,Low,7.5,2,tv,0.0
+A0221,45-54,49.5,Karnataka,M,Medium,14.5,3,mobile,48.0
+A0222,18-24,21.0,Delhi,M,Medium,26.5,2,laptop,0.0
+A0223,25-34,29.5,Maharashtra,M,Medium,14.5,3,tv,78.0
+A0224,45-54,49.5,Kerala,F,Medium,4.0,4,tv,90.0
+A0225,18-24,21.0,Karnataka,F,Low,13.0,1,mobile,54.0
+A0226,18-24,21.0,Maharashtra,F,Low,27.5,1,laptop,78.0
+A0227,65+,70.0,Maharashtra,M,Medium,6.0,3,tv,48.0
+A0228,55-64,59.5,Maharashtra,Other,Medium,10.0,1,laptop,66.0
+A0229,18-24,21.0,Delhi,F,Low,43.5,2,mobile,36.0
+A0230,65+,70.0,Maharashtra,M,Low,6.5,2,mobile,30.0
+A0231,45-54,49.5,Karnataka,F,Medium,4.0,2,mobile,6.0
+A0232,18-24,21.0,Karnataka,M,Low,8.5,2,laptop,84.0
+A0233,18-24,21.0,Kerala,M,Low,4.0,2,laptop,0.0
+A0234,65+,70.0,Karnataka,F,Medium,7.0,3,laptop,96.0
+A0235,18-24,21.0,Maharashtra,M,High,13.0,3,tv,36.0
+A0236,25-34,29.5,Delhi,M,Medium,20.0,2,tv,90.0
+A0237,55-64,59.5,Maharashtra,M,Low,7.5,4,mobile,84.0
+A0238,25-34,29.5,Maharashtra,F,High,5.0,2,mobile,96.0
+A0239,65+,70.0,Karnataka,F,High,4.5,3,tablet,0.0
+A0240,18-24,21.0,Karnataka,F,Low,14.0,3,mobile,36.0
+A0241,18-24,21.0,Maharashtra,M,High,12.5,2,tv,12.0
+A0242,35-44,39.5,Maharashtra,F,Low,7.5,5,mobile,24.0
+A0243,55-64,59.5,Maharashtra,M,Low,9.5,2,tv,90.0
+A0244,25-34,29.5,Kerala,Other,High,4.5,4,laptop,96.0
+A0245,18-24,21.0,Kerala,F,Low,22.5,1,mobile,42.0
+A0246,35-44,39.5,Tamil Nadu,F,Low,4.5,4,mobile,6.0
+A0247,65+,70.0,Tamil Nadu,F,Medium,9.5,4,laptop,60.0
+A0248,18-24,21.0,Maharashtra,M,High,36.5,3,mobile,90.0
+A0249,18-24,21.0,Maharashtra,M,Low,11.0,3,mobile,84.0
+A0250,18-24,21.0,Delhi,F,Low,21.5,4,mobile,66.0
+A0251,18-24,21.0,Maharashtra,F,Medium,23.5,1,tablet,24.0
+A0252,45-54,49.5,Karnataka,F,Medium,3.5,6,mobile,12.0
+A0253,45-54,49.5,Tamil Nadu,F,Medium,13.0,2,laptop,90.0
+A0254,55-64,59.5,Tamil Nadu,F,Medium,14.5,1,mobile,42.0
+A0255,25-34,29.5,Maharashtra,M,Medium,30.0,2,tv,30.0
+A0256,35-44,39.5,Delhi,M,Low,14.5,1,laptop,42.0
+A0257,18-24,21.0,Karnataka,F,Medium,5.5,1,mobile,24.0
+A0258,35-44,39.5,Karnataka,F,Low,11.0,5,tv,12.0
+A0259,18-24,21.0,Maharashtra,M,Medium,8.0,1,mobile,30.0
+A0260,18-24,21.0,Tamil Nadu,M,Medium,14.0,4,tv,72.0
+A0261,35-44,39.5,Tamil Nadu,F,Medium,13.5,2,mobile,24.0
+A0262,55-64,59.5,Maharashtra,M,Low,13.5,6,tv,30.0
+A0263,35-44,39.5,Maharashtra,M,Low,14.0,3,tablet,84.0
+A0264,18-24,21.0,Maharashtra,F,Medium,28.5,5,mobile,36.0
+A0265,25-34,29.5,Tamil Nadu,F,Low,20.0,2,mobile,66.0
+A0266,25-34,29.5,Maharashtra,F,Medium,22.0,1,mobile,36.0
+A0267,25-34,29.5,Delhi,M,Medium,23.0,5,tv,54.0
+A0268,18-24,21.0,Maharashtra,F,Low,17.0,4,tv,84.0
+A0269,55-64,59.5,Karnataka,M,Low,4.0,4,laptop,60.0
+A0270,65+,70.0,Karnataka,M,High,3.5,4,tv,30.0
+A0271,45-54,49.5,Delhi,F,Medium,6.0,4,tv,36.0
+A0272,25-34,29.5,Maharashtra,M,High,17.5,6,mobile,36.0
+A0273,18-24,21.0,Karnataka,F,Medium,18.5,2,laptop,42.0
+A0274,45-54,49.5,Kerala,F,Medium,5.0,4,tv,12.0
+A0275,35-44,39.5,Tamil Nadu,M,Low,7.5,3,mobile,66.0
+A0276,65+,70.0,Maharashtra,F,High,18.0,5,tv,12.0
+A0277,35-44,39.5,Karnataka,Other,High,7.5,1,mobile,54.0
+A0278,18-24,21.0,Maharashtra,M,Medium,17.0,4,mobile,72.0
+A0279,45-54,49.5,Kerala,M,Medium,4.5,6,laptop,48.0
+A0280,18-24,21.0,Kerala,M,Low,19.0,2,mobile,60.0
+A0281,65+,70.0,Maharashtra,F,Medium,8.0,2,tv,96.0
+A0282,18-24,21.0,Maharashtra,M,Medium,21.0,1,tv,78.0
+A0283,18-24,21.0,Kerala,M,Low,39.5,3,tablet,96.0
+A0284,25-34,29.5,Kerala,M,Low,4.5,3,mobile,90.0
+A0285,18-24,21.0,Delhi,M,Medium,26.0,5,mobile,54.0
+A0286,25-34,29.5,Maharashtra,F,Low,5.5,1,mobile,18.0
+A0287,45-54,49.5,Tamil Nadu,M,High,5.5,3,mobile,18.0
+A0288,35-44,39.5,Kerala,M,Medium,10.0,3,mobile,0.0
+A0289,35-44,39.5,Karnataka,M,High,12.0,1,tv,84.0
+A0290,35-44,39.5,Tamil Nadu,M,Low,6.5,3,laptop,72.0
+A0291,25-34,29.5,Maharashtra,F,Low,23.5,1,mobile,12.0
+A0292,55-64,59.5,Kerala,M,Medium,12.0,3,tv,42.0
+A0293,25-34,29.5,Karnataka,F,Medium,5.0,3,laptop,36.0
+A0294,35-44,39.5,Karnataka,M,Low,6.0,2,tv,12.0
+A0295,45-54,49.5,Delhi,M,High,13.5,2,mobile,12.0
+A0296,55-64,59.5,Kerala,F,High,9.0,3,mobile,60.0
+A0297,18-24,21.0,Delhi,F,Low,16.5,2,tv,12.0
+A0298,65+,70.0,Maharashtra,M,Low,5.0,2,laptop,12.0
+A0299,25-34,29.5,Delhi,M,Medium,11.0,5,laptop,96.0
+A0300,45-54,49.5,Delhi,M,Low,11.5,2,mobile,24.0
+A0301,18-24,21.0,Tamil Nadu,M,High,26.5,3,tv,60.0
+A0302,25-34,29.5,Tamil Nadu,M,Medium,17.0,3,mobile,60.0
+A0303,45-54,49.5,Delhi,M,Low,14.0,1,tv,90.0
+A0304,65+,70.0,Delhi,M,Low,10.5,1,tablet,84.0
+A0305,18-24,21.0,Karnataka,M,Low,7.0,4,tv,36.0
+A0306,25-34,29.5,Karnataka,M,High,21.5,1,mobile,90.0
+A0307,65+,70.0,Maharashtra,M,Medium,9.5,2,mobile,54.0
+A0308,25-34,29.5,Maharashtra,F,Low,8.5,3,laptop,72.0
+A0309,35-44,39.5,Karnataka,F,Medium,5.5,6,mobile,42.0
+A0310,18-24,21.0,Tamil Nadu,F,High,4.5,3,tv,18.0
+A0311,35-44,39.5,Delhi,M,Medium,16.0,3,laptop,78.0
+A0312,18-24,21.0,Kerala,F,Medium,22.5,4,tv,18.0
+A0313,18-24,21.0,Kerala,Other,Low,24.0,3,tv,66.0
+A0314,65+,70.0,Kerala,F,High,10.0,3,mobile,36.0
+A0315,55-64,59.5,Delhi,F,Medium,12.5,4,mobile,48.0
+A0316,18-24,21.0,Tamil Nadu,F,High,15.0,1,laptop,66.0
+A0317,18-24,21.0,Maharashtra,F,Medium,12.5,2,mobile,0.0
+A0318,18-24,21.0,Tamil Nadu,F,Medium,17.0,1,mobile,60.0
+A0319,25-34,29.5,Maharashtra,F,Medium,19.0,5,tablet,54.0
+A0320,45-54,49.5,Tamil Nadu,M,Low,17.0,5,tv,84.0
+A0321,25-34,29.5,Delhi,F,Medium,15.5,2,mobile,24.0
+A0322,25-34,29.5,Maharashtra,F,Low,16.5,2,tablet,36.0
+A0323,25-34,29.5,Maharashtra,F,Medium,6.0,3,mobile,84.0
+A0324,45-54,49.5,Kerala,M,High,7.5,3,tv,48.0
+A0325,65+,70.0,Maharashtra,F,Medium,6.5,3,laptop,12.0
+A0326,18-24,21.0,Karnataka,M,Medium,8.5,4,laptop,0.0
+A0327,65+,70.0,Kerala,F,High,16.0,4,mobile,36.0
+A0328,55-64,59.5,Tamil Nadu,F,Low,10.0,5,tablet,96.0
+A0329,18-24,21.0,Tamil Nadu,M,Medium,22.0,6,mobile,66.0
+A0330,35-44,39.5,Kerala,F,Low,15.5,1,tv,12.0
+A0331,65+,70.0,Maharashtra,F,Medium,15.0,1,laptop,54.0
+A0332,18-24,21.0,Karnataka,M,High,33.0,3,laptop,12.0
+A0333,35-44,39.5,Maharashtra,F,Low,7.5,5,tv,60.0
+A0334,25-34,29.5,Tamil Nadu,F,Medium,7.5,3,mobile,18.0
+A0335,18-24,21.0,Delhi,M,High,18.0,5,laptop,24.0
+A0336,35-44,39.5,Maharashtra,M,Low,14.0,2,tv,6.0
+A0337,35-44,39.5,Tamil Nadu,F,Low,19.0,3,tablet,84.0
+A0338,25-34,29.5,Karnataka,M,High,8.5,3,laptop,72.0
+A0339,65+,70.0,Karnataka,M,Medium,6.0,4,mobile,60.0
+A0340,35-44,39.5,Maharashtra,M,Medium,16.0,2,mobile,12.0
+A0341,18-24,21.0,Maharashtra,F,Medium,26.5,4,tv,30.0
+A0342,35-44,39.5,Karnataka,F,Low,11.0,5,laptop,24.0
+A0343,18-24,21.0,Delhi,M,Low,7.5,2,tv,66.0
+A0344,35-44,39.5,Karnataka,M,Medium,3.5,2,mobile,24.0
+A0345,55-64,59.5,Maharashtra,M,High,12.0,3,tv,72.0
+A0346,18-24,21.0,Karnataka,F,Medium,22.5,2,mobile,36.0
+A0347,35-44,39.5,Delhi,M,Low,8.0,1,laptop,12.0
+A0348,35-44,39.5,Delhi,M,Medium,30.0,3,tv,24.0
+A0349,18-24,21.0,Delhi,F,Low,24.5,4,tv,12.0
+A0350,18-24,21.0,Delhi,M,Low,11.5,2,mobile,78.0
+A0351,35-44,39.5,Delhi,M,High,6.0,2,laptop,96.0
+A0352,45-54,49.5,Delhi,M,Medium,15.0,4,tablet,48.0
+A0353,45-54,49.5,Karnataka,M,Medium,2.0,5,mobile,96.0
+A0354,55-64,59.5,Karnataka,M,Low,8.5,2,laptop,78.0
+A0355,65+,70.0,Karnataka,F,Medium,13.5,1,laptop,72.0
+A0356,35-44,39.5,Delhi,M,Medium,4.5,3,mobile,24.0
+A0357,35-44,39.5,Delhi,F,Low,15.5,4,mobile,30.0
+A0358,45-54,49.5,Delhi,F,Medium,7.0,3,mobile,48.0
+A0359,65+,70.0,Maharashtra,F,Medium,13.5,3,mobile,30.0
+A0360,35-44,39.5,Kerala,M,Low,15.0,3,tv,72.0
+A0361,45-54,49.5,Delhi,M,Medium,7.5,2,tv,72.0
+A0362,65+,70.0,Tamil Nadu,M,Medium,12.0,5,mobile,66.0
+A0363,55-64,59.5,Kerala,M,Medium,6.5,4,tv,36.0
+A0364,45-54,49.5,Kerala,F,Low,8.5,4,mobile,18.0
+A0365,35-44,39.5,Karnataka,F,Medium,3.0,3,mobile,42.0
+A0366,25-34,29.5,Karnataka,F,Medium,17.0,1,laptop,30.0
+A0367,65+,70.0,Karnataka,F,High,4.5,5,tv,72.0
+A0368,45-54,49.5,Tamil Nadu,M,Low,24.0,4,mobile,96.0
+A0369,45-54,49.5,Delhi,F,High,7.5,2,tv,60.0
+A0370,35-44,39.5,Karnataka,F,Medium,11.0,3,laptop,42.0
+A0371,65+,70.0,Kerala,F,Low,13.5,5,mobile,36.0
+A0372,65+,70.0,Maharashtra,F,Medium,7.0,2,mobile,0.0
+A0373,25-34,29.5,Maharashtra,M,Medium,26.5,2,tv,48.0
+A0374,25-34,29.5,Maharashtra,M,Low,16.0,1,tv,12.0
+A0375,55-64,59.5,Karnataka,F,Medium,2.0,2,laptop,78.0
+A0376,65+,70.0,Maharashtra,M,Medium,6.0,1,tv,48.0
+A0377,65+,70.0,Maharashtra,F,Medium,6.0,3,tablet,96.0
+A0378,45-54,49.5,Kerala,M,Low,12.5,4,tv,48.0
+A0379,45-54,49.5,Kerala,F,Medium,13.0,6,mobile,48.0
+A0380,55-64,59.5,Kerala,F,Low,10.0,5,mobile,60.0
+A0381,25-34,29.5,Karnataka,M,High,14.5,4,mobile,84.0
+A0382,35-44,39.5,Karnataka,M,Low,7.5,4,tv,48.0
+A0383,35-44,39.5,Karnataka,M,High,9.5,5,mobile,72.0
+A0384,25-34,29.5,Tamil Nadu,F,Medium,12.5,4,laptop,12.0
+A0385,35-44,39.5,Tamil Nadu,M,Medium,5.0,4,tv,42.0
+A0386,65+,70.0,Karnataka,M,Medium,6.0,3,tv,78.0
+A0387,55-64,59.5,Tamil Nadu,M,Low,7.0,2,mobile,18.0
+A0388,18-24,21.0,Kerala,F,Medium,16.0,1,mobile,12.0
+A0389,45-54,49.5,Maharashtra,M,Medium,24.5,5,tablet,90.0
+A0390,18-24,21.0,Delhi,M,Medium,12.0,3,mobile,42.0
+A0391,25-34,29.5,Delhi,F,Medium,8.5,4,tv,60.0
+A0392,18-24,21.0,Tamil Nadu,M,Low,21.5,2,mobile,6.0
+A0393,35-44,39.5,Tamil Nadu,F,High,21.5,4,tv,24.0
+A0394,25-34,29.5,Kerala,M,Low,20.5,1,mobile,42.0
+A0395,18-24,21.0,Maharashtra,F,Low,9.0,4,mobile,18.0
+A0396,45-54,49.5,Delhi,M,High,11.0,3,laptop,90.0
+A0397,18-24,21.0,Maharashtra,M,Medium,35.0,4,mobile,42.0
+A0398,18-24,21.0,Delhi,F,Low,6.5,3,tablet,72.0
+A0399,55-64,59.5,Karnataka,M,Low,4.0,3,mobile,66.0
+A0400,25-34,29.5,Kerala,F,Low,11.5,4,mobile,24.0
+A0401,35-44,39.5,Maharashtra,M,Low,10.0,2,laptop,24.0
+A0402,18-24,21.0,Kerala,F,Low,40.0,3,mobile,66.0
+A0403,18-24,21.0,Delhi,M,Medium,13.5,2,laptop,84.0
+A0404,25-34,29.5,Maharashtra,M,Low,20.0,4,mobile,24.0
+A0405,18-24,21.0,Maharashtra,M,High,29.0,3,mobile,42.0
+A0406,18-24,21.0,Delhi,F,Medium,20.5,6,mobile,24.0
+A0407,18-24,21.0,Karnataka,M,Medium,13.0,1,mobile,54.0
+A0408,55-64,59.5,Kerala,M,Low,2.0,3,mobile,72.0
+A0409,45-54,49.5,Karnataka,F,Medium,20.0,2,mobile,36.0
+A0410,18-24,21.0,Karnataka,M,Low,26.0,3,tv,12.0
+A0411,55-64,59.5,Maharashtra,F,Medium,4.0,4,tv,36.0
+A0412,35-44,39.5,Maharashtra,F,Medium,8.5,2,mobile,78.0
+A0413,65+,70.0,Tamil Nadu,M,Low,12.5,5,mobile,60.0
+A0414,18-24,21.0,Delhi,F,Medium,7.5,5,tv,66.0
+A0415,25-34,29.5,Kerala,M,Low,9.0,2,tablet,60.0
+A0416,45-54,49.5,Karnataka,M,Medium,2.5,1,mobile,72.0
+A0417,18-24,21.0,Karnataka,Other,Medium,26.0,5,laptop,72.0
+A0418,65+,70.0,Kerala,M,High,7.0,4,tv,72.0
+A0419,45-54,49.5,Maharashtra,M,Low,15.0,2,tablet,18.0
+A0420,25-34,29.5,Maharashtra,M,Low,11.0,5,mobile,36.0
+A0421,25-34,29.5,Delhi,F,Medium,6.5,3,tv,90.0
+A0422,65+,70.0,Karnataka,M,Medium,4.5,2,tv,72.0
+A0423,18-24,21.0,Karnataka,M,Low,6.0,1,mobile,18.0
+A0424,35-44,39.5,Maharashtra,M,Medium,16.0,1,mobile,6.0
+A0425,65+,70.0,Karnataka,M,High,7.5,2,mobile,18.0
+A0426,45-54,49.5,Tamil Nadu,M,Low,37.0,4,mobile,66.0
+A0427,25-34,29.5,Tamil Nadu,F,Low,4.0,3,mobile,42.0
+A0428,18-24,21.0,Tamil Nadu,F,Medium,17.0,5,mobile,90.0
+A0429,65+,70.0,Kerala,F,High,4.5,2,tv,36.0
+A0430,18-24,21.0,Tamil Nadu,M,Medium,12.5,6,laptop,84.0
+A0431,35-44,39.5,Tamil Nadu,F,Medium,8.0,1,laptop,24.0
+A0432,18-24,21.0,Kerala,F,Low,10.0,6,tv,48.0
+A0433,65+,70.0,Maharashtra,F,High,6.5,1,mobile,0.0
+A0434,35-44,39.5,Tamil Nadu,F,Medium,11.0,3,laptop,36.0
+A0435,18-24,21.0,Tamil Nadu,F,Low,20.5,4,tablet,90.0
+A0436,35-44,39.5,Kerala,M,Medium,7.5,3,mobile,96.0
+A0437,18-24,21.0,Delhi,Other,High,9.0,4,laptop,0.0
+A0438,18-24,21.0,Maharashtra,F,Medium,22.0,2,tv,48.0
+A0439,35-44,39.5,Kerala,F,Low,19.5,1,tv,90.0
+A0440,35-44,39.5,Tamil Nadu,F,Medium,9.5,2,laptop,12.0
+A0441,55-64,59.5,Delhi,M,Medium,1.5,4,tv,78.0
+A0442,18-24,21.0,Delhi,M,High,9.0,4,tv,48.0
+A0443,35-44,39.5,Karnataka,M,Low,10.5,3,tablet,24.0
+A0444,55-64,59.5,Kerala,F,Low,14.0,2,tv,6.0
+A0445,65+,70.0,Maharashtra,F,High,7.0,2,mobile,84.0
+A0446,45-54,49.5,Kerala,F,Medium,4.0,2,mobile,18.0
+A0447,25-34,29.5,Delhi,M,Medium,10.5,4,laptop,66.0
+A0448,55-64,59.5,Maharashtra,F,Low,11.5,2,mobile,78.0
+A0449,25-34,29.5,Karnataka,M,Medium,14.0,4,mobile,6.0
+A0450,65+,70.0,Maharashtra,M,Low,5.0,4,mobile,48.0
+A0451,25-34,29.5,Delhi,F,Low,10.5,2,tv,12.0
+A0452,18-24,21.0,Maharashtra,F,Low,23.0,2,mobile,60.0
+A0453,18-24,21.0,Tamil Nadu,F,Low,21.5,4,tv,6.0
+A0454,45-54,49.5,Karnataka,M,Medium,4.5,3,laptop,66.0
+A0455,55-64,59.5,Karnataka,F,Medium,7.0,4,mobile,42.0
+A0456,18-24,21.0,Kerala,M,Medium,23.0,4,laptop,78.0
+A0457,55-64,59.5,Kerala,F,Low,5.5,1,mobile,30.0
+A0458,35-44,39.5,Tamil Nadu,F,Medium,15.0,2,mobile,66.0
+A0459,35-44,39.5,Maharashtra,F,Medium,9.5,2,tv,96.0
+A0460,35-44,39.5,Maharashtra,M,Low,15.5,4,tv,24.0
+A0461,25-34,29.5,Delhi,F,Medium,15.5,2,laptop,48.0
+A0462,18-24,21.0,Maharashtra,F,Low,22.5,4,mobile,18.0
+A0463,35-44,39.5,Tamil Nadu,M,Medium,12.5,1,tablet,12.0
+A0464,18-24,21.0,Delhi,F,Low,9.5,3,tablet,66.0
+A0465,65+,70.0,Karnataka,F,High,9.5,2,mobile,72.0
+A0466,18-24,21.0,Delhi,M,Low,5.0,3,mobile,54.0
+A0467,25-34,29.5,Delhi,F,High,10.0,5,tv,84.0
+A0468,18-24,21.0,Kerala,M,Medium,21.0,3,mobile,0.0
+A0469,55-64,59.5,Delhi,F,Low,6.0,3,laptop,84.0
+A0470,65+,70.0,Tamil Nadu,F,Low,5.0,2,tablet,84.0
+A0471,35-44,39.5,Tamil Nadu,M,Low,20.5,7,tv,30.0
+A0472,18-24,21.0,Delhi,F,Medium,22.5,6,mobile,30.0
+A0473,18-24,21.0,Delhi,F,High,23.5,3,tablet,42.0
+A0474,18-24,21.0,Kerala,M,Medium,35.5,3,laptop,42.0
+A0475,25-34,29.5,Karnataka,M,Low,8.0,2,mobile,24.0
+A0476,18-24,21.0,Delhi,M,Medium,15.5,6,laptop,54.0
+A0477,18-24,21.0,Delhi,F,Low,10.5,3,laptop,90.0
+A0478,55-64,59.5,Tamil Nadu,M,Low,5.5,2,laptop,30.0
+A0479,25-34,29.5,Karnataka,M,Low,24.0,1,tablet,12.0
+A0480,45-54,49.5,Kerala,F,Medium,10.0,5,mobile,36.0
+A0481,18-24,21.0,Karnataka,F,Medium,13.0,3,mobile,60.0
+A0482,18-24,21.0,Maharashtra,M,High,20.5,2,tv,18.0
+A0483,18-24,21.0,Delhi,F,Low,22.5,3,tv,48.0
+A0484,35-44,39.5,Karnataka,M,Low,8.0,3,mobile,54.0
+A0485,55-64,59.5,Tamil Nadu,F,Medium,4.0,2,tv,84.0
+A0486,18-24,21.0,Karnataka,F,High,11.5,3,tv,30.0
+A0487,35-44,39.5,Karnataka,M,Medium,15.0,2,tv,48.0
+A0488,65+,70.0,Karnataka,M,Medium,13.5,4,mobile,24.0
+A0489,35-44,39.5,Maharashtra,F,Medium,8.0,2,tablet,18.0
+A0490,35-44,39.5,Karnataka,F,Low,12.0,5,laptop,0.0
+A0491,18-24,21.0,Karnataka,F,Low,7.0,1,tv,90.0
+A0492,18-24,21.0,Karnataka,F,Low,33.0,2,laptop,24.0
+A0493,65+,70.0,Karnataka,F,Medium,12.0,4,mobile,42.0
+A0494,18-24,21.0,Delhi,M,Medium,11.0,1,tv,18.0
+A0495,65+,70.0,Maharashtra,M,Low,3.0,3,tv,18.0
+A0496,55-64,59.5,Delhi,F,Medium,9.5,4,mobile,84.0
+A0497,18-24,21.0,Maharashtra,M,Medium,7.5,4,mobile,96.0
+A0498,45-54,49.5,Delhi,F,Low,19.5,5,mobile,96.0
+A0499,45-54,49.5,Tamil Nadu,M,Low,16.5,1,mobile,60.0
+A0500,18-24,21.0,Tamil Nadu,F,Low,8.5,1,mobile,78.0
+A0501,65+,70.0,Maharashtra,F,Medium,4.5,4,mobile,24.0
+A0502,25-34,29.5,Delhi,M,Medium,17.5,3,tv,72.0
+A0503,18-24,21.0,Kerala,Other,High,17.5,5,tablet,18.0
+A0504,35-44,39.5,Delhi,M,High,11.0,2,mobile,0.0
+A0505,18-24,21.0,Delhi,F,Low,9.5,4,mobile,66.0
+A0506,65+,70.0,Tamil Nadu,F,Medium,2.0,3,mobile,18.0
+A0507,25-34,29.5,Maharashtra,M,Medium,36.5,3,mobile,60.0
+A0508,18-24,21.0,Karnataka,M,High,40.5,5,tv,24.0
+A0509,65+,70.0,Maharashtra,F,Medium,6.0,4,mobile,30.0
+A0510,18-24,21.0,Maharashtra,M,Low,44.5,3,tv,66.0
+A0511,55-64,59.5,Kerala,M,Medium,2.5,3,laptop,60.0
+A0512,35-44,39.5,Karnataka,M,Medium,10.5,5,tv,42.0
+A0513,18-24,21.0,Delhi,M,Medium,4.0,5,tv,36.0
+A0514,18-24,21.0,Delhi,F,Low,9.0,3,laptop,54.0
+A0515,35-44,39.5,Delhi,F,Medium,7.5,7,tv,30.0
+A0516,35-44,39.5,Delhi,M,Medium,12.5,4,tv,6.0
+A0517,18-24,21.0,Delhi,M,Medium,31.5,5,mobile,18.0
+A0518,55-64,59.5,Delhi,M,Medium,14.0,3,tv,6.0
+A0519,18-24,21.0,Tamil Nadu,F,Medium,16.0,5,tv,60.0
+A0520,55-64,59.5,Maharashtra,F,Low,7.5,2,mobile,6.0
+A0521,25-34,29.5,Tamil Nadu,M,Medium,11.0,4,tablet,90.0
+A0522,45-54,49.5,Delhi,M,Low,7.0,1,mobile,84.0
+A0523,18-24,21.0,Kerala,M,Low,3.0,5,tablet,78.0
+A0524,55-64,59.5,Kerala,F,Medium,5.5,4,mobile,66.0
+A0525,18-24,21.0,Tamil Nadu,F,High,53.5,3,mobile,24.0
+A0526,35-44,39.5,Tamil Nadu,M,High,14.5,4,tv,0.0
+A0527,25-34,29.5,Maharashtra,F,Medium,13.0,2,mobile,84.0
+A0528,18-24,21.0,Delhi,F,Low,14.0,3,mobile,36.0
+A0529,65+,70.0,Delhi,F,Low,5.0,3,mobile,12.0
+A0530,35-44,39.5,Maharashtra,F,Medium,8.5,1,mobile,54.0
+A0531,35-44,39.5,Maharashtra,F,Low,15.5,5,mobile,60.0
+A0532,18-24,21.0,Tamil Nadu,F,Medium,10.5,2,tv,24.0
+A0533,45-54,49.5,Delhi,F,Medium,21.0,2,tv,30.0
+A0534,55-64,59.5,Kerala,M,Medium,12.5,4,tv,78.0
+A0535,25-34,29.5,Kerala,F,High,18.0,4,mobile,72.0
+A0536,55-64,59.5,Delhi,F,Low,6.0,3,laptop,96.0
+A0537,35-44,39.5,Karnataka,M,High,7.5,4,laptop,66.0
+A0538,55-64,59.5,Delhi,F,Medium,5.0,4,mobile,66.0
+A0539,18-24,21.0,Delhi,M,Low,20.5,3,mobile,30.0
+A0540,18-24,21.0,Tamil Nadu,F,High,14.5,1,mobile,6.0
+A0541,65+,70.0,Kerala,M,Low,3.0,5,mobile,60.0
+A0542,55-64,59.5,Tamil Nadu,M,Medium,6.0,3,mobile,54.0
+A0543,35-44,39.5,Delhi,F,High,18.5,2,laptop,36.0
+A0544,45-54,49.5,Tamil Nadu,F,Low,3.0,2,laptop,24.0
+A0545,45-54,49.5,Karnataka,M,Medium,8.0,4,tv,0.0
+A0546,65+,70.0,Delhi,F,Medium,4.0,3,mobile,0.0
+A0547,18-24,21.0,Kerala,M,Low,17.5,3,tablet,54.0
+A0548,18-24,21.0,Delhi,M,Low,18.5,2,mobile,42.0
+A0549,35-44,39.5,Karnataka,F,High,8.5,4,mobile,30.0
+A0550,45-54,49.5,Kerala,M,High,4.5,5,mobile,90.0
+A0551,65+,70.0,Maharashtra,F,Low,3.5,2,mobile,24.0
+A0552,18-24,21.0,Delhi,F,Low,4.0,2,mobile,12.0
+A0553,65+,70.0,Maharashtra,F,Medium,6.5,6,mobile,24.0
+A0554,55-64,59.5,Maharashtra,F,Medium,4.0,4,mobile,48.0
+A0555,45-54,49.5,Karnataka,M,Medium,7.0,5,mobile,60.0
+A0556,18-24,21.0,Delhi,F,Low,10.0,1,mobile,72.0
+A0557,25-34,29.5,Karnataka,M,High,23.5,4,mobile,18.0
+A0558,65+,70.0,Maharashtra,M,Low,5.5,3,mobile,96.0
+A0559,45-54,49.5,Karnataka,F,High,15.5,3,tv,24.0
+A0560,55-64,59.5,Karnataka,F,Low,2.0,5,mobile,6.0
+A0561,65+,70.0,Karnataka,M,Medium,6.5,3,mobile,72.0
+A0562,65+,70.0,Maharashtra,M,Medium,5.0,1,mobile,60.0
+A0563,18-24,21.0,Maharashtra,F,High,17.5,3,mobile,12.0
+A0564,18-24,21.0,Maharashtra,F,Low,6.5,2,mobile,72.0
+A0565,18-24,21.0,Kerala,M,Medium,13.0,3,laptop,54.0
+A0566,25-34,29.5,Karnataka,M,Medium,10.0,1,mobile,24.0
+A0567,18-24,21.0,Delhi,M,High,24.5,2,tv,78.0
+A0568,55-64,59.5,Karnataka,F,Low,16.5,4,mobile,12.0
+A0569,25-34,29.5,Tamil Nadu,M,Medium,24.5,6,tv,48.0
+A0570,55-64,59.5,Karnataka,F,High,12.5,3,mobile,60.0
+A0571,35-44,39.5,Kerala,M,Medium,6.0,2,tv,30.0
+A0572,18-24,21.0,Maharashtra,F,Low,16.5,6,tablet,42.0
+A0573,65+,70.0,Tamil Nadu,F,Medium,9.0,2,laptop,96.0
+A0574,25-34,29.5,Kerala,F,High,19.0,2,laptop,48.0
+A0575,55-64,59.5,Delhi,M,Low,14.5,6,tv,48.0
+A0576,35-44,39.5,Karnataka,F,High,6.5,4,tv,60.0
+A0577,25-34,29.5,Karnataka,M,Low,40.5,2,mobile,90.0
+A0578,18-24,21.0,Maharashtra,M,High,12.0,4,mobile,18.0
+A0579,65+,70.0,Delhi,M,High,14.5,1,mobile,30.0
+A0580,18-24,21.0,Karnataka,F,Low,12.5,4,mobile,42.0
+A0581,45-54,49.5,Karnataka,M,Medium,15.0,5,mobile,30.0
+A0582,45-54,49.5,Delhi,F,Low,10.5,4,tv,42.0
+A0583,65+,70.0,Maharashtra,F,Low,10.5,3,mobile,48.0
+A0584,18-24,21.0,Kerala,F,Medium,13.5,3,tv,84.0
+A0585,65+,70.0,Delhi,F,High,4.5,3,tv,24.0
+A0586,18-24,21.0,Maharashtra,M,Medium,11.5,4,mobile,6.0
+A0587,25-34,29.5,Tamil Nadu,M,High,3.5,4,mobile,60.0
+A0588,25-34,29.5,Delhi,F,Medium,12.0,4,mobile,54.0
+A0589,25-34,29.5,Maharashtra,F,Medium,4.0,3,mobile,84.0
+A0590,18-24,21.0,Maharashtra,M,Medium,10.5,4,tv,12.0
+A0591,45-54,49.5,Maharashtra,M,Low,12.5,6,tv,90.0
+A0592,18-24,21.0,Karnataka,M,Medium,22.0,2,tv,60.0
+A0593,55-64,59.5,Tamil Nadu,M,Medium,14.0,5,tv,84.0
+A0594,45-54,49.5,Karnataka,F,Medium,12.0,2,tv,30.0
+A0595,35-44,39.5,Maharashtra,M,High,18.0,3,tablet,36.0
+A0596,35-44,39.5,Kerala,F,Medium,11.0,4,tv,48.0
+A0597,45-54,49.5,Maharashtra,F,Medium,11.5,1,mobile,66.0
+A0598,35-44,39.5,Tamil Nadu,M,High,2.5,4,tv,54.0
+A0599,65+,70.0,Kerala,M,Medium,4.0,5,tv,36.0
+A0600,25-34,29.5,Karnataka,F,Low,25.5,1,mobile,72.0
+A0601,45-54,49.5,Karnataka,F,Low,16.5,5,mobile,84.0
+A0602,18-24,21.0,Tamil Nadu,M,Medium,9.5,1,tv,48.0
+A0603,25-34,29.5,Kerala,M,Medium,9.0,4,laptop,12.0
+A0604,25-34,29.5,Tamil Nadu,M,Medium,18.5,4,tv,0.0
+A0605,65+,70.0,Delhi,M,Medium,5.5,3,mobile,96.0
+A0606,35-44,39.5,Kerala,F,Low,7.5,4,tv,48.0
+A0607,18-24,21.0,Maharashtra,M,High,19.0,3,mobile,12.0
+A0608,65+,70.0,Tamil Nadu,M,Low,12.0,2,mobile,12.0
+A0609,35-44,39.5,Karnataka,F,Medium,13.0,4,mobile,72.0
+A0610,25-34,29.5,Kerala,F,High,14.5,3,mobile,18.0
+A0611,55-64,59.5,Karnataka,F,Medium,4.5,5,tv,78.0
+A0612,18-24,21.0,Tamil Nadu,M,Medium,16.0,6,mobile,72.0
+A0613,18-24,21.0,Karnataka,M,High,9.5,6,mobile,90.0
+A0614,65+,70.0,Karnataka,F,Low,5.5,5,mobile,48.0
+A0615,45-54,49.5,Karnataka,F,Medium,9.5,4,mobile,48.0
+A0616,55-64,59.5,Karnataka,M,Low,10.0,3,mobile,30.0
+A0617,55-64,59.5,Delhi,F,Low,6.5,3,mobile,60.0
+A0618,45-54,49.5,Tamil Nadu,M,Low,2.5,1,tablet,72.0
+A0619,18-24,21.0,Maharashtra,F,High,22.0,5,mobile,78.0
+A0620,25-34,29.5,Tamil Nadu,M,Medium,12.0,3,mobile,78.0
+A0621,35-44,39.5,Maharashtra,F,Medium,8.0,2,mobile,66.0
+A0622,18-24,21.0,Kerala,M,Low,5.0,3,mobile,12.0
+A0623,45-54,49.5,Tamil Nadu,M,Medium,8.5,3,mobile,42.0
+A0624,65+,70.0,Tamil Nadu,F,Medium,4.0,2,tv,6.0
+A0625,65+,70.0,Karnataka,F,Low,5.5,1,mobile,24.0
+A0626,25-34,29.5,Maharashtra,F,Medium,24.0,5,mobile,90.0
+A0627,25-34,29.5,Maharashtra,F,Medium,3.5,3,tv,72.0
+A0628,35-44,39.5,Karnataka,M,Medium,8.5,4,mobile,18.0
+A0629,18-24,21.0,Karnataka,M,High,71.5,3,laptop,18.0
+A0630,25-34,29.5,Karnataka,F,Medium,26.0,2,laptop,18.0
+A0631,65+,70.0,Maharashtra,F,Medium,6.0,3,laptop,72.0
+A0632,18-24,21.0,Delhi,M,Low,23.5,2,tv,78.0
+A0633,45-54,49.5,Delhi,M,Medium,9.0,3,laptop,96.0
+A0634,18-24,21.0,Karnataka,F,Medium,8.0,5,tv,60.0
+A0635,55-64,59.5,Kerala,F,Medium,7.5,4,laptop,12.0
+A0636,25-34,29.5,Delhi,F,High,19.0,3,tv,0.0
+A0637,18-24,21.0,Kerala,F,Low,21.5,4,tablet,24.0
+A0638,65+,70.0,Maharashtra,Other,High,4.5,2,laptop,24.0
+A0639,18-24,21.0,Maharashtra,M,High,15.0,7,mobile,6.0
+A0640,35-44,39.5,Kerala,F,High,10.0,1,tv,60.0
+A0641,45-54,49.5,Tamil Nadu,F,Low,23.0,4,tv,42.0
+A0642,18-24,21.0,Tamil Nadu,F,Low,14.0,2,mobile,24.0
+A0643,55-64,59.5,Delhi,M,Low,6.5,4,tv,66.0
+A0644,65+,70.0,Maharashtra,M,Low,8.5,1,laptop,18.0
+A0645,45-54,49.5,Tamil Nadu,M,High,11.5,2,mobile,72.0
+A0646,18-24,21.0,Delhi,M,Low,10.0,2,mobile,72.0
+A0647,35-44,39.5,Maharashtra,F,Low,6.5,2,laptop,90.0
+A0648,45-54,49.5,Delhi,F,Medium,18.5,2,tablet,36.0
+A0649,45-54,49.5,Delhi,F,Low,6.5,1,mobile,66.0
+A0650,35-44,39.5,Tamil Nadu,M,Low,21.0,3,mobile,96.0
+A0651,25-34,29.5,Karnataka,F,High,13.5,6,tv,72.0
+A0652,45-54,49.5,Kerala,F,Medium,10.5,4,mobile,72.0
+A0653,18-24,21.0,Maharashtra,M,Low,17.5,2,tv,36.0
+A0654,55-64,59.5,Maharashtra,F,Medium,5.0,2,mobile,54.0
+A0655,25-34,29.5,Maharashtra,M,Medium,18.5,2,mobile,60.0
+A0656,55-64,59.5,Maharashtra,F,High,6.5,4,mobile,90.0
+A0657,35-44,39.5,Tamil Nadu,M,Medium,7.0,3,tv,78.0
+A0658,35-44,39.5,Karnataka,F,Medium,22.0,4,laptop,60.0
+A0659,45-54,49.5,Tamil Nadu,M,Low,13.5,4,mobile,48.0
+A0660,18-24,21.0,Delhi,M,Low,18.0,2,laptop,90.0
+A0661,18-24,21.0,Maharashtra,F,Low,12.5,1,mobile,48.0
+A0662,55-64,59.5,Delhi,M,Low,7.0,5,mobile,12.0
+A0663,45-54,49.5,Maharashtra,F,Medium,13.0,4,tablet,54.0
+A0664,35-44,39.5,Delhi,F,Medium,5.0,2,tv,12.0
+A0665,18-24,21.0,Kerala,M,Low,12.5,3,laptop,12.0
+A0666,18-24,21.0,Kerala,M,Medium,7.0,3,laptop,36.0
+A0667,18-24,21.0,Tamil Nadu,M,Low,12.5,4,mobile,48.0
+A0668,35-44,39.5,Kerala,M,Medium,17.5,3,mobile,84.0
+A0669,18-24,21.0,Delhi,F,High,17.5,3,mobile,78.0
+A0670,65+,70.0,Tamil Nadu,M,High,3.5,5,tv,12.0
+A0671,55-64,59.5,Delhi,M,Low,11.0,3,mobile,42.0
+A0672,45-54,49.5,Maharashtra,M,Medium,13.5,3,mobile,48.0
+A0673,55-64,59.5,Karnataka,F,Medium,6.5,5,mobile,54.0
+A0674,18-24,21.0,Kerala,F,Low,14.0,4,tv,12.0
+A0675,45-54,49.5,Karnataka,F,Low,6.0,4,tv,96.0
+A0676,18-24,21.0,Delhi,F,Medium,12.0,4,mobile,60.0
+A0677,18-24,21.0,Delhi,F,Medium,4.5,2,mobile,18.0
+A0678,65+,70.0,Kerala,M,High,5.0,4,laptop,0.0
+A0679,18-24,21.0,Kerala,F,Low,20.0,2,mobile,72.0
+A0680,35-44,39.5,Delhi,M,Low,18.5,3,mobile,78.0
+A0681,25-34,29.5,Maharashtra,M,High,22.0,4,mobile,12.0
+A0682,25-34,29.5,Kerala,Other,Low,6.5,4,tv,48.0
+A0683,18-24,21.0,Kerala,M,High,34.0,2,mobile,12.0
+A0684,65+,70.0,Tamil Nadu,F,Low,17.0,2,tv,72.0
+A0685,65+,70.0,Delhi,F,Medium,16.5,1,tv,72.0
+A0686,35-44,39.5,Tamil Nadu,F,Medium,13.5,4,tablet,66.0
+A0687,35-44,39.5,Delhi,F,Low,5.5,3,mobile,90.0
+A0688,55-64,59.5,Tamil Nadu,F,Low,3.5,3,mobile,6.0
+A0689,45-54,49.5,Delhi,F,High,14.0,4,tablet,42.0
+A0690,65+,70.0,Kerala,M,Low,5.0,6,tv,42.0
+A0691,45-54,49.5,Kerala,F,Medium,12.0,4,mobile,60.0
+A0692,25-34,29.5,Karnataka,M,Medium,17.0,3,mobile,96.0
+A0693,45-54,49.5,Karnataka,F,Medium,16.5,5,mobile,6.0
+A0694,18-24,21.0,Maharashtra,M,Low,15.0,4,tablet,84.0
+A0695,18-24,21.0,Tamil Nadu,F,Medium,7.5,3,tv,30.0
+A0696,18-24,21.0,Karnataka,M,Low,19.0,3,tablet,84.0
+A0697,18-24,21.0,Maharashtra,M,Medium,39.5,4,tv,12.0
+A0698,18-24,21.0,Kerala,M,Low,10.5,5,mobile,30.0
+A0699,55-64,59.5,Kerala,M,Low,6.5,3,tv,48.0
+A0700,18-24,21.0,Kerala,F,High,10.0,1,tv,84.0
+A0701,18-24,21.0,Kerala,M,Low,13.5,4,tv,42.0
+A0702,35-44,39.5,Maharashtra,F,High,12.0,2,tv,90.0
+A0703,65+,70.0,Karnataka,M,Medium,7.5,3,laptop,36.0
+A0704,25-34,29.5,Karnataka,F,Medium,17.0,6,laptop,66.0
+A0705,35-44,39.5,Karnataka,F,Medium,3.0,3,mobile,12.0
+A0706,18-24,21.0,Karnataka,M,High,5.0,2,tv,48.0
+A0707,25-34,29.5,Karnataka,F,Medium,21.5,5,mobile,54.0
+A0708,35-44,39.5,Karnataka,M,Low,9.0,2,mobile,30.0
+A0709,45-54,49.5,Kerala,F,Medium,12.5,3,mobile,78.0
+A0710,55-64,59.5,Kerala,F,Low,2.5,1,laptop,36.0
+A0711,45-54,49.5,Karnataka,F,Medium,10.5,2,mobile,72.0
+A0712,45-54,49.5,Maharashtra,F,Medium,10.0,2,tv,6.0
+A0713,35-44,39.5,Delhi,M,High,11.0,2,mobile,90.0
+A0714,65+,70.0,Maharashtra,M,Low,4.0,5,tv,90.0
+A0715,25-34,29.5,Karnataka,F,High,14.0,2,laptop,60.0
+A0716,18-24,21.0,Maharashtra,M,High,20.0,1,mobile,0.0
+A0717,35-44,39.5,Maharashtra,F,Medium,8.0,2,mobile,30.0
+A0718,18-24,21.0,Karnataka,M,Low,17.5,3,mobile,60.0
+A0719,25-34,29.5,Maharashtra,M,Medium,27.5,6,mobile,18.0
+A0720,18-24,21.0,Delhi,M,High,14.5,5,tv,36.0
+A0721,18-24,21.0,Karnataka,M,High,16.0,4,mobile,96.0
+A0722,18-24,21.0,Delhi,F,High,26.0,3,mobile,54.0
+A0723,18-24,21.0,Maharashtra,M,Medium,24.0,3,tablet,72.0
+A0724,65+,70.0,Delhi,M,High,6.5,4,tablet,48.0
+A0725,25-34,29.5,Kerala,M,Medium,20.0,2,mobile,66.0
+A0726,65+,70.0,Karnataka,F,Low,5.0,2,laptop,30.0
+A0727,45-54,49.5,Kerala,M,Low,5.0,2,tv,0.0
+A0728,25-34,29.5,Tamil Nadu,M,High,7.0,4,tablet,0.0
+A0729,65+,70.0,Maharashtra,M,High,4.0,4,mobile,30.0
+A0730,35-44,39.5,Tamil Nadu,F,Medium,3.0,2,mobile,72.0
+A0731,18-24,21.0,Tamil Nadu,M,Medium,42.5,4,mobile,54.0
+A0732,65+,70.0,Delhi,F,Medium,6.5,2,tv,0.0
+A0733,45-54,49.5,Karnataka,F,Medium,7.0,5,tv,78.0
+A0734,65+,70.0,Delhi,M,Low,8.5,2,mobile,30.0
+A0735,18-24,21.0,Maharashtra,M,High,15.0,2,tablet,48.0
+A0736,18-24,21.0,Maharashtra,M,High,10.5,1,mobile,18.0
+A0737,25-34,29.5,Karnataka,M,Low,11.5,4,tablet,66.0
+A0738,65+,70.0,Delhi,M,Low,1.5,3,laptop,24.0
+A0739,25-34,29.5,Tamil Nadu,F,Medium,17.5,5,tv,84.0
+A0740,65+,70.0,Tamil Nadu,M,Low,12.5,2,tv,18.0
+A0741,25-34,29.5,Karnataka,M,Low,20.0,2,tv,48.0
+A0742,65+,70.0,Kerala,F,Medium,4.0,5,tv,24.0
+A0743,35-44,39.5,Karnataka,M,Low,9.5,3,mobile,96.0
+A0744,35-44,39.5,Maharashtra,F,Medium,19.0,3,mobile,84.0
+A0745,45-54,49.5,Delhi,F,Low,29.0,5,mobile,18.0
+A0746,55-64,59.5,Tamil Nadu,F,Medium,8.0,2,tv,78.0
+A0747,18-24,21.0,Maharashtra,F,Medium,9.0,2,laptop,60.0
+A0748,18-24,21.0,Tamil Nadu,F,Medium,27.0,3,laptop,66.0
+A0749,18-24,21.0,Kerala,F,Medium,14.0,2,mobile,12.0
+A0750,45-54,49.5,Karnataka,F,Medium,20.5,2,mobile,6.0
+A0751,35-44,39.5,Karnataka,M,Low,6.5,5,tv,36.0
+A0752,18-24,21.0,Kerala,M,Medium,8.0,6,mobile,18.0
+A0753,35-44,39.5,Tamil Nadu,M,Low,10.0,3,laptop,60.0
+A0754,18-24,21.0,Delhi,M,Medium,17.0,2,tv,6.0
+A0755,18-24,21.0,Delhi,M,Medium,11.0,3,mobile,42.0
+A0756,18-24,21.0,Karnataka,M,Medium,5.0,5,tablet,48.0
+A0757,25-34,29.5,Delhi,M,Low,32.5,6,laptop,60.0
+A0758,25-34,29.5,Tamil Nadu,M,Low,27.5,4,laptop,54.0
+A0759,55-64,59.5,Maharashtra,F,Low,8.5,3,tablet,18.0
+A0760,18-24,21.0,Karnataka,M,High,18.5,1,laptop,66.0
+A0761,18-24,21.0,Kerala,F,Low,6.0,2,tablet,96.0
+A0762,35-44,39.5,Maharashtra,F,Low,7.0,2,tablet,60.0
+A0763,18-24,21.0,Delhi,M,Low,21.5,6,tv,72.0
+A0764,25-34,29.5,Karnataka,M,Medium,10.5,2,tv,12.0
+A0765,35-44,39.5,Maharashtra,F,Medium,9.0,4,laptop,30.0
+A0766,18-24,21.0,Tamil Nadu,M,Medium,19.5,1,tv,60.0
+A0767,18-24,21.0,Maharashtra,F,Low,14.5,3,tv,12.0
+A0768,25-34,29.5,Tamil Nadu,M,Medium,7.0,2,tv,78.0
+A0769,18-24,21.0,Maharashtra,F,Low,21.5,1,tv,48.0
+A0770,25-34,29.5,Maharashtra,M,Medium,8.0,2,mobile,84.0
+A0771,18-24,21.0,Karnataka,M,Medium,13.5,1,tablet,12.0
+A0772,45-54,49.5,Karnataka,M,Low,6.0,3,tv,12.0
+A0773,65+,70.0,Maharashtra,M,Medium,9.5,3,mobile,90.0
+A0774,35-44,39.5,Kerala,M,Low,9.5,3,mobile,66.0
+A0775,65+,70.0,Karnataka,F,Medium,10.0,2,tv,24.0
+A0776,45-54,49.5,Tamil Nadu,F,Medium,8.5,2,tv,66.0
+A0777,65+,70.0,Kerala,F,Low,9.5,3,tablet,12.0
+A0778,45-54,49.5,Karnataka,F,Low,2.5,3,laptop,90.0
+A0779,18-24,21.0,Karnataka,F,Medium,17.0,3,mobile,66.0
+A0780,65+,70.0,Kerala,M,Low,12.5,2,tablet,48.0
+A0781,25-34,29.5,Tamil Nadu,M,Low,6.0,3,laptop,24.0
+A0782,25-34,29.5,Maharashtra,M,Medium,11.5,2,tv,54.0
+A0783,35-44,39.5,Kerala,M,Medium,16.0,4,tablet,96.0
+A0784,65+,70.0,Tamil Nadu,M,Low,4.0,4,mobile,24.0
+A0785,35-44,39.5,Karnataka,F,Medium,8.5,5,mobile,72.0
+A0786,25-34,29.5,Kerala,M,Medium,19.5,4,mobile,42.0
+A0787,55-64,59.5,Karnataka,M,Medium,3.0,2,tv,60.0
+A0788,35-44,39.5,Delhi,M,Medium,3.0,4,tv,72.0
+A0789,35-44,39.5,Karnataka,F,Medium,8.0,3,laptop,36.0
+A0790,25-34,29.5,Karnataka,M,High,12.5,1,laptop,60.0
+A0791,65+,70.0,Maharashtra,M,Low,7.5,7,laptop,60.0
+A0792,45-54,49.5,Tamil Nadu,M,Medium,9.5,1,mobile,48.0
+A0793,25-34,29.5,Delhi,F,High,5.0,2,mobile,84.0
+A0794,35-44,39.5,Maharashtra,M,High,11.0,3,tv,12.0
+A0795,45-54,49.5,Tamil Nadu,F,Low,18.5,2,mobile,78.0
+A0796,55-64,59.5,Maharashtra,F,Low,12.0,2,mobile,72.0
+A0797,18-24,21.0,Delhi,F,High,25.0,2,mobile,48.0
+A0798,65+,70.0,Tamil Nadu,F,Medium,8.0,1,tablet,54.0
+A0799,25-34,29.5,Karnataka,F,High,5.5,1,tv,60.0
+A0800,65+,70.0,Maharashtra,F,Medium,6.5,1,mobile,78.0
+A0801,45-54,49.5,Tamil Nadu,F,High,9.5,5,mobile,66.0
+A0802,45-54,49.5,Delhi,F,Low,4.0,2,tablet,90.0
+A0803,45-54,49.5,Maharashtra,F,Low,7.0,5,laptop,18.0
+A0804,65+,70.0,Kerala,M,Low,4.0,2,mobile,36.0
+A0805,45-54,49.5,Tamil Nadu,F,High,5.0,4,laptop,78.0
+A0806,25-34,29.5,Maharashtra,F,Low,30.0,1,mobile,84.0
+A0807,35-44,39.5,Tamil Nadu,F,High,13.5,4,mobile,36.0
+A0808,18-24,21.0,Maharashtra,F,Medium,29.0,3,laptop,12.0
+A0809,25-34,29.5,Delhi,M,Low,19.0,2,laptop,84.0
+A0810,65+,70.0,Maharashtra,F,Low,6.0,1,laptop,48.0
+A0811,18-24,21.0,Maharashtra,M,Medium,22.0,2,mobile,6.0
+A0812,18-24,21.0,Maharashtra,M,High,40.0,3,tv,72.0
+A0813,45-54,49.5,Maharashtra,M,Medium,24.5,1,tv,42.0
+A0814,35-44,39.5,Maharashtra,F,High,7.5,6,tv,48.0
+A0815,25-34,29.5,Delhi,M,Medium,15.0,1,tv,54.0
+A0816,25-34,29.5,Karnataka,M,Low,14.0,3,tv,84.0
+A0817,25-34,29.5,Maharashtra,M,High,11.5,1,laptop,0.0
+A0818,35-44,39.5,Kerala,M,High,8.5,4,tv,6.0
+A0819,25-34,29.5,Karnataka,F,High,13.0,1,mobile,42.0
+A0820,18-24,21.0,Karnataka,M,High,8.5,3,tablet,12.0
+A0821,25-34,29.5,Maharashtra,F,Low,36.0,3,mobile,48.0
+A0822,25-34,29.5,Kerala,M,Medium,8.5,2,tv,66.0
+A0823,35-44,39.5,Maharashtra,M,Low,10.5,2,mobile,18.0
+A0824,18-24,21.0,Maharashtra,F,Medium,39.0,3,laptop,48.0
+A0825,25-34,29.5,Maharashtra,F,Medium,14.0,5,mobile,30.0
+A0826,18-24,21.0,Maharashtra,F,High,12.5,2,tv,60.0
+A0827,35-44,39.5,Kerala,M,Medium,10.5,2,tv,36.0
+A0828,45-54,49.5,Maharashtra,F,Low,20.5,4,mobile,30.0
+A0829,18-24,21.0,Tamil Nadu,M,Low,2.5,1,mobile,12.0
+A0830,18-24,21.0,Delhi,M,Low,12.0,1,mobile,78.0
+A0831,65+,70.0,Karnataka,F,Low,6.5,2,tablet,66.0
+A0832,45-54,49.5,Karnataka,F,Low,15.5,3,mobile,72.0
+A0833,65+,70.0,Kerala,F,High,12.5,5,mobile,48.0
+A0834,18-24,21.0,Karnataka,F,Low,4.0,2,mobile,60.0
+A0835,18-24,21.0,Kerala,F,Low,33.5,2,tv,54.0
+A0836,25-34,29.5,Karnataka,F,Low,11.0,2,mobile,36.0
+A0837,18-24,21.0,Karnataka,M,Low,18.0,1,tv,48.0
+A0838,18-24,21.0,Karnataka,F,Low,34.5,3,tv,96.0
+A0839,25-34,29.5,Maharashtra,F,High,10.0,5,tv,6.0
+A0840,35-44,39.5,Karnataka,F,Low,18.0,2,tv,60.0
+A0841,35-44,39.5,Delhi,F,Medium,12.5,1,mobile,42.0
+A0842,18-24,21.0,Kerala,F,Low,22.0,5,mobile,96.0
+A0843,25-34,29.5,Tamil Nadu,M,Low,4.5,4,tv,42.0
+A0844,35-44,39.5,Maharashtra,M,Low,8.5,2,mobile,90.0
+A0845,18-24,21.0,Delhi,M,Medium,7.0,1,tv,84.0
+A0846,35-44,39.5,Maharashtra,M,Medium,11.0,2,mobile,0.0
+A0847,45-54,49.5,Maharashtra,M,Medium,45.5,1,tv,36.0
+A0848,18-24,21.0,Karnataka,M,Medium,15.0,5,mobile,60.0
+A0849,45-54,49.5,Maharashtra,F,Low,20.5,5,laptop,6.0
+A0850,65+,70.0,Karnataka,F,Medium,13.5,5,tv,72.0
+A0851,35-44,39.5,Tamil Nadu,F,High,10.5,2,laptop,48.0
+A0852,35-44,39.5,Delhi,M,Medium,4.5,4,laptop,48.0
+A0853,45-54,49.5,Karnataka,F,Medium,11.5,3,mobile,12.0
+A0854,35-44,39.5,Maharashtra,F,Low,18.5,4,mobile,84.0
+A0855,25-34,29.5,Tamil Nadu,M,Low,19.5,2,tablet,96.0
+A0856,18-24,21.0,Delhi,Other,Low,29.0,5,mobile,12.0
+A0857,35-44,39.5,Kerala,M,Medium,3.5,2,laptop,42.0
+A0858,65+,70.0,Kerala,F,Medium,8.5,4,tv,84.0
+A0859,65+,70.0,Karnataka,M,Medium,2.5,1,laptop,66.0
+A0860,65+,70.0,Karnataka,F,High,9.5,4,tablet,42.0
+A0861,18-24,21.0,Maharashtra,F,High,5.0,5,laptop,36.0
+A0862,65+,70.0,Maharashtra,M,Low,7.0,4,tv,42.0
+A0863,25-34,29.5,Maharashtra,M,High,7.5,3,tv,6.0
+A0864,25-34,29.5,Tamil Nadu,M,Low,6.5,4,mobile,36.0
+A0865,18-24,21.0,Kerala,M,Medium,37.5,1,mobile,90.0
+A0866,18-24,21.0,Tamil Nadu,F,Medium,17.5,3,mobile,72.0
+A0867,18-24,21.0,Karnataka,F,Low,20.0,4,mobile,36.0
+A0868,25-34,29.5,Karnataka,M,Medium,13.0,5,laptop,42.0
+A0869,18-24,21.0,Kerala,M,Medium,14.0,1,laptop,24.0
+A0870,35-44,39.5,Maharashtra,F,High,19.0,3,mobile,72.0
+A0871,65+,70.0,Maharashtra,F,Medium,10.5,2,mobile,72.0
+A0872,18-24,21.0,Karnataka,F,High,14.0,1,mobile,36.0
+A0873,18-24,21.0,Karnataka,F,High,10.5,2,mobile,24.0
+A0874,18-24,21.0,Karnataka,F,Low,18.5,5,laptop,96.0
+A0875,35-44,39.5,Maharashtra,F,Medium,11.0,1,laptop,48.0
+A0876,45-54,49.5,Maharashtra,F,Medium,11.5,4,laptop,48.0
+A0877,35-44,39.5,Karnataka,F,High,9.0,3,mobile,84.0
+A0878,55-64,59.5,Tamil Nadu,F,Medium,5.5,5,tv,72.0
+A0879,18-24,21.0,Maharashtra,F,Medium,27.5,3,laptop,66.0
+A0880,18-24,21.0,Maharashtra,Other,Low,7.5,2,tv,48.0
+A0881,55-64,59.5,Tamil Nadu,F,Medium,7.5,2,laptop,18.0
+A0882,25-34,29.5,Delhi,M,High,23.0,5,mobile,66.0
+A0883,65+,70.0,Tamil Nadu,M,Medium,18.5,3,mobile,18.0
+A0884,55-64,59.5,Karnataka,F,Medium,18.0,2,laptop,36.0
+A0885,25-34,29.5,Karnataka,M,Medium,22.5,2,tv,66.0
+A0886,35-44,39.5,Tamil Nadu,F,Medium,2.5,4,mobile,90.0
+A0887,35-44,39.5,Maharashtra,Other,Medium,10.0,7,laptop,0.0
+A0888,45-54,49.5,Kerala,M,Low,18.0,4,mobile,60.0
+A0889,65+,70.0,Kerala,F,Medium,10.5,4,mobile,24.0
+A0890,18-24,21.0,Delhi,M,Medium,19.5,3,mobile,18.0
+A0891,55-64,59.5,Kerala,M,Low,8.0,2,mobile,78.0
+A0892,18-24,21.0,Tamil Nadu,M,Low,1.5,4,tablet,60.0
+A0893,18-24,21.0,Maharashtra,F,Low,23.5,4,laptop,60.0
+A0894,18-24,21.0,Tamil Nadu,F,Medium,41.5,3,tv,6.0
+A0895,55-64,59.5,Karnataka,M,High,4.5,2,laptop,90.0
+A0896,18-24,21.0,Maharashtra,F,Low,16.0,2,tv,78.0
+A0897,25-34,29.5,Tamil Nadu,M,High,5.0,2,mobile,12.0
+A0898,25-34,29.5,Delhi,F,Medium,17.0,4,mobile,54.0
+A0899,25-34,29.5,Karnataka,M,Medium,26.0,3,laptop,60.0
+A0900,55-64,59.5,Kerala,F,Medium,9.5,6,laptop,96.0
+A0901,25-34,29.5,Delhi,M,Medium,8.5,4,laptop,30.0
+A0902,25-34,29.5,Maharashtra,F,High,35.0,4,mobile,90.0
+A0903,35-44,39.5,Kerala,F,Medium,21.5,3,laptop,42.0
+A0904,25-34,29.5,Maharashtra,F,Low,16.5,4,tv,30.0
+A0905,55-64,59.5,Delhi,Other,Medium,6.0,4,laptop,48.0
+A0906,35-44,39.5,Maharashtra,M,Low,5.5,3,mobile,24.0
+A0907,18-24,21.0,Maharashtra,F,Medium,16.5,3,mobile,36.0
+A0908,18-24,21.0,Maharashtra,F,Medium,12.0,7,mobile,48.0
+A0909,65+,70.0,Maharashtra,F,High,4.5,1,laptop,48.0
+A0910,65+,70.0,Maharashtra,F,Medium,3.5,3,laptop,30.0
+A0911,25-34,29.5,Delhi,M,Low,15.0,4,mobile,84.0
+A0912,25-34,29.5,Kerala,M,Medium,13.0,6,tv,0.0
+A0913,55-64,59.5,Tamil Nadu,M,Low,9.5,2,laptop,72.0
+A0914,45-54,49.5,Tamil Nadu,F,Medium,18.5,1,tablet,24.0
+A0915,35-44,39.5,Delhi,M,High,14.5,4,tv,54.0
+A0916,25-34,29.5,Delhi,F,Medium,18.5,6,mobile,54.0
+A0917,18-24,21.0,Karnataka,F,Medium,9.0,1,tv,90.0
+A0918,65+,70.0,Maharashtra,F,Medium,7.0,2,tv,96.0
+A0919,18-24,21.0,Karnataka,M,Low,3.5,4,mobile,78.0
+A0920,18-24,21.0,Kerala,M,Medium,11.5,1,tv,42.0
+A0921,35-44,39.5,Karnataka,F,Low,19.5,3,mobile,36.0
+A0922,18-24,21.0,Karnataka,M,Low,10.5,2,mobile,48.0
+A0923,25-34,29.5,Kerala,F,Low,27.5,5,mobile,96.0
+A0924,45-54,49.5,Delhi,F,High,14.0,4,tablet,48.0
+A0925,55-64,59.5,Kerala,M,Low,13.5,3,tv,24.0
+A0926,18-24,21.0,Karnataka,Other,Medium,11.0,2,tablet,12.0
+A0927,25-34,29.5,Delhi,F,Medium,5.5,1,laptop,54.0
+A0928,65+,70.0,Maharashtra,F,Medium,9.5,4,mobile,60.0
+A0929,45-54,49.5,Tamil Nadu,F,Medium,9.0,3,mobile,72.0
+A0930,18-24,21.0,Delhi,M,Low,12.5,1,mobile,66.0
+A0931,18-24,21.0,Tamil Nadu,F,High,12.5,4,tablet,60.0
+A0932,25-34,29.5,Delhi,M,Medium,21.5,1,tv,54.0
+A0933,18-24,21.0,Delhi,M,Medium,42.0,2,mobile,30.0
+A0934,18-24,21.0,Tamil Nadu,M,Medium,25.0,1,mobile,30.0
+A0935,35-44,39.5,Delhi,M,Low,5.0,4,laptop,78.0
+A0936,35-44,39.5,Karnataka,M,Medium,2.5,3,tv,12.0
+A0937,35-44,39.5,Kerala,F,Low,19.5,1,mobile,66.0
+A0938,65+,70.0,Kerala,F,Low,2.5,3,tv,0.0
+A0939,35-44,39.5,Kerala,F,High,7.5,6,mobile,78.0
+A0940,35-44,39.5,Delhi,M,Low,15.5,3,tablet,48.0
+A0941,65+,70.0,Maharashtra,M,Low,8.0,5,tablet,42.0
+A0942,65+,70.0,Maharashtra,F,Medium,12.0,5,tablet,12.0
+A0943,18-24,21.0,Delhi,M,Medium,29.5,1,tablet,60.0
+A0944,25-34,29.5,Maharashtra,F,Medium,23.0,4,mobile,24.0
+A0945,35-44,39.5,Delhi,M,Medium,5.5,4,mobile,36.0
+A0946,45-54,49.5,Delhi,F,Low,5.0,2,mobile,36.0
+A0947,25-34,29.5,Kerala,M,Medium,10.0,4,mobile,6.0
+A0948,18-24,21.0,Maharashtra,F,Low,11.5,1,tv,24.0
+A0949,35-44,39.5,Delhi,M,High,11.0,5,laptop,6.0
+A0950,45-54,49.5,Tamil Nadu,Other,Low,7.0,4,mobile,12.0
+A0951,18-24,21.0,Tamil Nadu,M,Low,10.0,3,tv,72.0
+A0952,55-64,59.5,Kerala,F,High,9.0,3,tv,24.0
+A0953,25-34,29.5,Karnataka,M,Medium,25.0,2,laptop,90.0
+A0954,25-34,29.5,Karnataka,F,Medium,4.5,5,mobile,60.0
+A0955,35-44,39.5,Maharashtra,F,High,15.5,2,tv,54.0
+A0956,35-44,39.5,Kerala,M,Medium,12.5,5,tablet,66.0
+A0957,35-44,39.5,Maharashtra,M,Low,6.0,4,mobile,36.0
+A0958,45-54,49.5,Kerala,M,Medium,16.5,2,mobile,36.0
+A0959,18-24,21.0,Maharashtra,F,Medium,14.0,3,tv,72.0
+A0960,25-34,29.5,Maharashtra,F,Medium,12.0,4,mobile,6.0
+A0961,35-44,39.5,Karnataka,M,Medium,4.0,1,mobile,54.0
+A0962,18-24,21.0,Karnataka,F,Low,41.5,3,laptop,36.0
+A0963,65+,70.0,Tamil Nadu,M,Medium,12.5,1,mobile,12.0
+A0964,35-44,39.5,Delhi,F,High,10.0,6,tablet,60.0
+A0965,45-54,49.5,Delhi,M,Low,20.5,3,mobile,66.0
+A0966,18-24,21.0,Karnataka,M,Medium,26.5,4,tv,60.0
+A0967,25-34,29.5,Maharashtra,M,Low,8.5,1,tv,84.0
+A0968,35-44,39.5,Karnataka,M,Medium,10.0,3,tv,90.0
+A0969,45-54,49.5,Tamil Nadu,M,Medium,6.0,2,mobile,78.0
+A0970,35-44,39.5,Tamil Nadu,M,Low,15.5,3,mobile,36.0
+A0971,25-34,29.5,Tamil Nadu,M,Medium,20.5,3,mobile,90.0
+A0972,18-24,21.0,Maharashtra,M,Low,11.5,4,mobile,90.0
+A0973,35-44,39.5,Kerala,M,Medium,6.5,4,tv,48.0
+A0974,65+,70.0,Tamil Nadu,M,Low,10.0,3,mobile,18.0
+A0975,18-24,21.0,Karnataka,M,Low,26.0,3,laptop,24.0
+A0976,25-34,29.5,Delhi,M,Medium,9.0,3,tablet,54.0
+A0977,18-24,21.0,Tamil Nadu,F,Low,11.0,4,laptop,60.0
+A0978,35-44,39.5,Delhi,M,Low,11.0,1,mobile,12.0
+A0979,18-24,21.0,Maharashtra,M,Low,17.0,1,mobile,60.0
+A0980,25-34,29.5,Delhi,F,High,14.5,2,tv,72.0
+A0981,25-34,29.5,Kerala,F,Medium,32.5,2,mobile,18.0
+A0982,35-44,39.5,Tamil Nadu,F,Medium,5.0,3,tablet,24.0
+A0983,18-24,21.0,Kerala,F,High,17.5,4,mobile,24.0
+A0984,35-44,39.5,Kerala,F,Low,19.0,3,mobile,60.0
+A0985,18-24,21.0,Karnataka,F,High,5.5,3,mobile,0.0
+A0986,25-34,29.5,Karnataka,M,Medium,8.0,2,laptop,60.0
+A0987,18-24,21.0,Tamil Nadu,M,Medium,30.0,2,laptop,96.0
+A0988,25-34,29.5,Maharashtra,M,Medium,28.5,4,mobile,30.0
+A0989,35-44,39.5,Tamil Nadu,F,Medium,10.0,1,tv,54.0
+A0990,35-44,39.5,Kerala,F,Medium,11.5,2,tablet,90.0
+A0991,65+,70.0,Maharashtra,M,Low,15.5,3,tv,24.0
+A0992,65+,70.0,Delhi,M,Medium,8.0,1,tv,0.0
+A0993,25-34,29.5,Delhi,M,Low,8.5,4,mobile,36.0
+A0994,25-34,29.5,Maharashtra,F,Medium,8.0,3,tv,66.0
+A0995,55-64,59.5,Tamil Nadu,M,Low,16.0,4,tv,30.0
+A0996,35-44,39.5,Tamil Nadu,F,Low,8.0,2,tv,78.0
+A0997,45-54,49.5,Tamil Nadu,M,Medium,19.0,5,tv,72.0
+A0998,18-24,21.0,Tamil Nadu,F,Medium,28.5,3,laptop,60.0
+A0999,18-24,21.0,Kerala,M,Low,22.0,2,laptop,30.0
+A1000,65+,70.0,Kerala,M,Medium,7.5,4,tv,84.0
+A1001,18-24,21.0,Kerala,M,Medium,8.0,4,laptop,60.0
+A1002,25-34,29.5,Delhi,M,High,10.5,4,laptop,72.0
+A1003,18-24,21.0,Kerala,M,High,13.5,5,mobile,36.0
+A1004,18-24,21.0,Delhi,M,Low,34.5,1,tv,36.0
+A1005,25-34,29.5,Delhi,F,Medium,5.0,2,mobile,0.0
+A1006,18-24,21.0,Karnataka,M,Medium,27.5,5,mobile,24.0
+A1007,18-24,21.0,Maharashtra,M,Low,32.5,4,mobile,96.0
+A1008,55-64,59.5,Maharashtra,F,Low,2.5,4,tv,6.0
+A1009,18-24,21.0,Tamil Nadu,F,Low,29.0,2,tablet,96.0
+A1010,25-34,29.5,Karnataka,M,Medium,8.5,2,mobile,24.0
+A1011,45-54,49.5,Tamil Nadu,F,Medium,8.5,2,laptop,84.0
+A1012,18-24,21.0,Maharashtra,F,Medium,7.0,3,mobile,36.0
+A1013,65+,70.0,Kerala,F,Medium,11.5,2,tv,48.0
+A1014,65+,70.0,Tamil Nadu,F,Medium,18.0,5,tv,60.0
+A1015,35-44,39.5,Delhi,F,Low,14.5,3,tv,42.0
+A1016,55-64,59.5,Tamil Nadu,F,Medium,9.0,4,mobile,72.0
+A1017,25-34,29.5,Karnataka,M,Medium,11.0,2,laptop,66.0
+A1018,18-24,21.0,Karnataka,F,High,33.0,1,mobile,12.0
+A1019,18-24,21.0,Delhi,F,Low,15.5,5,mobile,30.0
+A1020,35-44,39.5,Maharashtra,F,Medium,9.0,3,mobile,78.0
+A1021,25-34,29.5,Tamil Nadu,F,High,33.0,2,tv,30.0
+A1022,25-34,29.5,Karnataka,F,Low,13.5,5,tv,12.0
+A1023,35-44,39.5,Kerala,M,Low,8.5,1,tablet,18.0
+A1024,35-44,39.5,Delhi,M,Medium,25.5,4,laptop,66.0
+A1025,25-34,29.5,Karnataka,M,Low,15.5,4,mobile,60.0
+A1026,18-24,21.0,Karnataka,M,Medium,5.5,4,mobile,72.0
+A1027,25-34,29.5,Maharashtra,F,Low,12.0,4,laptop,78.0
+A1028,35-44,39.5,Karnataka,M,Low,12.5,5,mobile,78.0
+A1029,25-34,29.5,Tamil Nadu,F,Low,18.0,5,tablet,60.0
+A1030,18-24,21.0,Delhi,F,Medium,45.0,2,tablet,48.0
+A1031,18-24,21.0,Maharashtra,M,Low,3.5,2,mobile,84.0
+A1032,45-54,49.5,Maharashtra,F,Medium,7.0,3,mobile,42.0
+A1033,55-64,59.5,Tamil Nadu,M,Medium,7.5,4,laptop,84.0
+A1034,35-44,39.5,Karnataka,M,High,19.5,3,mobile,24.0
+A1035,55-64,59.5,Maharashtra,M,Medium,11.5,5,tv,30.0
+A1036,18-24,21.0,Karnataka,F,Medium,22.5,3,mobile,48.0
+A1037,25-34,29.5,Maharashtra,F,Low,18.0,5,mobile,6.0
+A1038,25-34,29.5,Maharashtra,M,Medium,18.0,4,laptop,24.0
+A1039,25-34,29.5,Kerala,F,Medium,27.0,4,mobile,0.0
+A1040,35-44,39.5,Delhi,M,Low,22.0,6,tablet,12.0
+A1041,55-64,59.5,Delhi,M,Medium,7.0,5,tv,66.0
+A1042,35-44,39.5,Maharashtra,M,Medium,7.0,4,mobile,12.0
+A1043,55-64,59.5,Maharashtra,M,Medium,5.5,2,mobile,30.0
+A1044,18-24,21.0,Maharashtra,M,Medium,21.0,2,tv,48.0
+A1045,18-24,21.0,Tamil Nadu,F,Low,44.0,1,tv,54.0
+A1046,65+,70.0,Tamil Nadu,F,Low,21.5,4,mobile,60.0
+A1047,18-24,21.0,Tamil Nadu,F,Medium,13.0,3,mobile,48.0
+A1048,55-64,59.5,Maharashtra,F,Low,7.5,2,laptop,78.0
+A1049,35-44,39.5,Tamil Nadu,Other,High,2.0,2,tv,36.0
+A1050,65+,70.0,Maharashtra,M,Medium,5.0,2,mobile,48.0
+A1051,18-24,21.0,Maharashtra,F,Low,38.5,3,mobile,24.0
+A1052,45-54,49.5,Maharashtra,M,Low,13.5,2,mobile,90.0
+A1053,65+,70.0,Karnataka,F,Low,5.0,3,tv,84.0
+A1054,45-54,49.5,Maharashtra,F,High,20.0,3,tv,24.0
+A1055,18-24,21.0,Kerala,F,Medium,18.0,5,mobile,72.0
+A1056,65+,70.0,Maharashtra,M,Medium,4.0,2,mobile,30.0
+A1057,55-64,59.5,Delhi,M,Low,5.5,3,mobile,18.0
+A1058,18-24,21.0,Delhi,F,Medium,13.5,6,laptop,42.0
+A1059,25-34,29.5,Delhi,M,High,13.0,1,tablet,18.0
+A1060,35-44,39.5,Delhi,M,Low,5.5,1,laptop,6.0
+A1061,18-24,21.0,Delhi,F,Medium,19.0,4,tv,96.0
+A1062,45-54,49.5,Kerala,Other,Medium,37.0,2,mobile,90.0
+A1063,45-54,49.5,Delhi,M,High,10.5,1,tablet,36.0
+A1064,18-24,21.0,Maharashtra,M,Medium,24.5,1,mobile,48.0
+A1065,18-24,21.0,Tamil Nadu,M,Low,35.5,1,tablet,30.0
+A1066,35-44,39.5,Delhi,M,Medium,19.5,4,tablet,36.0
+A1067,18-24,21.0,Kerala,M,High,24.0,3,mobile,42.0
+A1068,18-24,21.0,Maharashtra,M,Medium,13.0,4,tv,84.0
+A1069,35-44,39.5,Delhi,M,Medium,22.0,3,tablet,30.0
+A1070,35-44,39.5,Maharashtra,M,Low,6.5,3,laptop,60.0
+A1071,45-54,49.5,Karnataka,M,Medium,8.0,2,mobile,12.0
+A1072,45-54,49.5,Tamil Nadu,M,Low,3.0,3,tv,36.0
+A1073,65+,70.0,Delhi,M,Medium,5.0,5,laptop,48.0
+A1074,25-34,29.5,Maharashtra,M,Medium,21.0,3,mobile,12.0
+A1075,25-34,29.5,Kerala,M,Medium,5.0,3,mobile,72.0
+A1076,65+,70.0,Tamil Nadu,F,High,8.0,3,laptop,24.0
+A1077,65+,70.0,Maharashtra,F,Medium,3.5,2,laptop,66.0
+A1078,25-34,29.5,Delhi,M,Low,12.0,3,mobile,24.0
+A1079,25-34,29.5,Karnataka,F,Medium,41.0,3,tv,48.0
+A1080,25-34,29.5,Karnataka,F,Low,11.0,3,laptop,66.0
+A1081,25-34,29.5,Karnataka,M,Low,17.5,4,mobile,12.0
+A1082,55-64,59.5,Karnataka,F,Medium,16.0,1,mobile,96.0
+A1083,55-64,59.5,Maharashtra,M,Low,12.0,6,laptop,0.0
+A1084,35-44,39.5,Delhi,M,Low,12.5,1,mobile,54.0
+A1085,55-64,59.5,Delhi,F,Medium,12.5,3,mobile,84.0
+A1086,18-24,21.0,Karnataka,M,Medium,17.5,3,laptop,6.0
+A1087,18-24,21.0,Delhi,F,Medium,28.5,5,mobile,90.0
+A1088,18-24,21.0,Maharashtra,F,Medium,37.5,4,laptop,42.0
+A1089,55-64,59.5,Maharashtra,F,Low,9.0,4,mobile,30.0
+A1090,25-34,29.5,Karnataka,F,Low,23.5,2,tv,42.0
+A1091,35-44,39.5,Kerala,F,Low,15.0,1,mobile,84.0
+A1092,65+,70.0,Maharashtra,M,Medium,14.5,2,mobile,24.0
+A1093,65+,70.0,Maharashtra,F,Low,5.5,6,mobile,30.0
+A1094,25-34,29.5,Tamil Nadu,F,Low,20.0,1,mobile,54.0
+A1095,18-24,21.0,Delhi,Other,Low,45.5,5,laptop,18.0
+A1096,65+,70.0,Tamil Nadu,F,High,5.0,3,laptop,84.0
+A1097,65+,70.0,Karnataka,F,Medium,13.0,4,tv,36.0
+A1098,18-24,21.0,Tamil Nadu,M,Medium,11.5,4,mobile,66.0
+A1099,55-64,59.5,Delhi,M,Medium,25.5,4,mobile,90.0
+A1100,65+,70.0,Delhi,M,Medium,7.5,3,laptop,90.0
+A1101,18-24,21.0,Karnataka,M,Low,19.5,2,laptop,78.0
+A1102,18-24,21.0,Tamil Nadu,M,Medium,10.0,6,tablet,72.0
+A1103,25-34,29.5,Tamil Nadu,F,Medium,9.5,3,tablet,48.0
+A1104,55-64,59.5,Delhi,F,Medium,7.5,4,mobile,96.0
+A1105,65+,70.0,Kerala,F,Low,11.5,4,tv,48.0
+A1106,45-54,49.5,Delhi,F,High,6.0,5,mobile,24.0
+A1107,45-54,49.5,Kerala,M,Low,12.5,3,mobile,42.0
+A1108,65+,70.0,Kerala,F,High,5.5,4,mobile,84.0
+A1109,25-34,29.5,Kerala,M,High,31.5,4,laptop,30.0
+A1110,25-34,29.5,Karnataka,M,Medium,21.0,5,tv,36.0
+A1111,45-54,49.5,Tamil Nadu,F,Medium,4.0,1,tablet,12.0
+A1112,18-24,21.0,Delhi,M,Medium,20.5,2,tablet,66.0
+A1113,18-24,21.0,Karnataka,F,High,32.0,2,tv,12.0
+A1114,65+,70.0,Karnataka,F,Medium,3.0,3,tablet,6.0
+A1115,35-44,39.5,Karnataka,M,Medium,19.5,4,mobile,72.0
+A1116,45-54,49.5,Delhi,M,High,12.5,5,mobile,24.0
+A1117,18-24,21.0,Delhi,M,Low,11.5,3,tv,18.0
+A1118,45-54,49.5,Delhi,Other,Low,18.5,2,tv,60.0
+A1119,18-24,21.0,Maharashtra,F,Medium,32.5,5,laptop,12.0
+A1120,35-44,39.5,Karnataka,M,Medium,6.5,4,mobile,66.0
+A1121,35-44,39.5,Karnataka,M,Medium,11.0,3,tv,42.0
+A1122,18-24,21.0,Maharashtra,F,Low,7.5,3,mobile,96.0
+A1123,45-54,49.5,Maharashtra,M,High,8.0,3,mobile,90.0
+A1124,18-24,21.0,Tamil Nadu,F,Low,17.0,4,mobile,72.0
+A1125,35-44,39.5,Delhi,M,Medium,25.5,2,tv,72.0
+A1126,18-24,21.0,Delhi,M,Medium,20.5,2,tv,30.0
+A1127,35-44,39.5,Maharashtra,F,Medium,14.5,4,mobile,60.0
+A1128,55-64,59.5,Karnataka,Other,High,3.5,4,mobile,0.0
+A1129,35-44,39.5,Karnataka,M,Medium,16.5,1,mobile,6.0
+A1130,55-64,59.5,Delhi,F,Medium,3.0,5,tv,66.0
+A1131,25-34,29.5,Karnataka,M,Medium,24.0,4,tv,60.0
+A1132,25-34,29.5,Kerala,M,Low,10.5,2,tv,90.0
+A1133,55-64,59.5,Kerala,F,Medium,1.5,3,tv,6.0
+A1134,25-34,29.5,Maharashtra,M,Medium,6.5,1,tv,42.0
+A1135,35-44,39.5,Karnataka,M,Low,11.5,2,tablet,66.0
+A1136,45-54,49.5,Kerala,F,Medium,9.5,3,laptop,60.0
+A1137,18-24,21.0,Tamil Nadu,M,Medium,11.0,1,tablet,90.0
+A1138,65+,70.0,Delhi,M,Medium,5.0,3,mobile,48.0
+A1139,18-24,21.0,Maharashtra,M,Medium,24.5,3,tv,18.0
+A1140,45-54,49.5,Karnataka,M,Low,8.5,6,laptop,90.0
+A1141,35-44,39.5,Kerala,F,Medium,9.5,1,mobile,78.0
+A1142,45-54,49.5,Tamil Nadu,M,Medium,21.0,4,laptop,30.0
+A1143,45-54,49.5,Kerala,M,Low,7.0,3,mobile,54.0
+A1144,45-54,49.5,Kerala,F,Medium,12.0,2,mobile,72.0
+A1145,18-24,21.0,Karnataka,M,Medium,13.5,3,mobile,66.0
+A1146,25-34,29.5,Tamil Nadu,M,Medium,24.0,3,laptop,54.0
+A1147,35-44,39.5,Tamil Nadu,F,Medium,5.5,2,tv,48.0
+A1148,65+,70.0,Maharashtra,M,Low,7.5,5,tv,42.0
+A1149,18-24,21.0,Karnataka,Other,Medium,20.0,6,mobile,24.0
+A1150,55-64,59.5,Tamil Nadu,F,Low,12.0,1,laptop,12.0
+A1151,25-34,29.5,Tamil Nadu,Other,Medium,9.5,3,laptop,96.0
+A1152,45-54,49.5,Delhi,M,Medium,20.5,6,tablet,66.0
+A1153,18-24,21.0,Delhi,F,High,14.5,5,tv,48.0
+A1154,18-24,21.0,Maharashtra,M,Low,14.5,5,mobile,66.0
+A1155,18-24,21.0,Kerala,M,Medium,20.0,2,tv,84.0
+A1156,35-44,39.5,Delhi,F,High,17.0,3,mobile,54.0
+A1157,55-64,59.5,Maharashtra,F,Medium,6.5,3,mobile,42.0
+A1158,55-64,59.5,Karnataka,F,Medium,6.0,3,tv,36.0
+A1159,25-34,29.5,Maharashtra,F,Medium,8.5,1,tablet,60.0
+A1160,18-24,21.0,Karnataka,F,Medium,5.5,3,mobile,72.0
+A1161,45-54,49.5,Karnataka,F,High,13.0,1,mobile,18.0
+A1162,35-44,39.5,Tamil Nadu,M,Low,6.5,2,tv,60.0
+A1163,35-44,39.5,Delhi,F,Low,7.0,3,tablet,6.0
+A1164,25-34,29.5,Karnataka,M,Low,10.5,4,tv,24.0
+A1165,45-54,49.5,Tamil Nadu,M,Medium,8.0,2,tv,72.0
+A1166,18-24,21.0,Tamil Nadu,M,Medium,31.0,3,tv,24.0
+A1167,18-24,21.0,Maharashtra,F,Medium,14.0,3,mobile,84.0
+A1168,25-34,29.5,Karnataka,M,Low,19.5,5,mobile,36.0
+A1169,18-24,21.0,Delhi,F,Low,24.0,6,mobile,42.0
+A1170,35-44,39.5,Maharashtra,F,High,8.5,2,tv,60.0
+A1171,25-34,29.5,Kerala,M,Medium,26.0,2,mobile,60.0
+A1172,35-44,39.5,Karnataka,F,Medium,14.0,5,laptop,78.0
+A1173,35-44,39.5,Karnataka,F,Low,11.5,5,tablet,96.0
+A1174,35-44,39.5,Kerala,M,Medium,7.0,4,laptop,60.0
+A1175,18-24,21.0,Karnataka,F,High,8.5,4,tv,96.0
+A1176,18-24,21.0,Karnataka,M,Medium,36.5,2,laptop,18.0
+A1177,65+,70.0,Maharashtra,F,Low,4.5,2,tablet,54.0
+A1178,25-34,29.5,Kerala,F,High,10.5,4,mobile,30.0
+A1179,45-54,49.5,Karnataka,F,Low,11.5,4,laptop,12.0
+A1180,65+,70.0,Maharashtra,F,Medium,10.5,3,mobile,84.0
+A1181,25-34,29.5,Maharashtra,M,High,5.0,6,mobile,30.0
+A1182,45-54,49.5,Tamil Nadu,M,Medium,17.0,2,tv,66.0
+A1183,25-34,29.5,Tamil Nadu,F,Low,21.5,2,mobile,60.0
+A1184,35-44,39.5,Tamil Nadu,F,Low,12.5,5,tablet,72.0
+A1185,35-44,39.5,Kerala,Other,Low,4.5,4,tv,30.0
+A1186,35-44,39.5,Maharashtra,M,Low,17.0,4,mobile,66.0
+A1187,18-24,21.0,Karnataka,F,Low,11.5,3,laptop,84.0
+A1188,35-44,39.5,Tamil Nadu,F,High,4.5,2,laptop,24.0
+A1189,45-54,49.5,Karnataka,F,Low,11.0,1,tv,72.0
+A1190,55-64,59.5,Maharashtra,F,Medium,3.0,3,tablet,30.0
+A1191,35-44,39.5,Kerala,F,High,11.0,2,tv,84.0
+A1192,65+,70.0,Maharashtra,F,Medium,22.5,3,laptop,24.0
+A1193,45-54,49.5,Tamil Nadu,F,Low,20.0,3,tv,66.0
+A1194,45-54,49.5,Maharashtra,F,Low,11.5,5,tv,84.0
+A1195,18-24,21.0,Karnataka,M,Medium,24.5,4,laptop,6.0
+A1196,55-64,59.5,Kerala,M,High,4.0,1,tv,78.0
+A1197,55-64,59.5,Delhi,M,Low,3.5,2,tv,6.0
+A1198,45-54,49.5,Maharashtra,F,Medium,3.0,6,laptop,42.0
+A1199,18-24,21.0,Tamil Nadu,Other,Medium,12.0,2,mobile,48.0
+A1200,55-64,59.5,Delhi,M,Low,3.0,4,tablet,54.0
+A1201,35-44,39.5,Maharashtra,F,Low,3.5,3,mobile,42.0
+A1202,45-54,49.5,Tamil Nadu,M,Medium,10.0,4,mobile,90.0
+A1203,18-24,21.0,Maharashtra,M,Medium,9.0,4,mobile,18.0
+A1204,18-24,21.0,Kerala,M,Medium,20.0,3,tv,84.0
+A1205,65+,70.0,Maharashtra,F,Medium,8.0,2,mobile,96.0
+A1206,25-34,29.5,Karnataka,F,Medium,10.0,3,tablet,18.0
+A1207,35-44,39.5,Delhi,F,Low,13.5,2,tablet,42.0
+A1208,25-34,29.5,Delhi,F,Medium,31.0,6,tv,42.0
+A1209,55-64,59.5,Maharashtra,M,Medium,5.0,3,laptop,6.0
+A1210,65+,70.0,Delhi,M,High,7.5,6,mobile,78.0
+A1211,18-24,21.0,Maharashtra,F,Medium,23.5,4,mobile,90.0
+A1212,45-54,49.5,Delhi,F,Medium,19.0,3,tv,78.0
+A1213,55-64,59.5,Kerala,M,Medium,4.0,2,mobile,54.0
+A1214,35-44,39.5,Karnataka,F,High,6.0,5,mobile,60.0
+A1215,55-64,59.5,Delhi,F,Low,4.0,2,mobile,12.0
+A1216,25-34,29.5,Kerala,F,Medium,8.5,3,tv,90.0
+A1217,25-34,29.5,Delhi,M,Low,21.0,2,tv,60.0
+A1218,45-54,49.5,Maharashtra,Other,Low,19.0,6,mobile,78.0
+A1219,35-44,39.5,Maharashtra,M,Low,6.5,5,tv,18.0
+A1220,18-24,21.0,Maharashtra,M,Medium,33.5,2,tablet,90.0
+A1221,55-64,59.5,Karnataka,M,Low,9.5,2,laptop,54.0
+A1222,35-44,39.5,Karnataka,F,Low,5.0,2,tv,78.0
+A1223,35-44,39.5,Maharashtra,F,Medium,8.5,2,mobile,18.0
+A1224,35-44,39.5,Karnataka,F,Medium,6.5,3,mobile,36.0
+A1225,55-64,59.5,Karnataka,M,Low,8.5,3,mobile,60.0
+A1226,35-44,39.5,Kerala,M,Low,12.0,3,mobile,90.0
+A1227,25-34,29.5,Kerala,F,Medium,2.0,3,mobile,6.0
+A1228,35-44,39.5,Delhi,F,Medium,4.5,4,tv,84.0
+A1229,45-54,49.5,Karnataka,M,Medium,12.0,2,mobile,66.0
+A1230,18-24,21.0,Karnataka,M,Low,25.0,3,tv,24.0
+A1231,18-24,21.0,Delhi,M,Medium,4.5,3,tablet,48.0
+A1232,25-34,29.5,Maharashtra,F,High,11.0,4,tv,48.0
+A1233,45-54,49.5,Delhi,Other,Medium,27.5,4,mobile,42.0
+A1234,25-34,29.5,Kerala,F,High,5.0,4,mobile,96.0
+A1235,55-64,59.5,Delhi,M,Medium,8.0,1,laptop,90.0
+A1236,25-34,29.5,Kerala,M,Medium,7.0,2,mobile,12.0
+A1237,55-64,59.5,Karnataka,M,Low,7.0,3,tv,96.0
+A1238,45-54,49.5,Delhi,M,Medium,12.5,1,tv,90.0
+A1239,45-54,49.5,Maharashtra,M,Low,7.0,2,mobile,48.0
+A1240,25-34,29.5,Karnataka,F,Medium,3.0,2,mobile,12.0
+A1241,18-24,21.0,Delhi,F,Low,12.5,5,tv,90.0
+A1242,18-24,21.0,Tamil Nadu,M,Low,16.5,1,laptop,96.0
+A1243,25-34,29.5,Delhi,F,High,9.0,1,mobile,36.0
+A1244,18-24,21.0,Maharashtra,M,Medium,26.0,3,mobile,60.0
+A1245,25-34,29.5,Delhi,M,Low,10.5,3,laptop,60.0
+A1246,18-24,21.0,Delhi,F,Medium,15.0,4,mobile,24.0
+A1247,18-24,21.0,Kerala,M,Medium,23.5,4,mobile,24.0
+A1248,18-24,21.0,Karnataka,F,Low,12.0,2,tv,66.0
+A1249,55-64,59.5,Maharashtra,M,Low,20.5,4,tv,54.0
+A1250,55-64,59.5,Karnataka,F,Medium,10.5,4,mobile,90.0
+A1251,18-24,21.0,Karnataka,F,Low,16.0,5,mobile,96.0
+A1252,18-24,21.0,Maharashtra,F,Medium,29.0,3,tv,42.0
+A1253,18-24,21.0,Delhi,M,High,11.0,1,mobile,48.0
+A1254,25-34,29.5,Karnataka,Other,Medium,6.5,3,tv,84.0
+A1255,25-34,29.5,Kerala,M,Medium,9.0,3,mobile,36.0
+A1256,65+,70.0,Tamil Nadu,F,Medium,3.0,3,tv,72.0
+A1257,18-24,21.0,Tamil Nadu,M,Low,25.0,1,tv,48.0
+A1258,18-24,21.0,Karnataka,M,Medium,18.5,4,mobile,60.0
+A1259,18-24,21.0,Karnataka,F,Low,18.5,5,tv,42.0
+A1260,18-24,21.0,Karnataka,F,Medium,10.5,2,mobile,6.0
+A1261,18-24,21.0,Delhi,M,Medium,29.5,4,tv,48.0
+A1262,55-64,59.5,Tamil Nadu,F,Low,8.0,4,tv,54.0
+A1263,45-54,49.5,Tamil Nadu,F,High,24.0,5,mobile,6.0
+A1264,18-24,21.0,Delhi,M,Medium,17.5,2,tablet,78.0
+A1265,18-24,21.0,Maharashtra,F,Low,20.0,5,mobile,18.0
+A1266,35-44,39.5,Maharashtra,F,Low,11.5,4,laptop,60.0
+A1267,65+,70.0,Kerala,F,Medium,2.0,4,tv,0.0
+A1268,65+,70.0,Delhi,F,Low,11.5,3,mobile,84.0
+A1269,45-54,49.5,Delhi,F,High,18.0,4,tv,54.0
+A1270,35-44,39.5,Delhi,M,Medium,11.0,1,mobile,72.0
+A1271,18-24,21.0,Karnataka,F,High,13.5,4,tablet,0.0
+A1272,35-44,39.5,Karnataka,M,High,12.0,2,tablet,48.0
+A1273,65+,70.0,Kerala,M,Medium,7.0,3,mobile,72.0
+A1274,45-54,49.5,Karnataka,M,High,7.5,2,mobile,48.0
+A1275,55-64,59.5,Delhi,M,Low,17.0,5,laptop,12.0
+A1276,45-54,49.5,Karnataka,F,High,9.0,4,tv,90.0
+A1277,18-24,21.0,Delhi,M,Medium,15.5,4,tv,18.0
+A1278,25-34,29.5,Tamil Nadu,F,Low,9.0,2,laptop,12.0
+A1279,18-24,21.0,Kerala,M,Medium,6.0,1,mobile,6.0
+A1280,35-44,39.5,Delhi,M,Low,12.0,3,tv,24.0
+A1281,18-24,21.0,Maharashtra,F,Medium,17.5,3,laptop,42.0
+A1282,18-24,21.0,Tamil Nadu,M,Medium,12.5,2,mobile,84.0
+A1283,65+,70.0,Kerala,F,High,6.0,3,mobile,84.0
+A1284,35-44,39.5,Karnataka,F,Low,6.0,3,tv,36.0
+A1285,65+,70.0,Karnataka,M,High,18.0,4,tv,78.0
+A1286,25-34,29.5,Karnataka,M,Medium,4.5,3,tv,78.0
+A1287,65+,70.0,Delhi,F,Low,7.0,5,tv,90.0
+A1288,65+,70.0,Delhi,M,Low,9.0,4,mobile,0.0
+A1289,55-64,59.5,Karnataka,F,High,2.5,3,laptop,30.0
+A1290,65+,70.0,Karnataka,F,High,8.0,5,tv,0.0
+A1291,25-34,29.5,Tamil Nadu,M,Medium,7.0,4,laptop,96.0
+A1292,18-24,21.0,Kerala,M,High,14.0,4,mobile,0.0
+A1293,35-44,39.5,Maharashtra,F,Low,11.0,2,mobile,18.0
+A1294,65+,70.0,Karnataka,M,Medium,9.5,3,tv,66.0
+A1295,25-34,29.5,Maharashtra,M,Low,4.0,5,mobile,54.0
+A1296,25-34,29.5,Delhi,M,Medium,36.5,2,tv,84.0
+A1297,35-44,39.5,Delhi,M,High,4.0,4,mobile,96.0
+A1298,35-44,39.5,Kerala,F,Low,7.5,5,tv,78.0
+A1299,25-34,29.5,Maharashtra,F,Medium,10.5,4,tv,30.0
+A1300,55-64,59.5,Tamil Nadu,M,Low,12.0,6,tv,24.0
+A1301,18-24,21.0,Maharashtra,F,Low,10.0,2,mobile,36.0
+A1302,18-24,21.0,Maharashtra,F,Low,11.0,3,tv,18.0
+A1303,65+,70.0,Tamil Nadu,M,Medium,10.5,3,tv,60.0
+A1304,35-44,39.5,Maharashtra,F,High,7.0,2,tv,48.0
+A1305,25-34,29.5,Maharashtra,M,Medium,3.5,3,mobile,0.0
+A1306,25-34,29.5,Kerala,F,High,11.0,4,tv,72.0
+A1307,45-54,49.5,Maharashtra,F,Low,5.5,2,mobile,12.0
+A1308,25-34,29.5,Maharashtra,M,High,9.0,2,mobile,24.0
+A1309,25-34,29.5,Maharashtra,M,Low,11.0,2,laptop,48.0
+A1310,35-44,39.5,Delhi,M,Medium,9.5,2,tv,84.0
+A1311,55-64,59.5,Tamil Nadu,F,Medium,9.5,3,mobile,60.0
+A1312,45-54,49.5,Maharashtra,M,Medium,25.5,6,mobile,42.0
+A1313,18-24,21.0,Delhi,F,High,27.5,3,mobile,12.0
+A1314,35-44,39.5,Maharashtra,M,Low,4.5,3,tv,48.0
+A1315,45-54,49.5,Delhi,F,Low,9.5,2,mobile,90.0
+A1316,18-24,21.0,Kerala,M,Medium,24.0,1,mobile,54.0
+A1317,55-64,59.5,Maharashtra,M,Medium,7.0,2,tv,60.0
+A1318,35-44,39.5,Delhi,F,Medium,8.0,5,tv,42.0
+A1319,35-44,39.5,Karnataka,F,Medium,5.0,3,mobile,24.0
+A1320,35-44,39.5,Maharashtra,F,Medium,5.0,4,tv,78.0
+A1321,65+,70.0,Kerala,F,Medium,8.0,4,tv,90.0
+A1322,65+,70.0,Delhi,M,High,3.0,2,mobile,24.0
+A1323,25-34,29.5,Maharashtra,F,Low,6.0,3,laptop,6.0
+A1324,45-54,49.5,Delhi,F,Medium,44.5,6,mobile,18.0
+A1325,35-44,39.5,Kerala,M,Medium,9.5,5,mobile,54.0
+A1326,35-44,39.5,Maharashtra,M,High,19.0,3,tv,6.0
+A1327,25-34,29.5,Maharashtra,M,High,17.5,3,tv,48.0
+A1328,65+,70.0,Karnataka,F,Low,2.0,3,mobile,48.0
+A1329,65+,70.0,Karnataka,F,Low,7.5,2,mobile,54.0
+A1330,35-44,39.5,Delhi,M,Medium,8.0,2,tv,84.0
+A1331,18-24,21.0,Delhi,F,Medium,11.5,3,laptop,48.0
+A1332,45-54,49.5,Karnataka,M,Medium,17.0,3,tablet,54.0
+A1333,25-34,29.5,Karnataka,M,High,5.5,1,laptop,18.0
+A1334,45-54,49.5,Tamil Nadu,F,Medium,9.0,2,mobile,72.0
+A1335,25-34,29.5,Tamil Nadu,F,Medium,20.0,6,laptop,36.0
+A1336,18-24,21.0,Maharashtra,M,High,29.0,3,tv,42.0
+A1337,45-54,49.5,Maharashtra,F,Medium,18.0,4,mobile,0.0
+A1338,18-24,21.0,Karnataka,M,Low,17.0,5,tv,72.0
+A1339,45-54,49.5,Karnataka,F,Low,6.5,5,mobile,78.0
+A1340,35-44,39.5,Tamil Nadu,M,Medium,16.0,6,tablet,0.0
+A1341,18-24,21.0,Kerala,F,Medium,15.0,6,mobile,48.0
+A1342,25-34,29.5,Kerala,F,Medium,15.0,5,tv,54.0
+A1343,18-24,21.0,Tamil Nadu,M,Medium,23.0,4,tv,84.0
+A1344,18-24,21.0,Karnataka,M,Medium,11.0,5,mobile,78.0
+A1345,25-34,29.5,Karnataka,M,Low,17.0,4,tv,96.0
+A1346,45-54,49.5,Delhi,F,Low,18.5,4,tv,72.0
+A1347,35-44,39.5,Delhi,F,High,21.0,1,mobile,36.0
+A1348,18-24,21.0,Kerala,M,High,32.0,6,laptop,18.0
+A1349,18-24,21.0,Maharashtra,M,Medium,47.5,4,laptop,78.0
+A1350,35-44,39.5,Kerala,M,Medium,9.5,3,mobile,42.0
+A1351,65+,70.0,Maharashtra,F,Medium,5.5,2,mobile,78.0
+A1352,45-54,49.5,Kerala,F,Low,18.5,3,mobile,54.0
+A1353,65+,70.0,Karnataka,M,Medium,4.5,2,mobile,18.0
+A1354,55-64,59.5,Delhi,F,Low,6.5,2,tablet,12.0
+A1355,25-34,29.5,Tamil Nadu,M,High,21.5,5,tv,6.0
+A1356,25-34,29.5,Kerala,M,Medium,14.5,1,mobile,24.0
+A1357,45-54,49.5,Maharashtra,F,High,17.0,3,mobile,12.0
+A1358,45-54,49.5,Maharashtra,M,Low,20.0,4,tv,84.0
+A1359,55-64,59.5,Delhi,F,Medium,18.5,2,tablet,96.0
+A1360,45-54,49.5,Maharashtra,F,High,11.5,4,tv,0.0
+A1361,45-54,49.5,Karnataka,M,Medium,7.0,6,tv,78.0
+A1362,18-24,21.0,Maharashtra,Other,Medium,20.0,3,tv,90.0
+A1363,65+,70.0,Maharashtra,M,Medium,9.5,2,mobile,78.0
+A1364,18-24,21.0,Delhi,F,Low,16.0,3,mobile,60.0
+A1365,45-54,49.5,Tamil Nadu,F,Low,13.0,4,tv,84.0
+A1366,35-44,39.5,Maharashtra,F,High,39.0,3,tv,18.0
+A1367,18-24,21.0,Kerala,F,Medium,13.5,4,laptop,78.0
+A1368,65+,70.0,Kerala,M,Medium,5.0,3,laptop,60.0
+A1369,18-24,21.0,Delhi,F,Medium,27.0,2,mobile,36.0
+A1370,18-24,21.0,Delhi,F,High,12.0,3,mobile,90.0
+A1371,45-54,49.5,Maharashtra,F,Medium,9.0,5,mobile,18.0
+A1372,18-24,21.0,Delhi,F,Medium,12.0,4,laptop,36.0
+A1373,25-34,29.5,Karnataka,F,Medium,15.5,2,mobile,24.0
+A1374,35-44,39.5,Karnataka,F,Low,17.5,2,mobile,96.0
+A1375,25-34,29.5,Karnataka,M,Medium,11.0,2,tablet,12.0
+A1376,65+,70.0,Delhi,F,Low,7.0,3,mobile,72.0
+A1377,18-24,21.0,Tamil Nadu,M,Low,18.5,3,tv,42.0
+A1378,18-24,21.0,Maharashtra,F,Low,35.0,4,tv,42.0
+A1379,45-54,49.5,Maharashtra,F,Medium,8.0,4,tv,6.0
+A1380,45-54,49.5,Tamil Nadu,F,Low,9.0,4,mobile,60.0
+A1381,45-54,49.5,Tamil Nadu,M,Medium,36.5,2,mobile,72.0
+A1382,35-44,39.5,Tamil Nadu,M,High,11.5,2,tv,36.0
+A1383,18-24,21.0,Tamil Nadu,F,Low,15.0,4,tv,96.0
+A1384,45-54,49.5,Maharashtra,F,Medium,13.5,4,tv,78.0
+A1385,55-64,59.5,Maharashtra,M,Medium,8.0,3,mobile,6.0
+A1386,65+,70.0,Kerala,F,Medium,2.0,1,mobile,54.0
+A1387,45-54,49.5,Maharashtra,M,High,12.0,5,mobile,24.0
+A1388,18-24,21.0,Karnataka,F,High,29.0,3,laptop,24.0
+A1389,65+,70.0,Karnataka,F,Medium,18.5,5,tv,84.0
+A1390,18-24,21.0,Karnataka,M,Low,25.5,4,mobile,42.0
+A1391,35-44,39.5,Maharashtra,M,Low,6.0,2,mobile,6.0
+A1392,25-34,29.5,Maharashtra,M,High,10.0,1,tv,66.0
+A1393,18-24,21.0,Delhi,F,High,28.0,2,mobile,96.0
+A1394,25-34,29.5,Karnataka,M,Low,6.5,4,mobile,18.0
+A1395,55-64,59.5,Delhi,Other,Low,9.0,2,tv,30.0
+A1396,25-34,29.5,Karnataka,M,Low,16.0,3,laptop,48.0
+A1397,35-44,39.5,Kerala,M,Low,9.0,2,mobile,84.0
+A1398,65+,70.0,Tamil Nadu,M,Medium,4.5,2,mobile,84.0
+A1399,18-24,21.0,Tamil Nadu,F,Medium,31.0,2,tablet,96.0
+A1400,55-64,59.5,Karnataka,M,Medium,5.5,4,tablet,24.0
+A1401,18-24,21.0,Delhi,M,High,25.5,3,tablet,84.0
+A1402,18-24,21.0,Delhi,M,Low,11.0,3,tv,0.0
+A1403,35-44,39.5,Tamil Nadu,M,Low,7.0,1,tv,72.0
+A1404,35-44,39.5,Tamil Nadu,F,Low,15.5,4,mobile,60.0
+A1405,35-44,39.5,Delhi,M,Low,7.0,5,laptop,48.0
+A1406,18-24,21.0,Karnataka,F,Medium,24.5,3,laptop,72.0
+A1407,18-24,21.0,Tamil Nadu,M,Medium,6.5,1,mobile,24.0
+A1408,25-34,29.5,Maharashtra,M,Low,14.5,5,tv,90.0
+A1409,35-44,39.5,Maharashtra,F,High,15.5,2,tv,42.0
+A1410,35-44,39.5,Maharashtra,F,Low,16.0,3,mobile,84.0
+A1411,18-24,21.0,Maharashtra,M,Low,15.0,3,mobile,30.0
+A1412,65+,70.0,Delhi,F,Medium,14.5,2,mobile,72.0
+A1413,35-44,39.5,Karnataka,M,Medium,12.5,2,mobile,36.0
+A1414,18-24,21.0,Tamil Nadu,M,Low,21.0,4,tv,6.0
+A1415,55-64,59.5,Kerala,M,Low,4.5,3,mobile,12.0
+A1416,45-54,49.5,Karnataka,F,Medium,16.5,3,mobile,96.0
+A1417,45-54,49.5,Delhi,F,Low,10.0,5,mobile,72.0
+A1418,45-54,49.5,Karnataka,F,High,7.0,1,mobile,60.0
+A1419,65+,70.0,Kerala,M,Low,12.0,2,tablet,18.0
+A1420,35-44,39.5,Maharashtra,F,Low,7.0,2,mobile,6.0
+A1421,25-34,29.5,Delhi,M,Low,8.0,2,tv,90.0
+A1422,25-34,29.5,Maharashtra,F,High,7.0,6,mobile,72.0
+A1423,25-34,29.5,Tamil Nadu,F,Low,9.0,2,mobile,66.0
+A1424,18-24,21.0,Kerala,F,Low,27.0,3,mobile,24.0
+A1425,35-44,39.5,Maharashtra,F,Medium,7.5,4,laptop,84.0
+A1426,25-34,29.5,Kerala,F,Medium,31.0,3,mobile,66.0
+A1427,25-34,29.5,Delhi,Other,Low,29.5,6,mobile,60.0
+A1428,35-44,39.5,Maharashtra,F,Low,5.0,3,mobile,78.0
+A1429,35-44,39.5,Delhi,M,Low,8.5,4,mobile,48.0
+A1430,55-64,59.5,Tamil Nadu,F,Medium,5.5,4,tablet,36.0
+A1431,18-24,21.0,Delhi,M,High,27.0,3,tv,30.0
+A1432,18-24,21.0,Maharashtra,F,Medium,22.5,3,mobile,42.0
+A1433,55-64,59.5,Karnataka,M,Medium,3.0,4,laptop,36.0
+A1434,35-44,39.5,Kerala,F,Low,12.0,2,laptop,78.0
+A1435,45-54,49.5,Tamil Nadu,F,High,10.5,2,tv,48.0
+A1436,55-64,59.5,Karnataka,M,Medium,5.5,2,tv,66.0
+A1437,18-24,21.0,Karnataka,F,High,15.0,4,tv,42.0
+A1438,18-24,21.0,Tamil Nadu,F,Medium,7.0,4,laptop,6.0
+A1439,65+,70.0,Maharashtra,F,High,23.0,4,tv,90.0
+A1440,35-44,39.5,Karnataka,F,High,11.0,3,tv,48.0
+A1441,18-24,21.0,Tamil Nadu,F,Low,13.0,4,mobile,84.0
+A1442,18-24,21.0,Tamil Nadu,M,Medium,14.0,5,tv,78.0
+A1443,55-64,59.5,Delhi,Other,Medium,4.5,1,laptop,84.0
+A1444,25-34,29.5,Delhi,F,Medium,25.5,3,laptop,48.0
+A1445,45-54,49.5,Delhi,M,Low,4.5,4,tv,54.0
+A1446,65+,70.0,Karnataka,F,Low,2.5,3,tablet,96.0
+A1447,18-24,21.0,Delhi,M,Medium,16.5,4,mobile,12.0
+A1448,45-54,49.5,Delhi,M,Medium,2.0,2,mobile,18.0
+A1449,18-24,21.0,Kerala,F,Medium,18.5,2,mobile,24.0
+A1450,45-54,49.5,Kerala,F,Medium,5.5,2,tv,78.0
+A1451,18-24,21.0,Maharashtra,F,Low,18.5,4,laptop,42.0
+A1452,18-24,21.0,Maharashtra,F,Medium,13.5,5,mobile,54.0
+A1453,45-54,49.5,Karnataka,F,High,17.0,3,mobile,84.0
+A1454,55-64,59.5,Karnataka,M,Low,8.0,3,mobile,12.0
+A1455,55-64,59.5,Karnataka,F,Low,15.5,3,mobile,90.0
+A1456,18-24,21.0,Maharashtra,M,High,6.5,1,laptop,54.0
+A1457,18-24,21.0,Delhi,M,Low,8.5,4,tv,96.0
+A1458,65+,70.0,Tamil Nadu,F,High,5.5,4,tv,6.0
+A1459,18-24,21.0,Delhi,F,Low,14.0,3,tv,24.0
+A1460,45-54,49.5,Maharashtra,M,High,6.5,3,mobile,6.0
+A1461,65+,70.0,Maharashtra,M,Medium,9.5,2,tv,12.0
+A1462,18-24,21.0,Kerala,M,Low,19.0,3,mobile,42.0
+A1463,55-64,59.5,Karnataka,M,Low,11.5,4,mobile,12.0
+A1464,65+,70.0,Karnataka,F,Medium,14.0,6,mobile,54.0
+A1465,25-34,29.5,Tamil Nadu,F,Low,15.5,2,tv,48.0
+A1466,65+,70.0,Karnataka,M,Low,6.5,4,tv,12.0
+A1467,25-34,29.5,Delhi,M,High,8.5,2,tv,36.0
+A1468,55-64,59.5,Delhi,M,High,10.0,3,laptop,96.0
+A1469,35-44,39.5,Karnataka,M,Medium,7.0,4,mobile,42.0
+A1470,65+,70.0,Delhi,F,Medium,18.5,2,tv,48.0
+A1471,18-24,21.0,Delhi,F,Medium,10.5,3,mobile,96.0
+A1472,45-54,49.5,Maharashtra,M,Medium,8.0,1,laptop,24.0
+A1473,25-34,29.5,Maharashtra,Other,Low,13.5,6,laptop,72.0
+A1474,65+,70.0,Delhi,F,Medium,3.0,3,tablet,84.0
+A1475,18-24,21.0,Tamil Nadu,F,Low,23.0,3,mobile,72.0
+A1476,55-64,59.5,Karnataka,F,Medium,2.0,2,tablet,18.0
+A1477,35-44,39.5,Maharashtra,M,Medium,9.0,2,mobile,66.0
+A1478,55-64,59.5,Maharashtra,M,Medium,8.5,3,tv,84.0
+A1479,45-54,49.5,Delhi,F,Low,7.0,4,mobile,12.0
+A1480,35-44,39.5,Maharashtra,M,Medium,10.5,4,tablet,84.0
+A1481,45-54,49.5,Tamil Nadu,F,Medium,20.5,3,tv,84.0
+A1482,45-54,49.5,Kerala,F,High,8.5,5,tv,60.0
+A1483,35-44,39.5,Karnataka,F,Medium,30.0,1,tv,18.0
+A1484,18-24,21.0,Maharashtra,M,Low,4.0,2,tablet,24.0
+A1485,25-34,29.5,Karnataka,F,Medium,20.5,4,tv,6.0
+A1486,18-24,21.0,Kerala,M,Low,11.0,2,mobile,72.0
+A1487,18-24,21.0,Maharashtra,M,High,11.5,5,tablet,60.0
+A1488,35-44,39.5,Kerala,F,Low,7.0,5,tv,54.0
+A1489,55-64,59.5,Karnataka,F,Low,5.0,6,tv,42.0
+A1490,25-34,29.5,Delhi,F,Medium,6.5,2,tablet,54.0
+A1491,18-24,21.0,Tamil Nadu,F,Medium,11.0,2,tv,48.0
+A1492,55-64,59.5,Tamil Nadu,F,Medium,4.5,2,mobile,96.0
+A1493,45-54,49.5,Karnataka,F,Low,18.5,4,mobile,6.0
+A1494,35-44,39.5,Tamil Nadu,M,Medium,7.5,2,mobile,24.0
+A1495,18-24,21.0,Delhi,F,Medium,13.5,5,tv,6.0
+A1496,45-54,49.5,Tamil Nadu,F,High,19.0,2,mobile,6.0
+A1497,18-24,21.0,Maharashtra,M,Medium,6.0,2,tablet,42.0
+A1498,35-44,39.5,Maharashtra,M,Medium,12.5,5,laptop,12.0
+A1499,18-24,21.0,Karnataka,M,High,11.0,3,laptop,84.0
+A1500,18-24,21.0,Kerala,F,High,17.0,3,mobile,60.0
+A1501,18-24,21.0,Maharashtra,F,High,33.0,3,laptop,12.0
+A1502,35-44,39.5,Kerala,F,Low,3.5,2,tablet,12.0
+A1503,65+,70.0,Maharashtra,M,Low,4.5,2,mobile,12.0
+A1504,65+,70.0,Tamil Nadu,M,Medium,3.5,2,tablet,78.0
+A1505,18-24,21.0,Delhi,Other,High,9.5,3,tablet,24.0
+A1506,18-24,21.0,Delhi,M,Low,31.0,2,laptop,18.0
+A1507,35-44,39.5,Karnataka,M,Low,16.0,5,laptop,6.0
+A1508,18-24,21.0,Maharashtra,F,Medium,21.0,1,mobile,36.0
+A1509,25-34,29.5,Kerala,F,Medium,7.0,5,mobile,72.0
+A1510,55-64,59.5,Maharashtra,M,Low,9.0,1,mobile,60.0
+A1511,65+,70.0,Karnataka,M,Medium,7.5,4,mobile,24.0
+A1512,45-54,49.5,Delhi,F,Low,10.5,5,mobile,84.0
+A1513,25-34,29.5,Maharashtra,M,Medium,34.5,3,mobile,18.0
+A1514,65+,70.0,Maharashtra,F,Medium,24.0,4,tv,60.0
+A1515,35-44,39.5,Karnataka,M,Medium,12.5,3,tablet,36.0
+A1516,45-54,49.5,Kerala,M,Low,14.0,2,tv,60.0
+A1517,25-34,29.5,Kerala,F,Medium,14.0,2,mobile,66.0
+A1518,65+,70.0,Maharashtra,M,Medium,2.5,1,mobile,54.0
+A1519,18-24,21.0,Karnataka,M,Low,16.0,3,laptop,90.0
+A1520,25-34,29.5,Maharashtra,M,Medium,14.5,2,laptop,24.0
+A1521,55-64,59.5,Delhi,M,Low,4.0,6,tv,84.0
+A1522,25-34,29.5,Maharashtra,M,Low,23.5,1,mobile,48.0
+A1523,18-24,21.0,Tamil Nadu,F,Medium,14.5,2,tv,24.0
+A1524,35-44,39.5,Karnataka,M,Medium,5.5,5,mobile,12.0
+A1525,55-64,59.5,Delhi,M,Low,8.5,6,mobile,0.0
+A1526,25-34,29.5,Maharashtra,F,Medium,8.0,2,tv,24.0
+A1527,65+,70.0,Karnataka,F,Low,9.0,4,laptop,18.0
+A1528,65+,70.0,Maharashtra,M,Low,8.0,2,laptop,72.0
+A1529,65+,70.0,Karnataka,M,Low,9.5,4,tv,48.0
+A1530,35-44,39.5,Karnataka,M,Low,11.5,3,laptop,12.0
+A1531,18-24,21.0,Delhi,F,High,5.5,1,laptop,96.0
+A1532,45-54,49.5,Karnataka,M,Low,5.0,2,mobile,96.0
+A1533,45-54,49.5,Maharashtra,F,Medium,10.5,3,mobile,42.0
+A1534,18-24,21.0,Karnataka,M,High,26.0,2,tv,48.0
+A1535,18-24,21.0,Delhi,M,Medium,14.0,5,mobile,6.0
+A1536,25-34,29.5,Tamil Nadu,M,Medium,6.0,4,tv,72.0
+A1537,25-34,29.5,Karnataka,F,High,22.5,2,laptop,54.0
+A1538,25-34,29.5,Maharashtra,M,Medium,20.0,2,laptop,60.0
+A1539,18-24,21.0,Kerala,F,Medium,18.0,1,tv,0.0
+A1540,18-24,21.0,Tamil Nadu,F,Medium,16.5,3,mobile,66.0
+A1541,25-34,29.5,Karnataka,F,Low,11.5,3,tv,18.0
+A1542,18-24,21.0,Tamil Nadu,F,Low,14.0,2,mobile,66.0
+A1543,18-24,21.0,Delhi,F,Medium,7.5,2,mobile,42.0
+A1544,18-24,21.0,Karnataka,M,Medium,28.5,4,tv,24.0
+A1545,25-34,29.5,Maharashtra,M,Low,12.5,2,tv,24.0
+A1546,45-54,49.5,Maharashtra,M,Low,23.0,3,mobile,90.0
+A1547,65+,70.0,Tamil Nadu,F,Medium,6.5,3,tablet,90.0
+A1548,18-24,21.0,Tamil Nadu,F,Medium,13.0,5,tv,60.0
+A1549,65+,70.0,Tamil Nadu,F,Medium,7.5,2,laptop,12.0
+A1550,25-34,29.5,Maharashtra,M,High,7.5,4,tablet,90.0
+A1551,45-54,49.5,Maharashtra,M,Low,16.5,4,tv,12.0
+A1552,55-64,59.5,Karnataka,M,Medium,7.5,3,mobile,60.0
+A1553,45-54,49.5,Karnataka,M,Low,7.5,5,tv,54.0
+A1554,55-64,59.5,Tamil Nadu,F,Medium,4.0,1,mobile,36.0
+A1555,55-64,59.5,Delhi,F,High,7.5,4,mobile,18.0
+A1556,18-24,21.0,Maharashtra,M,Medium,17.0,3,mobile,12.0
+A1557,45-54,49.5,Delhi,M,Low,10.0,1,laptop,24.0
+A1558,18-24,21.0,Kerala,F,Low,13.5,3,mobile,84.0
+A1559,25-34,29.5,Maharashtra,M,Low,10.0,1,mobile,84.0
+A1560,25-34,29.5,Tamil Nadu,M,Medium,30.5,4,tv,30.0
+A1561,18-24,21.0,Maharashtra,F,Medium,23.5,3,mobile,60.0
+A1562,65+,70.0,Kerala,F,Medium,9.0,5,laptop,18.0
+A1563,45-54,49.5,Maharashtra,M,Low,14.5,3,tablet,60.0
+A1564,18-24,21.0,Maharashtra,F,Medium,35.5,2,tv,12.0
+A1565,25-34,29.5,Delhi,M,Low,20.0,3,mobile,12.0
+A1566,18-24,21.0,Maharashtra,M,High,60.5,3,tablet,30.0
+A1567,18-24,21.0,Karnataka,F,Low,11.5,4,mobile,90.0
+A1568,45-54,49.5,Tamil Nadu,F,Medium,7.0,1,mobile,48.0
+A1569,45-54,49.5,Delhi,M,High,19.5,2,tv,42.0
+A1570,65+,70.0,Maharashtra,F,Medium,11.5,4,mobile,36.0
+A1571,55-64,59.5,Maharashtra,M,Low,10.5,3,tv,66.0
+A1572,18-24,21.0,Maharashtra,F,High,12.5,2,tablet,60.0
+A1573,65+,70.0,Maharashtra,F,Medium,7.0,2,tv,60.0
+A1574,25-34,29.5,Delhi,F,Medium,28.5,1,mobile,48.0
+A1575,25-34,29.5,Maharashtra,M,High,13.5,4,mobile,0.0
+A1576,18-24,21.0,Karnataka,M,Low,15.5,3,tv,72.0
+A1577,25-34,29.5,Karnataka,M,Medium,30.0,3,mobile,0.0
+A1578,35-44,39.5,Tamil Nadu,M,Low,1.5,1,mobile,6.0
+A1579,18-24,21.0,Tamil Nadu,M,Low,28.5,5,mobile,54.0
+A1580,65+,70.0,Karnataka,M,High,16.0,3,tv,30.0
+A1581,55-64,59.5,Kerala,M,High,8.0,4,mobile,24.0
+A1582,25-34,29.5,Kerala,M,Low,12.5,3,laptop,0.0
+A1583,65+,70.0,Karnataka,M,Low,10.5,4,mobile,60.0
+A1584,18-24,21.0,Delhi,F,Low,18.0,1,mobile,66.0
+A1585,35-44,39.5,Maharashtra,M,Low,18.5,2,mobile,66.0
+A1586,25-34,29.5,Delhi,F,Medium,11.0,4,tv,12.0
+A1587,45-54,49.5,Tamil Nadu,M,Medium,10.0,4,mobile,66.0
+A1588,55-64,59.5,Maharashtra,F,Medium,10.0,2,mobile,48.0
+A1589,65+,70.0,Delhi,M,High,7.0,4,tv,60.0
+A1590,45-54,49.5,Delhi,M,Low,9.0,5,mobile,30.0
+A1591,25-34,29.5,Kerala,F,High,12.5,4,tv,6.0
+A1592,25-34,29.5,Kerala,M,Low,7.5,3,mobile,90.0
+A1593,45-54,49.5,Delhi,M,Medium,9.0,6,tv,78.0
+A1594,25-34,29.5,Kerala,M,Low,16.5,6,tv,18.0
+A1595,65+,70.0,Maharashtra,F,High,7.5,4,mobile,36.0
+A1596,65+,70.0,Delhi,M,Low,6.5,4,mobile,6.0
+A1597,65+,70.0,Maharashtra,F,High,3.5,2,mobile,0.0
+A1598,18-24,21.0,Karnataka,F,Medium,19.5,6,tv,84.0
+A1599,25-34,29.5,Delhi,M,Low,20.0,1,laptop,72.0
+A1600,18-24,21.0,Delhi,F,Medium,12.5,6,laptop,48.0
+A1601,35-44,39.5,Karnataka,M,Medium,11.5,1,mobile,0.0
+A1602,55-64,59.5,Maharashtra,F,Medium,7.5,6,mobile,84.0
+A1603,18-24,21.0,Delhi,F,Medium,36.0,1,tv,60.0
+A1604,18-24,21.0,Kerala,M,Low,7.5,1,tv,60.0
+A1605,65+,70.0,Delhi,M,Low,7.0,4,laptop,30.0
+A1606,18-24,21.0,Tamil Nadu,F,Medium,21.5,3,laptop,12.0
+A1607,18-24,21.0,Delhi,M,Medium,26.5,4,mobile,12.0
+A1608,45-54,49.5,Karnataka,F,Medium,30.0,3,tv,90.0
+A1609,18-24,21.0,Karnataka,M,Medium,32.5,4,laptop,48.0
+A1610,25-34,29.5,Kerala,M,Low,4.5,3,mobile,42.0
+A1611,45-54,49.5,Delhi,F,Medium,2.0,2,tv,48.0
+A1612,35-44,39.5,Delhi,M,Low,14.5,4,tablet,36.0
+A1613,25-34,29.5,Maharashtra,M,Low,39.0,1,tv,54.0
+A1614,18-24,21.0,Delhi,M,Medium,41.5,4,mobile,72.0
+A1615,18-24,21.0,Maharashtra,F,Medium,5.5,6,tv,42.0
+A1616,55-64,59.5,Karnataka,F,Medium,19.0,3,tv,12.0
+A1617,45-54,49.5,Tamil Nadu,M,Medium,3.5,1,laptop,24.0
+A1618,18-24,21.0,Kerala,F,High,15.0,5,laptop,78.0
+A1619,35-44,39.5,Maharashtra,M,Medium,8.5,5,tablet,84.0
+A1620,18-24,21.0,Delhi,F,Medium,18.0,4,tablet,36.0
+A1621,45-54,49.5,Tamil Nadu,F,Medium,4.5,1,mobile,24.0
+A1622,55-64,59.5,Maharashtra,M,Low,8.5,2,tv,72.0
+A1623,18-24,21.0,Delhi,M,Low,9.0,3,mobile,84.0
+A1624,35-44,39.5,Delhi,Other,Medium,41.5,5,tv,36.0
+A1625,25-34,29.5,Tamil Nadu,M,High,23.0,3,tablet,30.0
+A1626,18-24,21.0,Delhi,M,Low,2.0,2,mobile,84.0
+A1627,18-24,21.0,Karnataka,F,Medium,15.5,4,mobile,66.0
+A1628,25-34,29.5,Delhi,F,Low,11.5,4,tv,6.0
+A1629,25-34,29.5,Maharashtra,F,Medium,10.5,5,mobile,0.0
+A1630,25-34,29.5,Maharashtra,F,Low,18.0,2,mobile,24.0
+A1631,45-54,49.5,Maharashtra,M,Low,6.5,2,tv,36.0
+A1632,18-24,21.0,Tamil Nadu,M,Medium,32.0,5,mobile,84.0
+A1633,25-34,29.5,Tamil Nadu,F,Low,11.5,4,tv,24.0
+A1634,25-34,29.5,Tamil Nadu,M,Low,29.0,1,mobile,60.0
+A1635,45-54,49.5,Karnataka,F,Medium,14.5,2,mobile,18.0
+A1636,18-24,21.0,Tamil Nadu,M,Medium,31.5,3,mobile,72.0
+A1637,18-24,21.0,Kerala,F,Medium,10.0,6,laptop,54.0
+A1638,45-54,49.5,Maharashtra,F,Medium,13.5,2,mobile,12.0
+A1639,18-24,21.0,Delhi,M,Low,3.0,1,mobile,84.0
+A1640,25-34,29.5,Maharashtra,M,Low,18.5,4,tv,18.0
+A1641,18-24,21.0,Delhi,M,Low,40.5,4,tv,42.0
+A1642,65+,70.0,Karnataka,F,Medium,9.5,1,laptop,60.0
+A1643,65+,70.0,Maharashtra,F,Medium,8.0,2,laptop,66.0
+A1644,65+,70.0,Maharashtra,M,Low,10.0,6,mobile,24.0
+A1645,25-34,29.5,Tamil Nadu,F,Medium,9.5,2,tv,84.0
+A1646,35-44,39.5,Karnataka,M,Medium,18.0,3,mobile,54.0
+A1647,45-54,49.5,Tamil Nadu,M,High,6.0,3,mobile,18.0
+A1648,25-34,29.5,Delhi,M,Low,26.0,5,laptop,36.0
+A1649,18-24,21.0,Tamil Nadu,M,Low,19.0,3,tv,6.0
+A1650,18-24,21.0,Maharashtra,M,Medium,22.0,3,mobile,24.0
+A1651,25-34,29.5,Tamil Nadu,M,Low,12.0,6,tv,72.0
+A1652,35-44,39.5,Maharashtra,M,Low,7.0,3,mobile,96.0
+A1653,45-54,49.5,Delhi,M,High,18.5,2,tablet,18.0
+A1654,65+,70.0,Kerala,F,Low,10.0,1,laptop,96.0
+A1655,25-34,29.5,Tamil Nadu,F,High,14.5,2,mobile,12.0
+A1656,35-44,39.5,Maharashtra,M,High,10.5,7,tv,54.0
+A1657,18-24,21.0,Maharashtra,F,High,12.0,3,tv,54.0
+A1658,65+,70.0,Delhi,F,Medium,9.5,3,mobile,60.0
+A1659,25-34,29.5,Delhi,M,Low,13.5,3,mobile,48.0
+A1660,25-34,29.5,Karnataka,F,Medium,5.5,2,mobile,36.0
+A1661,18-24,21.0,Kerala,M,Low,7.5,4,laptop,54.0
+A1662,65+,70.0,Maharashtra,F,Medium,1.0,2,tv,54.0
+A1663,25-34,29.5,Karnataka,M,Medium,10.5,1,tv,24.0
+A1664,18-24,21.0,Maharashtra,F,Low,29.0,6,mobile,30.0
+A1665,45-54,49.5,Karnataka,M,Low,9.0,5,tv,84.0
+A1666,65+,70.0,Kerala,F,High,7.0,3,mobile,60.0
+A1667,35-44,39.5,Kerala,F,Medium,14.0,1,mobile,18.0
+A1668,45-54,49.5,Kerala,F,Low,6.0,1,laptop,90.0
+A1669,35-44,39.5,Kerala,Other,Low,10.0,1,mobile,12.0
+A1670,18-24,21.0,Karnataka,M,Medium,12.5,3,tv,90.0
+A1671,25-34,29.5,Maharashtra,M,Medium,13.5,2,laptop,60.0
+A1672,18-24,21.0,Maharashtra,M,Medium,21.0,3,mobile,0.0
+A1673,35-44,39.5,Karnataka,M,Medium,10.0,4,tv,66.0
+A1674,18-24,21.0,Delhi,F,Low,11.0,6,tv,42.0
+A1675,25-34,29.5,Kerala,F,Medium,12.5,1,mobile,60.0
+A1676,18-24,21.0,Kerala,M,High,12.5,6,tv,12.0
+A1677,55-64,59.5,Delhi,F,Medium,13.0,4,tv,72.0
+A1678,25-34,29.5,Delhi,M,High,18.5,3,tv,78.0
+A1679,65+,70.0,Delhi,M,High,7.0,2,mobile,42.0
+A1680,55-64,59.5,Kerala,M,Low,10.0,5,mobile,90.0
+A1681,25-34,29.5,Tamil Nadu,F,Low,12.0,3,tv,18.0
+A1682,35-44,39.5,Delhi,F,Medium,13.0,2,mobile,54.0
+A1683,35-44,39.5,Delhi,F,Low,7.0,3,mobile,90.0
+A1684,65+,70.0,Tamil Nadu,F,Medium,6.0,3,mobile,96.0
+A1685,18-24,21.0,Delhi,F,Medium,21.0,4,tv,96.0
+A1686,35-44,39.5,Karnataka,M,Low,7.0,1,tv,66.0
+A1687,65+,70.0,Delhi,M,Medium,9.0,4,mobile,24.0
+A1688,65+,70.0,Karnataka,M,Medium,9.0,4,tv,36.0
+A1689,25-34,29.5,Karnataka,M,Medium,19.0,5,tablet,48.0
+A1690,45-54,49.5,Karnataka,M,Medium,15.0,6,mobile,90.0
+A1691,35-44,39.5,Maharashtra,M,High,2.5,4,mobile,78.0
+A1692,45-54,49.5,Tamil Nadu,F,Medium,12.5,2,tablet,24.0
+A1693,35-44,39.5,Maharashtra,F,Medium,5.5,3,tv,12.0
+A1694,35-44,39.5,Kerala,F,Medium,22.5,3,mobile,84.0
+A1695,65+,70.0,Kerala,F,Medium,12.5,2,mobile,78.0
+A1696,18-24,21.0,Karnataka,M,High,10.5,4,laptop,18.0
+A1697,18-24,21.0,Maharashtra,F,Low,7.0,1,laptop,6.0
+A1698,18-24,21.0,Kerala,M,High,14.5,3,tv,90.0
+A1699,18-24,21.0,Maharashtra,M,Medium,12.5,3,tv,60.0
+A1700,25-34,29.5,Tamil Nadu,M,Medium,38.5,3,mobile,60.0
+A1701,35-44,39.5,Kerala,F,Medium,14.0,5,tv,12.0
+A1702,65+,70.0,Karnataka,M,Low,13.5,3,tv,42.0
+A1703,18-24,21.0,Karnataka,F,Medium,33.0,1,laptop,48.0
+A1704,35-44,39.5,Kerala,M,Medium,22.0,2,tv,18.0
+A1705,35-44,39.5,Maharashtra,F,Medium,15.0,4,tv,30.0
+A1706,45-54,49.5,Delhi,F,Medium,13.5,2,laptop,96.0
+A1707,35-44,39.5,Maharashtra,M,Low,16.0,2,mobile,66.0
+A1708,18-24,21.0,Maharashtra,F,Low,11.0,2,laptop,84.0
+A1709,55-64,59.5,Karnataka,M,Low,5.5,2,mobile,60.0
+A1710,35-44,39.5,Tamil Nadu,M,Medium,15.0,2,tv,90.0
+A1711,18-24,21.0,Tamil Nadu,F,Low,34.5,3,mobile,12.0
+A1712,65+,70.0,Maharashtra,M,High,5.5,4,mobile,12.0
+A1713,65+,70.0,Tamil Nadu,M,High,23.5,2,mobile,42.0
+A1714,18-24,21.0,Maharashtra,M,High,27.0,3,tv,78.0
+A1715,35-44,39.5,Maharashtra,F,Low,18.5,5,laptop,42.0
+A1716,18-24,21.0,Tamil Nadu,M,High,5.5,3,tv,36.0
+A1717,65+,70.0,Tamil Nadu,F,Low,5.0,1,mobile,84.0
+A1718,18-24,21.0,Tamil Nadu,M,Medium,29.5,5,mobile,60.0
+A1719,18-24,21.0,Kerala,M,Medium,6.5,1,mobile,18.0
+A1720,55-64,59.5,Delhi,M,Low,15.5,2,laptop,54.0
+A1721,45-54,49.5,Delhi,M,Medium,8.5,2,mobile,78.0
+A1722,45-54,49.5,Karnataka,F,Medium,10.0,3,tablet,72.0
+A1723,35-44,39.5,Delhi,F,Medium,3.0,6,mobile,42.0
+A1724,18-24,21.0,Kerala,F,High,16.5,2,laptop,60.0
+A1725,25-34,29.5,Tamil Nadu,M,Low,10.5,2,tv,42.0
+A1726,35-44,39.5,Tamil Nadu,F,Medium,13.5,5,tv,60.0
+A1727,65+,70.0,Karnataka,M,Low,7.5,1,mobile,24.0
+A1728,35-44,39.5,Tamil Nadu,M,Medium,13.5,2,laptop,60.0
+A1729,35-44,39.5,Kerala,F,Medium,17.0,4,mobile,90.0
+A1730,45-54,49.5,Maharashtra,F,Medium,5.5,3,mobile,96.0
+A1731,65+,70.0,Delhi,F,Medium,8.0,3,tv,42.0
+A1732,25-34,29.5,Maharashtra,M,Low,23.0,1,tv,60.0
+A1733,65+,70.0,Delhi,M,Low,9.0,5,mobile,66.0
+A1734,45-54,49.5,Kerala,Other,Low,5.0,5,tv,78.0
+A1735,25-34,29.5,Maharashtra,F,High,8.0,2,tv,42.0
+A1736,55-64,59.5,Karnataka,F,Low,12.0,1,mobile,96.0
+A1737,55-64,59.5,Karnataka,M,Low,4.0,5,tv,6.0
+A1738,25-34,29.5,Maharashtra,F,Low,8.0,1,mobile,96.0
+A1739,25-34,29.5,Karnataka,M,Medium,7.0,4,mobile,42.0
+A1740,35-44,39.5,Tamil Nadu,F,High,8.0,1,tablet,66.0
+A1741,45-54,49.5,Delhi,M,Low,8.0,1,tv,84.0
+A1742,18-24,21.0,Maharashtra,M,High,11.0,5,tablet,54.0
+A1743,18-24,21.0,Tamil Nadu,F,High,14.0,6,mobile,48.0
+A1744,35-44,39.5,Delhi,F,Medium,6.0,2,tv,60.0
+A1745,65+,70.0,Kerala,M,Medium,17.5,3,tablet,18.0
+A1746,25-34,29.5,Karnataka,F,Low,16.0,4,mobile,54.0
+A1747,45-54,49.5,Maharashtra,M,Low,5.0,6,mobile,84.0
+A1748,25-34,29.5,Tamil Nadu,M,Medium,21.5,4,tv,48.0
+A1749,55-64,59.5,Delhi,F,Medium,15.0,6,tv,12.0
+A1750,65+,70.0,Karnataka,M,Low,5.5,2,laptop,24.0
+A1751,35-44,39.5,Delhi,F,Medium,8.0,2,mobile,66.0
+A1752,25-34,29.5,Delhi,M,Low,9.0,3,mobile,24.0
+A1753,18-24,21.0,Karnataka,M,Low,9.5,4,laptop,24.0
+A1754,45-54,49.5,Maharashtra,M,High,5.0,3,laptop,84.0
+A1755,55-64,59.5,Delhi,F,Medium,9.5,3,mobile,90.0
+A1756,25-34,29.5,Delhi,M,Medium,21.0,3,laptop,78.0
+A1757,35-44,39.5,Maharashtra,M,Low,12.0,6,mobile,12.0
+A1758,18-24,21.0,Karnataka,M,Medium,15.0,3,laptop,78.0
+A1759,25-34,29.5,Delhi,F,Medium,2.5,2,mobile,30.0
+A1760,45-54,49.5,Kerala,M,Medium,10.5,3,tv,24.0
+A1761,45-54,49.5,Delhi,M,Low,3.5,3,mobile,66.0
+A1762,18-24,21.0,Karnataka,M,Medium,14.0,2,tv,6.0
+A1763,65+,70.0,Karnataka,M,Medium,8.0,1,mobile,48.0
+A1764,45-54,49.5,Tamil Nadu,F,Medium,37.0,4,laptop,96.0
+A1765,55-64,59.5,Karnataka,F,Low,4.5,3,laptop,30.0
+A1766,18-24,21.0,Kerala,F,Low,15.5,5,tv,60.0
+A1767,25-34,29.5,Delhi,M,Low,15.5,3,mobile,66.0
+A1768,65+,70.0,Karnataka,F,Medium,8.0,2,mobile,24.0
+A1769,45-54,49.5,Maharashtra,M,Medium,13.0,3,mobile,54.0
+A1770,18-24,21.0,Delhi,F,Medium,11.5,4,tv,54.0
+A1771,18-24,21.0,Tamil Nadu,Other,Medium,30.0,3,mobile,24.0
+A1772,45-54,49.5,Karnataka,F,Medium,34.5,2,mobile,66.0
+A1773,35-44,39.5,Maharashtra,F,Low,13.5,5,mobile,24.0
+A1774,18-24,21.0,Karnataka,M,Medium,14.0,2,laptop,42.0
+A1775,55-64,59.5,Karnataka,M,Low,6.0,4,tv,48.0
+A1776,65+,70.0,Karnataka,Other,Medium,2.5,2,laptop,66.0
+A1777,35-44,39.5,Karnataka,M,Medium,12.5,4,laptop,6.0
+A1778,25-34,29.5,Maharashtra,M,Low,32.0,1,mobile,18.0
+A1779,65+,70.0,Karnataka,M,Medium,5.0,5,mobile,36.0
+A1780,18-24,21.0,Maharashtra,M,Medium,14.0,5,tv,24.0
+A1781,55-64,59.5,Tamil Nadu,F,Medium,8.5,2,tv,60.0
+A1782,65+,70.0,Delhi,F,Medium,5.0,4,tv,90.0
+A1783,55-64,59.5,Karnataka,F,Medium,4.5,3,laptop,48.0
+A1784,35-44,39.5,Karnataka,M,Low,19.5,1,mobile,18.0
+A1785,45-54,49.5,Maharashtra,M,High,18.0,4,laptop,78.0
+A1786,25-34,29.5,Kerala,F,Low,22.0,2,mobile,0.0
+A1787,45-54,49.5,Kerala,M,Low,8.0,2,laptop,30.0
+A1788,18-24,21.0,Karnataka,F,Medium,9.5,3,mobile,72.0
+A1789,35-44,39.5,Delhi,F,High,12.0,2,mobile,90.0
+A1790,35-44,39.5,Maharashtra,M,Low,18.5,6,mobile,6.0
+A1791,45-54,49.5,Maharashtra,F,Medium,23.5,2,tv,24.0
+A1792,18-24,21.0,Maharashtra,F,Medium,19.0,2,tv,30.0
+A1793,45-54,49.5,Tamil Nadu,M,High,2.5,1,tablet,18.0
+A1794,25-34,29.5,Delhi,F,Medium,11.0,4,mobile,72.0
+A1795,25-34,29.5,Kerala,M,High,12.0,4,tv,60.0
+A1796,18-24,21.0,Maharashtra,F,Low,14.0,4,mobile,72.0
+A1797,35-44,39.5,Kerala,M,Medium,15.0,1,laptop,90.0
+A1798,35-44,39.5,Maharashtra,F,Low,4.0,3,mobile,60.0
+A1799,35-44,39.5,Tamil Nadu,F,Medium,12.5,6,tv,0.0
+A1800,18-24,21.0,Maharashtra,F,Medium,17.0,3,laptop,60.0
+A1801,18-24,21.0,Maharashtra,F,Low,13.0,4,tv,66.0
+A1802,65+,70.0,Kerala,F,Low,3.0,3,tablet,36.0
+A1803,45-54,49.5,Maharashtra,M,Medium,20.5,5,mobile,12.0
+A1804,18-24,21.0,Delhi,F,Medium,12.0,4,tv,60.0
+A1805,25-34,29.5,Tamil Nadu,M,Medium,8.0,4,mobile,96.0
+A1806,55-64,59.5,Delhi,M,Medium,4.5,4,tv,66.0
+A1807,18-24,21.0,Kerala,F,Low,33.5,1,tv,18.0
+A1808,65+,70.0,Maharashtra,F,Low,3.0,3,laptop,18.0
+A1809,18-24,21.0,Delhi,M,Low,11.5,2,laptop,42.0
+A1810,45-54,49.5,Tamil Nadu,M,Low,12.0,1,tablet,42.0
+A1811,45-54,49.5,Kerala,F,Low,7.0,2,mobile,30.0
+A1812,25-34,29.5,Delhi,M,Medium,13.0,6,mobile,72.0
+A1813,18-24,21.0,Tamil Nadu,M,Medium,13.0,4,mobile,48.0
+A1814,18-24,21.0,Kerala,M,Medium,6.0,1,laptop,12.0
+A1815,45-54,49.5,Karnataka,M,Medium,7.5,1,laptop,12.0
+A1816,35-44,39.5,Kerala,M,Medium,6.0,5,tablet,12.0
+A1817,25-34,29.5,Karnataka,F,Medium,20.0,2,mobile,78.0
+A1818,65+,70.0,Maharashtra,F,Medium,3.5,5,tv,0.0
+A1819,35-44,39.5,Maharashtra,M,Low,7.5,3,mobile,36.0
+A1820,18-24,21.0,Kerala,F,Medium,31.0,1,tablet,42.0
+A1821,35-44,39.5,Kerala,F,Medium,4.5,2,tablet,66.0
+A1822,18-24,21.0,Maharashtra,M,High,7.5,1,tablet,18.0
+A1823,35-44,39.5,Maharashtra,F,Low,2.0,4,tv,12.0
+A1824,55-64,59.5,Tamil Nadu,F,Medium,7.5,5,laptop,66.0
+A1825,25-34,29.5,Kerala,M,Medium,4.5,6,mobile,84.0
+A1826,45-54,49.5,Delhi,M,Medium,22.0,2,mobile,48.0
+A1827,35-44,39.5,Tamil Nadu,M,Medium,3.5,1,mobile,60.0
+A1828,25-34,29.5,Karnataka,Other,Low,11.5,1,tablet,36.0
+A1829,55-64,59.5,Delhi,M,Medium,21.5,5,mobile,48.0
+A1830,45-54,49.5,Delhi,M,Medium,16.5,2,tv,12.0
+A1831,45-54,49.5,Karnataka,F,Low,5.5,2,laptop,36.0
+A1832,45-54,49.5,Karnataka,F,Low,8.0,1,tv,72.0
+A1833,35-44,39.5,Maharashtra,F,Medium,9.5,4,mobile,42.0
+A1834,18-24,21.0,Karnataka,F,Medium,21.5,2,mobile,48.0
+A1835,55-64,59.5,Kerala,F,Low,8.0,2,mobile,96.0
+A1836,18-24,21.0,Maharashtra,F,Low,10.0,3,tablet,30.0
+A1837,35-44,39.5,Delhi,M,Low,12.0,6,tv,72.0
+A1838,18-24,21.0,Kerala,F,High,29.0,2,tv,60.0
+A1839,18-24,21.0,Delhi,F,Medium,22.5,2,tv,54.0
+A1840,18-24,21.0,Karnataka,M,Medium,26.5,2,mobile,36.0
+A1841,25-34,29.5,Kerala,M,Medium,27.0,4,tablet,78.0
+A1842,65+,70.0,Delhi,F,Medium,4.5,1,laptop,6.0
+A1843,55-64,59.5,Karnataka,M,Medium,12.0,2,mobile,72.0
+A1844,35-44,39.5,Karnataka,M,Low,4.5,2,mobile,36.0
+A1845,55-64,59.5,Kerala,M,Low,3.5,6,laptop,36.0
+A1846,45-54,49.5,Karnataka,F,Low,5.0,1,mobile,36.0
+A1847,18-24,21.0,Delhi,M,Medium,9.0,3,tv,42.0
+A1848,45-54,49.5,Karnataka,M,Medium,14.0,2,tv,54.0
+A1849,18-24,21.0,Maharashtra,F,Low,10.0,4,tablet,78.0
+A1850,35-44,39.5,Maharashtra,M,Medium,13.5,5,tv,72.0
+A1851,35-44,39.5,Kerala,M,Medium,16.0,3,tv,72.0
+A1852,65+,70.0,Karnataka,F,Medium,9.5,4,mobile,30.0
+A1853,25-34,29.5,Maharashtra,M,Medium,5.5,3,mobile,54.0
+A1854,45-54,49.5,Kerala,M,High,4.5,4,mobile,90.0
+A1855,18-24,21.0,Maharashtra,F,Low,14.5,3,tv,18.0
+A1856,35-44,39.5,Delhi,F,Low,17.5,4,mobile,12.0
+A1857,25-34,29.5,Delhi,M,Low,15.0,5,mobile,30.0
+A1858,18-24,21.0,Maharashtra,M,Medium,36.5,1,tablet,78.0
+A1859,65+,70.0,Kerala,M,Low,19.5,3,mobile,54.0
+A1860,25-34,29.5,Maharashtra,F,Low,13.5,2,mobile,96.0
+A1861,25-34,29.5,Maharashtra,M,High,18.5,4,mobile,42.0
+A1862,18-24,21.0,Karnataka,F,Medium,16.5,4,tv,96.0
+A1863,18-24,21.0,Maharashtra,F,Medium,10.5,3,tv,42.0
+A1864,35-44,39.5,Maharashtra,F,Medium,4.0,2,tv,96.0
+A1865,35-44,39.5,Maharashtra,M,Medium,7.0,3,mobile,48.0
+A1866,55-64,59.5,Delhi,F,Medium,6.0,2,tablet,90.0
+A1867,25-34,29.5,Maharashtra,F,Low,17.0,3,mobile,36.0
+A1868,25-34,29.5,Maharashtra,F,High,2.5,1,tv,24.0
+A1869,45-54,49.5,Maharashtra,M,High,5.0,5,tablet,90.0
+A1870,55-64,59.5,Delhi,M,Low,3.5,5,mobile,60.0
+A1871,25-34,29.5,Karnataka,M,Medium,17.0,3,mobile,6.0
+A1872,45-54,49.5,Maharashtra,F,Medium,13.0,3,tv,30.0
+A1873,18-24,21.0,Kerala,M,Medium,32.5,1,mobile,54.0
+A1874,18-24,21.0,Maharashtra,M,Low,14.5,2,mobile,48.0
+A1875,55-64,59.5,Kerala,F,Low,2.0,3,mobile,36.0
+A1876,35-44,39.5,Karnataka,F,Low,16.5,2,tv,36.0
+A1877,45-54,49.5,Kerala,M,Medium,11.5,3,tablet,72.0
+A1878,18-24,21.0,Maharashtra,F,High,16.0,3,tv,54.0
+A1879,25-34,29.5,Maharashtra,F,Low,9.0,3,laptop,12.0
+A1880,35-44,39.5,Kerala,F,High,9.5,2,tv,36.0
+A1881,45-54,49.5,Delhi,M,Low,4.0,2,tv,72.0
+A1882,55-64,59.5,Delhi,F,High,12.5,4,mobile,30.0
+A1883,18-24,21.0,Maharashtra,M,Medium,16.5,2,mobile,36.0
+A1884,25-34,29.5,Karnataka,Other,Medium,17.5,6,laptop,60.0
+A1885,18-24,21.0,Kerala,F,Medium,18.0,2,tablet,48.0
+A1886,25-34,29.5,Delhi,F,Low,15.0,4,tablet,48.0
+A1887,45-54,49.5,Tamil Nadu,F,Medium,25.0,3,laptop,48.0
+A1888,65+,70.0,Karnataka,F,Medium,20.0,5,tablet,48.0
+A1889,18-24,21.0,Maharashtra,M,High,22.5,4,mobile,0.0
+A1890,18-24,21.0,Maharashtra,M,High,7.0,4,tablet,36.0
+A1891,25-34,29.5,Karnataka,M,Low,18.0,3,tv,84.0
+A1892,35-44,39.5,Maharashtra,F,High,23.0,4,laptop,30.0
+A1893,35-44,39.5,Karnataka,F,Medium,18.0,2,laptop,60.0
+A1894,35-44,39.5,Tamil Nadu,M,Medium,8.5,4,mobile,78.0
+A1895,55-64,59.5,Delhi,M,Medium,2.0,6,tv,6.0
+A1896,65+,70.0,Delhi,F,Low,3.0,3,mobile,36.0
+A1897,65+,70.0,Maharashtra,F,Low,10.5,2,laptop,60.0
+A1898,45-54,49.5,Karnataka,F,Medium,5.0,1,laptop,84.0
+A1899,35-44,39.5,Tamil Nadu,F,Medium,9.0,4,mobile,24.0
+A1900,18-24,21.0,Delhi,F,Medium,15.0,2,tablet,42.0
+A1901,25-34,29.5,Kerala,F,Low,16.0,4,laptop,24.0
+A1902,25-34,29.5,Maharashtra,F,Medium,11.5,5,tablet,78.0
+A1903,25-34,29.5,Karnataka,M,Low,13.0,2,mobile,18.0
+A1904,25-34,29.5,Maharashtra,M,Medium,4.5,3,mobile,60.0
+A1905,18-24,21.0,Maharashtra,F,Medium,5.0,2,tv,6.0
+A1906,45-54,49.5,Maharashtra,F,High,6.5,4,tablet,24.0
+A1907,65+,70.0,Maharashtra,F,Medium,8.0,2,laptop,30.0
+A1908,55-64,59.5,Maharashtra,F,Medium,4.5,2,tv,60.0
+A1909,35-44,39.5,Karnataka,F,Medium,16.0,5,mobile,30.0
+A1910,25-34,29.5,Maharashtra,M,Low,29.0,6,mobile,48.0
+A1911,18-24,21.0,Maharashtra,M,High,11.0,3,tv,60.0
+A1912,65+,70.0,Tamil Nadu,M,Low,6.0,1,mobile,48.0
+A1913,18-24,21.0,Kerala,M,Low,19.0,2,mobile,96.0
+A1914,55-64,59.5,Karnataka,F,Medium,22.0,5,mobile,60.0
+A1915,18-24,21.0,Maharashtra,F,Low,5.5,4,laptop,72.0
+A1916,45-54,49.5,Karnataka,M,High,17.0,3,tv,78.0
+A1917,65+,70.0,Kerala,M,Medium,10.5,2,tv,36.0
+A1918,65+,70.0,Tamil Nadu,M,Medium,14.5,3,mobile,36.0
+A1919,18-24,21.0,Kerala,M,Low,10.0,4,mobile,90.0
+A1920,65+,70.0,Tamil Nadu,F,High,7.0,2,laptop,78.0
+A1921,55-64,59.5,Maharashtra,F,Low,2.0,4,mobile,30.0
+A1922,25-34,29.5,Maharashtra,F,Low,10.0,1,laptop,78.0
+A1923,35-44,39.5,Delhi,F,High,16.5,4,tv,54.0
+A1924,65+,70.0,Maharashtra,M,Medium,17.5,4,tv,84.0
+A1925,25-34,29.5,Delhi,F,Low,20.0,4,mobile,48.0
+A1926,35-44,39.5,Tamil Nadu,F,Low,9.0,3,laptop,96.0
+A1927,65+,70.0,Tamil Nadu,F,Low,3.0,1,tv,12.0
+A1928,45-54,49.5,Maharashtra,Other,Low,2.5,6,tablet,24.0
+A1929,45-54,49.5,Tamil Nadu,F,High,14.0,3,tv,66.0
+A1930,18-24,21.0,Karnataka,M,High,9.0,3,mobile,96.0
+A1931,65+,70.0,Maharashtra,F,Low,8.5,5,tablet,72.0
+A1932,45-54,49.5,Tamil Nadu,M,Medium,11.0,1,laptop,60.0
+A1933,18-24,21.0,Maharashtra,F,Low,13.0,4,laptop,72.0
+A1934,25-34,29.5,Karnataka,F,Low,25.5,3,mobile,60.0
+A1935,18-24,21.0,Tamil Nadu,F,Low,17.5,2,tv,12.0
+A1936,65+,70.0,Kerala,F,Medium,11.0,1,tv,48.0
+A1937,18-24,21.0,Tamil Nadu,M,High,11.0,2,mobile,54.0
+A1938,25-34,29.5,Kerala,F,Low,16.5,4,tv,90.0
+A1939,18-24,21.0,Karnataka,M,Low,15.0,2,mobile,54.0
+A1940,35-44,39.5,Kerala,M,Medium,28.5,2,tv,24.0
+A1941,65+,70.0,Delhi,M,Low,15.5,3,mobile,30.0
+A1942,65+,70.0,Karnataka,M,High,4.0,5,mobile,24.0
+A1943,35-44,39.5,Kerala,F,Low,7.0,2,tv,90.0
+A1944,45-54,49.5,Tamil Nadu,F,Low,4.5,1,mobile,36.0
+A1945,25-34,29.5,Kerala,M,Medium,6.0,3,tv,72.0
+A1946,18-24,21.0,Maharashtra,M,Medium,24.0,1,mobile,48.0
+A1947,55-64,59.5,Kerala,F,Medium,4.0,2,tv,84.0
+A1948,35-44,39.5,Kerala,F,Low,13.5,2,mobile,90.0
+A1949,65+,70.0,Tamil Nadu,M,Medium,15.0,3,laptop,78.0
+A1950,18-24,21.0,Tamil Nadu,M,Medium,26.5,3,mobile,72.0
+A1951,65+,70.0,Karnataka,F,Medium,7.5,2,mobile,72.0
+A1952,35-44,39.5,Maharashtra,F,Medium,18.5,4,mobile,48.0
+A1953,35-44,39.5,Maharashtra,M,Low,24.0,3,tv,66.0
+A1954,55-64,59.5,Kerala,M,Low,4.0,6,tv,42.0
+A1955,55-64,59.5,Karnataka,F,Medium,5.0,2,mobile,18.0
+A1956,18-24,21.0,Delhi,F,Low,10.0,3,laptop,30.0
+A1957,18-24,21.0,Tamil Nadu,M,Low,15.0,4,tv,6.0
+A1958,18-24,21.0,Maharashtra,F,Medium,16.5,3,laptop,84.0
+A1959,18-24,21.0,Kerala,F,High,19.0,2,laptop,12.0
+A1960,45-54,49.5,Tamil Nadu,F,High,7.0,1,tablet,54.0
+A1961,65+,70.0,Delhi,M,Low,10.0,5,laptop,78.0
+A1962,35-44,39.5,Karnataka,M,Medium,7.5,6,tv,90.0
+A1963,35-44,39.5,Delhi,M,Low,12.0,3,mobile,60.0
+A1964,18-24,21.0,Maharashtra,F,Medium,14.0,4,tablet,60.0
+A1965,18-24,21.0,Tamil Nadu,M,Medium,8.5,3,laptop,24.0
+A1966,25-34,29.5,Maharashtra,F,Medium,19.0,6,tv,12.0
+A1967,45-54,49.5,Delhi,F,Low,4.5,4,mobile,90.0
+A1968,25-34,29.5,Delhi,M,Medium,31.0,2,tablet,18.0
+A1969,55-64,59.5,Delhi,F,Low,4.5,5,mobile,12.0
+A1970,25-34,29.5,Kerala,F,Low,18.0,2,tv,12.0
+A1971,18-24,21.0,Maharashtra,M,Medium,36.5,3,tv,54.0
+A1972,25-34,29.5,Maharashtra,M,Medium,17.5,2,laptop,18.0
+A1973,35-44,39.5,Maharashtra,F,Low,8.0,6,mobile,30.0
+A1974,18-24,21.0,Karnataka,M,High,14.0,3,tv,18.0
+A1975,45-54,49.5,Karnataka,F,High,10.0,3,tv,84.0
+A1976,35-44,39.5,Kerala,F,Medium,7.5,4,tablet,66.0
+A1977,18-24,21.0,Maharashtra,F,Medium,7.0,2,tv,84.0
+A1978,25-34,29.5,Maharashtra,M,Medium,19.0,3,tv,36.0
+A1979,18-24,21.0,Kerala,F,High,18.5,4,mobile,78.0
+A1980,18-24,21.0,Karnataka,M,Low,8.5,5,tv,0.0
+A1981,18-24,21.0,Kerala,F,Medium,4.5,3,tv,42.0
+A1982,25-34,29.5,Tamil Nadu,F,Medium,22.5,1,mobile,72.0
+A1983,18-24,21.0,Karnataka,F,Low,11.0,3,mobile,48.0
+A1984,18-24,21.0,Maharashtra,M,Low,55.0,1,tv,54.0
+A1985,25-34,29.5,Tamil Nadu,F,Medium,10.5,1,tv,84.0
+A1986,45-54,49.5,Tamil Nadu,M,High,8.0,2,tablet,84.0
+A1987,25-34,29.5,Kerala,F,Low,27.0,4,tv,12.0
+A1988,18-24,21.0,Karnataka,F,Medium,7.5,3,laptop,30.0
+A1989,18-24,21.0,Delhi,F,Medium,34.0,2,mobile,30.0
+A1990,35-44,39.5,Karnataka,M,Medium,14.0,6,mobile,42.0
+A1991,45-54,49.5,Maharashtra,M,Medium,5.5,5,mobile,66.0
+A1992,45-54,49.5,Maharashtra,M,Medium,9.0,1,tv,78.0
+A1993,18-24,21.0,Maharashtra,F,High,11.0,4,laptop,78.0
+A1994,45-54,49.5,Kerala,F,Medium,4.0,2,mobile,54.0
+A1995,25-34,29.5,Kerala,M,Medium,3.5,2,laptop,48.0
+A1996,18-24,21.0,Karnataka,F,Medium,17.5,2,mobile,36.0
+A1997,35-44,39.5,Maharashtra,F,Low,19.0,1,tablet,30.0
+A1998,55-64,59.5,Karnataka,M,Low,11.0,2,mobile,6.0
+A1999,35-44,39.5,Maharashtra,F,High,9.0,1,mobile,72.0
+A2000,18-24,21.0,Delhi,F,Low,9.0,4,mobile,42.0
+A2001,65+,70.0,Kerala,M,High,21.5,4,laptop,42.0
+A2002,65+,70.0,Karnataka,Other,Medium,7.0,6,mobile,42.0
+A2003,25-34,29.5,Delhi,F,High,2.5,2,tv,36.0
+A2004,45-54,49.5,Delhi,M,Medium,9.0,3,mobile,84.0
+A2005,18-24,21.0,Maharashtra,M,Medium,13.0,4,mobile,84.0
+A2006,18-24,21.0,Karnataka,M,Medium,47.5,3,tablet,6.0
+A2007,18-24,21.0,Maharashtra,F,Low,32.5,4,mobile,60.0
+A2008,18-24,21.0,Maharashtra,F,Medium,25.0,4,tablet,84.0
+A2009,55-64,59.5,Delhi,M,Medium,9.5,3,mobile,30.0
+A2010,65+,70.0,Kerala,M,Medium,6.5,5,tv,12.0
+A2011,45-54,49.5,Delhi,M,High,5.0,3,tablet,66.0
+A2012,45-54,49.5,Maharashtra,M,Low,29.0,5,laptop,60.0
+A2013,45-54,49.5,Maharashtra,M,High,15.5,2,mobile,84.0
+A2014,45-54,49.5,Maharashtra,F,Medium,18.0,3,mobile,78.0
+A2015,25-34,29.5,Karnataka,M,High,19.5,2,tv,24.0
+A2016,55-64,59.5,Maharashtra,F,Medium,13.0,3,mobile,96.0
+A2017,45-54,49.5,Karnataka,F,Low,7.5,3,mobile,72.0
+A2018,25-34,29.5,Kerala,F,Medium,9.5,3,mobile,84.0
+A2019,18-24,21.0,Delhi,M,Medium,39.5,2,tablet,78.0
+A2020,45-54,49.5,Maharashtra,F,Medium,9.0,3,mobile,12.0
+A2021,55-64,59.5,Delhi,M,Low,4.0,2,mobile,72.0
+A2022,45-54,49.5,Karnataka,F,Low,10.5,3,laptop,18.0
+A2023,65+,70.0,Karnataka,F,High,7.0,4,laptop,60.0
+A2024,18-24,21.0,Tamil Nadu,F,Medium,13.0,2,tv,42.0
+A2025,45-54,49.5,Tamil Nadu,M,Low,20.5,1,tv,54.0
+A2026,65+,70.0,Maharashtra,M,Low,8.0,2,tv,12.0
+A2027,35-44,39.5,Maharashtra,F,Medium,6.0,2,tv,72.0
+A2028,45-54,49.5,Tamil Nadu,M,Low,6.0,5,laptop,60.0
+A2029,18-24,21.0,Karnataka,M,Medium,25.0,5,mobile,60.0
+A2030,18-24,21.0,Karnataka,M,Low,8.5,3,mobile,60.0
+A2031,35-44,39.5,Karnataka,M,High,4.5,3,mobile,24.0
+A2032,35-44,39.5,Maharashtra,F,Medium,6.0,5,tv,6.0
+A2033,65+,70.0,Karnataka,M,Medium,4.5,1,mobile,60.0
+A2034,55-64,59.5,Kerala,M,Low,12.0,1,tv,24.0
+A2035,35-44,39.5,Delhi,F,Medium,8.5,3,mobile,6.0
+A2036,25-34,29.5,Kerala,M,Low,28.5,2,laptop,78.0
+A2037,18-24,21.0,Karnataka,Other,Low,20.0,6,tv,96.0
+A2038,65+,70.0,Karnataka,F,Medium,10.0,3,tablet,54.0
+A2039,65+,70.0,Tamil Nadu,M,Medium,10.0,1,mobile,54.0
+A2040,25-34,29.5,Tamil Nadu,F,Low,36.5,1,tablet,90.0
+A2041,35-44,39.5,Tamil Nadu,M,High,19.0,6,mobile,60.0
+A2042,55-64,59.5,Maharashtra,F,Low,6.5,4,tv,66.0
+A2043,25-34,29.5,Delhi,M,Medium,35.0,2,laptop,6.0
+A2044,35-44,39.5,Kerala,F,Low,11.5,3,tv,84.0
+A2045,45-54,49.5,Delhi,F,Low,7.5,4,mobile,66.0
+A2046,45-54,49.5,Kerala,M,High,8.0,5,mobile,66.0
+A2047,25-34,29.5,Maharashtra,F,Low,25.0,3,laptop,96.0
+A2048,35-44,39.5,Kerala,F,Medium,3.5,1,tablet,6.0
+A2049,35-44,39.5,Maharashtra,M,High,12.5,3,mobile,96.0
+A2050,18-24,21.0,Delhi,M,Medium,21.0,2,tv,72.0
+A2051,18-24,21.0,Karnataka,M,Medium,16.0,4,tablet,24.0
+A2052,18-24,21.0,Delhi,F,Low,18.0,4,tv,30.0
+A2053,55-64,59.5,Kerala,F,Medium,6.5,6,laptop,96.0
+A2054,65+,70.0,Karnataka,M,Low,9.5,3,tv,66.0
+A2055,65+,70.0,Tamil Nadu,M,Medium,9.0,1,tv,30.0
+A2056,55-64,59.5,Karnataka,M,High,17.0,3,mobile,96.0
+A2057,35-44,39.5,Delhi,M,Medium,15.5,2,mobile,72.0
+A2058,45-54,49.5,Karnataka,M,Medium,17.5,6,laptop,6.0
+A2059,65+,70.0,Tamil Nadu,M,High,12.5,2,tv,42.0
+A2060,45-54,49.5,Kerala,F,Medium,20.5,4,tv,0.0
+A2061,25-34,29.5,Maharashtra,M,Low,8.0,3,tv,42.0
+A2062,65+,70.0,Tamil Nadu,F,Medium,1.5,1,tablet,54.0
+A2063,25-34,29.5,Maharashtra,M,Low,8.0,2,tv,54.0
+A2064,25-34,29.5,Karnataka,M,Low,9.5,3,tv,18.0
+A2065,18-24,21.0,Maharashtra,M,High,29.0,2,tablet,6.0
+A2066,25-34,29.5,Karnataka,M,Low,4.5,5,tablet,78.0
+A2067,25-34,29.5,Kerala,F,Low,14.0,5,mobile,30.0
+A2068,25-34,29.5,Kerala,F,High,5.5,2,mobile,30.0
+A2069,25-34,29.5,Karnataka,Other,Low,20.0,5,tv,36.0
+A2070,35-44,39.5,Tamil Nadu,F,Medium,10.0,4,mobile,12.0
+A2071,25-34,29.5,Tamil Nadu,F,Low,22.5,4,mobile,78.0
+A2072,25-34,29.5,Kerala,Other,Medium,11.5,4,laptop,90.0
+A2073,55-64,59.5,Kerala,F,High,12.0,6,mobile,96.0
+A2074,18-24,21.0,Kerala,M,Medium,11.5,4,laptop,30.0
+A2075,65+,70.0,Karnataka,M,Medium,1.5,2,laptop,12.0
+A2076,45-54,49.5,Delhi,F,Medium,11.5,4,tv,72.0
+A2077,18-24,21.0,Kerala,F,Low,6.0,2,mobile,48.0
+A2078,25-34,29.5,Kerala,M,High,15.5,1,mobile,60.0
+A2079,25-34,29.5,Kerala,M,Medium,30.5,5,mobile,24.0
+A2080,35-44,39.5,Karnataka,M,Low,6.5,6,mobile,36.0
+A2081,18-24,21.0,Maharashtra,M,High,22.0,3,tv,36.0
+A2082,45-54,49.5,Maharashtra,M,Low,12.5,3,mobile,60.0
+A2083,65+,70.0,Karnataka,F,Low,16.0,1,mobile,42.0
+A2084,65+,70.0,Maharashtra,M,Medium,4.5,5,laptop,24.0
+A2085,35-44,39.5,Karnataka,M,Medium,13.0,1,tv,36.0
+A2086,45-54,49.5,Tamil Nadu,F,Medium,10.5,4,mobile,24.0
+A2087,18-24,21.0,Maharashtra,Other,Medium,15.0,4,tv,72.0
+A2088,18-24,21.0,Maharashtra,F,Low,21.0,5,tv,60.0
+A2089,35-44,39.5,Maharashtra,M,High,30.0,5,mobile,96.0
+A2090,35-44,39.5,Maharashtra,M,High,17.0,1,tablet,42.0
+A2091,65+,70.0,Maharashtra,F,High,7.0,5,mobile,24.0
+A2092,45-54,49.5,Maharashtra,F,Low,16.0,3,mobile,36.0
+A2093,55-64,59.5,Delhi,F,Low,3.0,6,tablet,30.0
+A2094,45-54,49.5,Kerala,F,Low,8.5,5,tv,48.0
+A2095,35-44,39.5,Tamil Nadu,M,Medium,11.5,4,mobile,72.0
+A2096,65+,70.0,Karnataka,M,Medium,4.5,1,tablet,96.0
+A2097,65+,70.0,Delhi,M,Medium,7.0,4,mobile,12.0
+A2098,18-24,21.0,Tamil Nadu,F,Medium,15.0,5,mobile,12.0
+A2099,45-54,49.5,Delhi,M,Low,5.0,1,mobile,60.0
+A2100,35-44,39.5,Karnataka,F,Low,18.5,2,mobile,60.0
+A2101,25-34,29.5,Delhi,M,Low,13.0,3,tablet,36.0
+A2102,35-44,39.5,Karnataka,M,Low,5.5,4,mobile,30.0
+A2103,65+,70.0,Karnataka,F,Medium,2.0,2,tv,18.0
+A2104,35-44,39.5,Tamil Nadu,F,High,8.5,3,laptop,54.0
+A2105,25-34,29.5,Maharashtra,M,Medium,7.5,5,mobile,6.0
+A2106,18-24,21.0,Tamil Nadu,M,Medium,9.0,3,laptop,60.0
+A2107,55-64,59.5,Kerala,F,Medium,2.0,2,mobile,6.0
+A2108,25-34,29.5,Tamil Nadu,M,Medium,3.5,5,mobile,6.0
+A2109,45-54,49.5,Maharashtra,M,Medium,5.5,2,tv,42.0
+A2110,18-24,21.0,Karnataka,M,High,13.0,4,mobile,84.0
+A2111,45-54,49.5,Maharashtra,M,Medium,12.5,5,laptop,36.0
+A2112,55-64,59.5,Tamil Nadu,F,Low,7.0,5,laptop,24.0
+A2113,35-44,39.5,Kerala,F,Medium,1.0,2,mobile,48.0
+A2114,18-24,21.0,Delhi,M,High,7.0,2,mobile,66.0
+A2115,18-24,21.0,Karnataka,M,Medium,3.5,5,laptop,90.0
+A2116,18-24,21.0,Tamil Nadu,F,Low,14.5,2,mobile,66.0
+A2117,65+,70.0,Delhi,F,Low,7.5,2,tablet,42.0
+A2118,55-64,59.5,Delhi,F,High,10.0,1,mobile,90.0
+A2119,18-24,21.0,Kerala,M,Medium,12.0,4,laptop,96.0
+A2120,25-34,29.5,Delhi,F,Medium,6.0,3,laptop,72.0
+A2121,35-44,39.5,Tamil Nadu,F,High,12.5,2,mobile,72.0
+A2122,65+,70.0,Karnataka,F,Medium,14.0,1,laptop,54.0
+A2123,25-34,29.5,Karnataka,F,High,9.5,4,mobile,18.0
+A2124,25-34,29.5,Tamil Nadu,F,Medium,11.5,3,tv,24.0
+A2125,18-24,21.0,Karnataka,F,High,18.0,4,mobile,6.0
+A2126,25-34,29.5,Karnataka,F,High,11.0,3,tv,30.0
+A2127,25-34,29.5,Tamil Nadu,F,Low,11.0,4,mobile,60.0
+A2128,18-24,21.0,Karnataka,M,Medium,8.5,3,mobile,24.0
+A2129,65+,70.0,Maharashtra,F,High,17.0,2,tv,54.0
+A2130,35-44,39.5,Delhi,F,Low,11.0,3,tv,6.0
+A2131,18-24,21.0,Kerala,M,Low,24.5,2,laptop,60.0
+A2132,45-54,49.5,Maharashtra,M,Medium,12.5,3,tv,66.0
+A2133,45-54,49.5,Tamil Nadu,F,High,6.0,3,tv,48.0
+A2134,55-64,59.5,Maharashtra,M,High,5.5,4,tablet,18.0
+A2135,25-34,29.5,Tamil Nadu,M,High,14.0,1,tv,36.0
+A2136,18-24,21.0,Delhi,F,High,19.0,2,laptop,90.0
+A2137,55-64,59.5,Karnataka,F,Low,11.0,4,laptop,54.0
+A2138,55-64,59.5,Delhi,Other,Medium,4.0,2,tv,90.0
+A2139,55-64,59.5,Karnataka,F,High,15.0,1,tv,24.0
+A2140,45-54,49.5,Delhi,M,Low,22.5,2,mobile,72.0
+A2141,45-54,49.5,Tamil Nadu,F,Low,9.5,2,tv,48.0
+A2142,18-24,21.0,Kerala,F,Low,19.0,4,tablet,6.0
+A2143,45-54,49.5,Maharashtra,F,Low,10.0,3,tablet,24.0
+A2144,18-24,21.0,Kerala,M,Medium,14.0,5,mobile,12.0
+A2145,45-54,49.5,Tamil Nadu,M,Medium,5.5,3,mobile,24.0
+A2146,25-34,29.5,Maharashtra,F,Low,8.0,2,tablet,72.0
+A2147,18-24,21.0,Delhi,F,High,16.0,3,mobile,66.0
+A2148,18-24,21.0,Kerala,M,Low,31.5,3,tv,12.0
+A2149,65+,70.0,Delhi,M,High,10.0,3,mobile,72.0
+A2150,18-24,21.0,Karnataka,M,Medium,8.0,3,tv,66.0
+A2151,35-44,39.5,Karnataka,F,Low,16.5,3,tv,78.0
+A2152,25-34,29.5,Maharashtra,M,Low,18.0,2,mobile,90.0
+A2153,18-24,21.0,Tamil Nadu,M,Medium,23.0,2,mobile,84.0
+A2154,55-64,59.5,Tamil Nadu,F,Medium,4.0,1,laptop,30.0
+A2155,55-64,59.5,Delhi,F,Low,8.0,2,laptop,78.0
+A2156,18-24,21.0,Delhi,M,Low,19.0,2,tv,12.0
+A2157,65+,70.0,Karnataka,M,Low,8.0,1,tv,12.0
+A2158,65+,70.0,Karnataka,M,Low,7.0,3,tablet,42.0
+A2159,45-54,49.5,Delhi,M,High,35.0,4,tv,60.0
+A2160,55-64,59.5,Karnataka,F,Medium,10.0,4,tv,72.0
+A2161,45-54,49.5,Maharashtra,M,High,8.5,2,tv,66.0
+A2162,45-54,49.5,Tamil Nadu,F,Medium,3.0,3,mobile,42.0
+A2163,55-64,59.5,Karnataka,M,Medium,11.0,5,tv,48.0
+A2164,35-44,39.5,Maharashtra,F,Low,12.5,2,laptop,84.0
+A2165,25-34,29.5,Karnataka,F,Medium,4.0,3,mobile,84.0
+A2166,35-44,39.5,Karnataka,F,Low,8.0,2,mobile,66.0
+A2167,55-64,59.5,Kerala,M,High,4.0,3,mobile,66.0
+A2168,18-24,21.0,Kerala,M,Medium,17.5,5,tv,60.0
+A2169,25-34,29.5,Karnataka,F,Medium,10.5,3,tv,30.0
+A2170,25-34,29.5,Karnataka,F,Low,5.0,2,mobile,78.0
+A2171,65+,70.0,Kerala,M,High,6.5,2,mobile,36.0
+A2172,65+,70.0,Maharashtra,M,Low,3.0,4,tv,72.0
+A2173,18-24,21.0,Karnataka,M,Low,19.5,3,tablet,84.0
+A2174,35-44,39.5,Kerala,M,Medium,13.0,5,mobile,78.0
+A2175,45-54,49.5,Maharashtra,M,High,4.0,3,tv,72.0
+A2176,18-24,21.0,Tamil Nadu,F,Medium,31.5,4,tablet,48.0
+A2177,35-44,39.5,Kerala,F,Medium,9.5,1,laptop,60.0
+A2178,45-54,49.5,Kerala,M,Medium,5.0,3,mobile,42.0
+A2179,25-34,29.5,Maharashtra,M,Low,35.5,2,tv,60.0
+A2180,25-34,29.5,Maharashtra,M,Medium,13.0,1,tv,48.0
+A2181,18-24,21.0,Maharashtra,M,Medium,18.5,5,tv,72.0
+A2182,25-34,29.5,Karnataka,F,High,5.5,5,laptop,78.0
+A2183,18-24,21.0,Karnataka,M,Medium,10.0,6,tv,78.0
+A2184,35-44,39.5,Maharashtra,M,Low,6.5,5,mobile,12.0
+A2185,55-64,59.5,Karnataka,F,Medium,9.5,2,laptop,78.0
+A2186,55-64,59.5,Delhi,F,Medium,8.5,4,mobile,12.0
+A2187,45-54,49.5,Kerala,M,Medium,4.0,5,mobile,24.0
+A2188,25-34,29.5,Tamil Nadu,F,High,24.5,2,laptop,54.0
+A2189,35-44,39.5,Maharashtra,M,Low,6.0,5,mobile,54.0
+A2190,35-44,39.5,Karnataka,F,Low,8.5,3,tablet,6.0
+A2191,18-24,21.0,Delhi,M,Low,19.5,6,mobile,36.0
+A2192,18-24,21.0,Maharashtra,F,Medium,9.5,4,mobile,48.0
+A2193,65+,70.0,Kerala,F,Low,6.5,2,mobile,60.0
+A2194,45-54,49.5,Tamil Nadu,F,Medium,17.0,3,tablet,66.0
+A2195,55-64,59.5,Delhi,M,Low,7.0,4,laptop,72.0
+A2196,18-24,21.0,Tamil Nadu,M,Medium,6.5,2,tv,72.0
+A2197,18-24,21.0,Maharashtra,F,Medium,36.5,2,mobile,54.0
+A2198,25-34,29.5,Kerala,M,Medium,16.5,4,mobile,42.0
+A2199,18-24,21.0,Maharashtra,F,High,13.0,4,mobile,30.0
+A2200,45-54,49.5,Kerala,F,Low,6.5,3,laptop,6.0
+A2201,65+,70.0,Tamil Nadu,M,Low,13.0,4,mobile,96.0
+A2202,25-34,29.5,Kerala,M,Medium,7.5,2,tv,12.0
+A2203,25-34,29.5,Delhi,F,Low,14.5,2,tv,48.0
+A2204,45-54,49.5,Delhi,F,Low,10.0,3,tv,0.0
+A2205,18-24,21.0,Karnataka,F,Low,13.5,3,tv,12.0
+A2206,55-64,59.5,Karnataka,M,Medium,8.5,3,mobile,60.0
+A2207,18-24,21.0,Tamil Nadu,Other,Low,13.5,3,tv,36.0
+A2208,65+,70.0,Karnataka,F,Medium,2.5,3,mobile,78.0
+A2209,45-54,49.5,Maharashtra,M,Low,28.5,4,mobile,24.0
+A2210,18-24,21.0,Delhi,F,Low,15.5,4,mobile,84.0
+A2211,35-44,39.5,Maharashtra,F,High,9.0,3,tablet,66.0
+A2212,25-34,29.5,Delhi,M,Low,7.5,2,tv,90.0
+A2213,18-24,21.0,Delhi,M,Low,43.5,2,mobile,18.0
+A2214,65+,70.0,Kerala,M,Medium,14.5,4,mobile,90.0
+A2215,35-44,39.5,Karnataka,F,High,15.0,5,tv,84.0
+A2216,18-24,21.0,Tamil Nadu,F,High,16.0,1,laptop,12.0
+A2217,35-44,39.5,Karnataka,M,Low,13.0,3,mobile,54.0
+A2218,55-64,59.5,Karnataka,F,Medium,4.5,2,mobile,84.0
+A2219,45-54,49.5,Delhi,M,Medium,10.5,2,tablet,90.0
+A2220,65+,70.0,Tamil Nadu,F,Medium,6.5,3,tablet,12.0
+A2221,45-54,49.5,Karnataka,M,Medium,7.5,3,laptop,0.0
+A2222,35-44,39.5,Karnataka,F,Low,26.0,2,mobile,12.0
+A2223,35-44,39.5,Maharashtra,M,Medium,10.5,3,mobile,90.0
+A2224,65+,70.0,Delhi,M,Medium,5.0,1,mobile,36.0
+A2225,25-34,29.5,Maharashtra,F,Low,5.5,3,mobile,48.0
+A2226,25-34,29.5,Karnataka,M,Medium,10.5,2,mobile,48.0
+A2227,18-24,21.0,Maharashtra,M,Low,14.0,3,tv,30.0
+A2228,18-24,21.0,Maharashtra,F,Low,15.5,2,tv,6.0
+A2229,18-24,21.0,Maharashtra,M,High,33.0,2,mobile,66.0
+A2230,55-64,59.5,Karnataka,F,High,3.0,5,tv,30.0
+A2231,65+,70.0,Tamil Nadu,F,Medium,5.5,3,tablet,24.0
+A2232,45-54,49.5,Kerala,F,High,10.5,6,tablet,48.0
+A2233,18-24,21.0,Tamil Nadu,M,Medium,23.0,3,tv,90.0
+A2234,18-24,21.0,Maharashtra,F,Low,24.5,3,tv,78.0
+A2235,45-54,49.5,Tamil Nadu,F,Medium,16.5,4,mobile,72.0
+A2236,18-24,21.0,Karnataka,M,Medium,29.0,4,laptop,60.0
+A2237,55-64,59.5,Maharashtra,M,Medium,18.0,1,mobile,60.0
+A2238,18-24,21.0,Delhi,Other,Medium,8.5,3,tv,66.0
+A2239,25-34,29.5,Maharashtra,M,High,29.0,3,mobile,12.0
+A2240,65+,70.0,Kerala,M,Medium,7.0,3,laptop,18.0
+A2241,35-44,39.5,Kerala,M,Low,5.5,5,tablet,72.0
+A2242,55-64,59.5,Delhi,F,High,5.0,4,laptop,66.0
+A2243,65+,70.0,Maharashtra,M,Low,5.5,3,mobile,90.0
+A2244,55-64,59.5,Delhi,F,Low,5.0,1,laptop,42.0
+A2245,65+,70.0,Tamil Nadu,F,Low,9.5,4,laptop,54.0
+A2246,55-64,59.5,Tamil Nadu,F,Medium,7.5,3,mobile,12.0
+A2247,35-44,39.5,Karnataka,M,High,13.0,4,tv,84.0
+A2248,18-24,21.0,Delhi,M,Low,8.0,2,tv,48.0
+A2249,35-44,39.5,Maharashtra,F,Medium,10.0,4,mobile,12.0
+A2250,55-64,59.5,Karnataka,M,Medium,9.0,6,tv,54.0
+A2251,35-44,39.5,Delhi,F,Low,19.0,2,laptop,30.0
+A2252,45-54,49.5,Maharashtra,M,High,19.5,2,tv,66.0
+A2253,25-34,29.5,Kerala,M,Low,8.5,5,laptop,0.0
+A2254,25-34,29.5,Delhi,M,High,6.0,1,mobile,66.0
+A2255,18-24,21.0,Delhi,M,Medium,19.5,3,tv,72.0
+A2256,18-24,21.0,Tamil Nadu,M,Medium,41.5,2,tv,78.0
+A2257,18-24,21.0,Karnataka,F,Medium,26.0,2,tv,72.0
+A2258,65+,70.0,Maharashtra,F,Low,6.5,3,laptop,60.0
+A2259,25-34,29.5,Kerala,M,Low,14.5,3,laptop,6.0
+A2260,18-24,21.0,Karnataka,F,Medium,13.5,2,mobile,84.0
+A2261,65+,70.0,Maharashtra,M,Medium,5.0,4,tv,90.0
+A2262,45-54,49.5,Maharashtra,M,Low,7.0,1,tv,72.0
+A2263,18-24,21.0,Delhi,M,Low,26.5,3,mobile,84.0
+A2264,25-34,29.5,Delhi,F,Low,6.5,2,tv,18.0
+A2265,18-24,21.0,Karnataka,F,High,19.0,4,mobile,48.0
+A2266,25-34,29.5,Delhi,M,Medium,26.0,4,tablet,90.0
+A2267,18-24,21.0,Karnataka,M,Medium,7.0,3,mobile,72.0
+A2268,35-44,39.5,Tamil Nadu,F,High,38.5,4,tablet,48.0
+A2269,18-24,21.0,Delhi,F,Medium,8.0,3,mobile,72.0
+A2270,18-24,21.0,Maharashtra,M,Medium,10.0,4,tablet,60.0
+A2271,65+,70.0,Maharashtra,M,Medium,7.0,2,tv,66.0
+A2272,45-54,49.5,Karnataka,M,Low,11.5,3,mobile,42.0
+A2273,25-34,29.5,Maharashtra,F,Medium,10.0,4,mobile,54.0
+A2274,25-34,29.5,Karnataka,M,Low,25.5,5,laptop,18.0
+A2275,35-44,39.5,Maharashtra,F,Medium,5.5,3,mobile,84.0
+A2276,35-44,39.5,Karnataka,F,Low,14.5,2,tv,60.0
+A2277,18-24,21.0,Karnataka,F,Low,31.0,4,tv,84.0
+A2278,65+,70.0,Delhi,Other,High,4.0,4,tv,66.0
+A2279,18-24,21.0,Delhi,M,Medium,15.5,3,mobile,42.0
+A2280,35-44,39.5,Delhi,M,Low,15.0,5,tv,84.0
+A2281,25-34,29.5,Kerala,M,Low,9.5,4,mobile,36.0
+A2282,55-64,59.5,Maharashtra,Other,Low,27.0,5,mobile,60.0
+A2283,18-24,21.0,Kerala,F,High,17.0,4,laptop,96.0
+A2284,18-24,21.0,Delhi,F,Medium,18.5,2,tablet,6.0
+A2285,45-54,49.5,Maharashtra,M,Medium,12.5,2,mobile,6.0
+A2286,65+,70.0,Karnataka,F,Medium,13.5,3,tv,6.0
+A2287,35-44,39.5,Delhi,F,Medium,4.5,2,mobile,60.0
+A2288,25-34,29.5,Karnataka,F,Medium,7.0,3,mobile,24.0
+A2289,18-24,21.0,Maharashtra,F,High,14.5,2,tv,90.0
+A2290,18-24,21.0,Delhi,F,Medium,37.0,1,mobile,78.0
+A2291,55-64,59.5,Kerala,M,Medium,9.5,1,tablet,84.0
+A2292,45-54,49.5,Maharashtra,F,Low,13.5,2,mobile,60.0
+A2293,18-24,21.0,Karnataka,M,Low,15.0,3,laptop,36.0
+A2294,55-64,59.5,Tamil Nadu,F,Medium,6.0,4,tv,54.0
+A2295,25-34,29.5,Tamil Nadu,M,High,9.5,2,tablet,72.0
+A2296,25-34,29.5,Delhi,F,Low,9.0,5,mobile,18.0
+A2297,35-44,39.5,Karnataka,Other,Medium,5.5,5,laptop,78.0
+A2298,18-24,21.0,Kerala,M,Low,9.0,1,mobile,90.0
+A2299,25-34,29.5,Maharashtra,F,Medium,16.0,1,tablet,18.0
+A2300,45-54,49.5,Delhi,F,Low,9.0,4,tv,72.0
+A2301,45-54,49.5,Delhi,M,High,13.0,5,mobile,54.0
+A2302,45-54,49.5,Delhi,M,Medium,9.0,5,laptop,60.0
+A2303,55-64,59.5,Maharashtra,M,High,6.0,5,tv,18.0
+A2304,35-44,39.5,Kerala,F,Low,9.5,4,tv,78.0
+A2305,18-24,21.0,Maharashtra,M,Medium,33.5,2,mobile,24.0
+A2306,18-24,21.0,Maharashtra,F,Medium,11.0,3,mobile,12.0
+A2307,25-34,29.5,Maharashtra,F,Medium,4.0,2,laptop,12.0
+A2308,35-44,39.5,Delhi,F,Low,2.0,3,tv,6.0
+A2309,55-64,59.5,Karnataka,F,Medium,7.5,4,mobile,48.0
+A2310,55-64,59.5,Tamil Nadu,M,Medium,2.5,2,laptop,6.0
+A2311,35-44,39.5,Tamil Nadu,F,Medium,12.5,4,mobile,60.0
+A2312,45-54,49.5,Delhi,M,Medium,4.5,1,mobile,30.0
+A2313,55-64,59.5,Kerala,F,Medium,9.5,2,tablet,12.0
+A2314,45-54,49.5,Kerala,M,Medium,8.0,1,mobile,36.0
+A2315,35-44,39.5,Karnataka,M,Low,10.5,3,mobile,6.0
+A2316,45-54,49.5,Tamil Nadu,F,High,5.5,4,laptop,24.0
+A2317,25-34,29.5,Delhi,F,Medium,8.5,1,laptop,18.0
+A2318,65+,70.0,Maharashtra,M,High,2.5,4,mobile,96.0
+A2319,35-44,39.5,Karnataka,F,Low,5.5,5,laptop,66.0
+A2320,35-44,39.5,Delhi,M,Medium,14.5,2,mobile,48.0
+A2321,18-24,21.0,Kerala,M,Medium,16.0,3,tablet,48.0
+A2322,18-24,21.0,Maharashtra,M,Low,15.0,3,tv,30.0
+A2323,45-54,49.5,Karnataka,F,Medium,7.5,4,tablet,60.0
+A2324,25-34,29.5,Maharashtra,M,Medium,15.0,3,tablet,18.0
+A2325,35-44,39.5,Tamil Nadu,F,High,13.0,2,mobile,30.0
+A2326,45-54,49.5,Maharashtra,M,Low,12.5,5,laptop,42.0
+A2327,18-24,21.0,Delhi,M,Medium,52.5,5,mobile,36.0
+A2328,18-24,21.0,Tamil Nadu,F,Medium,5.0,1,tv,72.0
+A2329,35-44,39.5,Kerala,F,Medium,18.0,4,tablet,96.0
+A2330,65+,70.0,Maharashtra,F,High,7.5,4,laptop,84.0
+A2331,55-64,59.5,Karnataka,F,Low,3.5,1,mobile,30.0
+A2332,45-54,49.5,Kerala,M,Medium,6.0,5,tv,54.0
+A2333,25-34,29.5,Delhi,M,Medium,25.0,3,tv,36.0
+A2334,45-54,49.5,Delhi,F,Low,10.0,1,tablet,48.0
+A2335,25-34,29.5,Kerala,F,Medium,21.0,1,mobile,48.0
+A2336,45-54,49.5,Karnataka,M,High,11.0,4,mobile,12.0
+A2337,55-64,59.5,Maharashtra,F,High,13.5,2,tv,78.0
+A2338,18-24,21.0,Karnataka,M,Medium,8.0,6,tablet,0.0
+A2339,65+,70.0,Maharashtra,F,Medium,10.5,3,mobile,42.0
+A2340,25-34,29.5,Delhi,F,Medium,10.0,4,mobile,48.0
+A2341,18-24,21.0,Karnataka,F,Medium,9.5,6,tv,0.0
+A2342,18-24,21.0,Karnataka,M,Medium,29.0,3,tv,84.0
+A2343,35-44,39.5,Kerala,M,Low,12.0,5,mobile,60.0
+A2344,35-44,39.5,Kerala,F,Low,6.0,2,laptop,60.0
+A2345,18-24,21.0,Delhi,F,Low,23.5,5,mobile,60.0
+A2346,25-34,29.5,Tamil Nadu,M,High,10.5,3,tv,78.0
+A2347,65+,70.0,Delhi,F,Medium,3.5,2,tv,84.0
+A2348,65+,70.0,Delhi,Other,Medium,4.0,5,mobile,30.0
+A2349,35-44,39.5,Maharashtra,F,Low,8.0,3,mobile,66.0
+A2350,25-34,29.5,Maharashtra,F,Medium,20.0,6,mobile,60.0
+A2351,45-54,49.5,Karnataka,M,Low,18.0,2,mobile,12.0
+A2352,45-54,49.5,Kerala,M,Low,10.5,3,mobile,66.0
+A2353,18-24,21.0,Karnataka,M,Medium,14.0,2,laptop,24.0
+A2354,45-54,49.5,Maharashtra,M,High,8.0,2,mobile,42.0
+A2355,35-44,39.5,Delhi,F,Low,7.5,2,mobile,90.0
+A2356,55-64,59.5,Karnataka,F,Medium,8.0,2,mobile,18.0
+A2357,35-44,39.5,Delhi,M,Medium,11.0,4,mobile,60.0
+A2358,18-24,21.0,Karnataka,M,Low,18.0,4,tv,66.0
+A2359,18-24,21.0,Kerala,F,Medium,16.5,2,tv,54.0
+A2360,45-54,49.5,Kerala,F,Medium,10.5,4,mobile,90.0
+A2361,18-24,21.0,Maharashtra,M,Low,10.5,5,mobile,54.0
+A2362,45-54,49.5,Maharashtra,M,High,18.5,2,mobile,66.0
+A2363,25-34,29.5,Tamil Nadu,M,Medium,18.0,2,mobile,78.0
+A2364,45-54,49.5,Maharashtra,F,High,5.5,3,tv,24.0
+A2365,25-34,29.5,Delhi,M,High,7.0,4,tv,36.0
+A2366,35-44,39.5,Tamil Nadu,M,Medium,8.0,2,laptop,42.0
+A2367,18-24,21.0,Maharashtra,F,Medium,19.0,1,laptop,84.0
+A2368,65+,70.0,Tamil Nadu,F,High,5.5,3,mobile,90.0
+A2369,18-24,21.0,Tamil Nadu,M,High,6.5,3,laptop,66.0
+A2370,55-64,59.5,Tamil Nadu,F,Medium,7.5,3,mobile,18.0
+A2371,45-54,49.5,Delhi,F,Low,9.5,2,tv,30.0
+A2372,18-24,21.0,Kerala,M,Medium,12.5,2,mobile,48.0
+A2373,25-34,29.5,Delhi,F,Low,25.5,2,laptop,42.0
+A2374,65+,70.0,Maharashtra,M,Low,8.0,1,mobile,90.0
+A2375,25-34,29.5,Kerala,F,Medium,13.0,2,tv,24.0
+A2376,18-24,21.0,Kerala,M,High,5.5,2,mobile,66.0
+A2377,35-44,39.5,Karnataka,M,Medium,6.0,1,laptop,60.0
+A2378,18-24,21.0,Maharashtra,M,Low,18.0,5,tv,30.0
+A2379,45-54,49.5,Tamil Nadu,M,Low,2.0,6,tv,18.0
+A2380,18-24,21.0,Maharashtra,M,High,12.0,1,mobile,84.0
+A2381,18-24,21.0,Karnataka,M,High,14.5,4,laptop,78.0
+A2382,35-44,39.5,Tamil Nadu,Other,Low,6.5,5,mobile,0.0
+A2383,55-64,59.5,Maharashtra,M,Medium,13.0,2,laptop,54.0
+A2384,55-64,59.5,Kerala,F,Low,6.0,4,mobile,6.0
+A2385,25-34,29.5,Maharashtra,F,Low,8.0,3,laptop,96.0
+A2386,18-24,21.0,Maharashtra,M,Low,14.0,2,tablet,84.0
+A2387,45-54,49.5,Maharashtra,F,Low,16.0,4,mobile,72.0
+A2388,25-34,29.5,Delhi,F,Medium,32.0,1,laptop,54.0
+A2389,18-24,21.0,Karnataka,F,High,16.0,4,tv,0.0
+A2390,25-34,29.5,Karnataka,F,Medium,13.0,3,tv,12.0
+A2391,65+,70.0,Karnataka,M,Low,9.5,1,mobile,90.0
+A2392,18-24,21.0,Tamil Nadu,M,Medium,21.0,3,tv,60.0
+A2393,45-54,49.5,Delhi,F,Low,35.5,3,mobile,42.0
+A2394,65+,70.0,Maharashtra,F,Medium,7.5,2,laptop,60.0
+A2395,45-54,49.5,Karnataka,M,High,20.5,2,tv,48.0
+A2396,18-24,21.0,Maharashtra,F,Low,8.0,3,mobile,54.0
+A2397,25-34,29.5,Tamil Nadu,M,Low,26.0,3,laptop,96.0
+A2398,65+,70.0,Tamil Nadu,F,Low,7.5,1,tv,78.0
+A2399,45-54,49.5,Delhi,M,Low,15.5,3,tv,48.0
+A2400,55-64,59.5,Kerala,M,Medium,12.5,2,mobile,48.0
+A2401,25-34,29.5,Maharashtra,F,Medium,20.5,2,mobile,72.0
+A2402,45-54,49.5,Delhi,F,High,14.5,2,tv,72.0
+A2403,18-24,21.0,Maharashtra,F,Medium,32.5,5,tablet,12.0
+A2404,45-54,49.5,Karnataka,F,Low,28.0,1,mobile,42.0
+A2405,45-54,49.5,Karnataka,M,Medium,5.0,4,tv,24.0
+A2406,45-54,49.5,Maharashtra,M,High,14.5,3,mobile,90.0
+A2407,18-24,21.0,Karnataka,F,Medium,14.5,6,tv,36.0
+A2408,25-34,29.5,Karnataka,F,High,4.0,1,mobile,30.0
+A2409,55-64,59.5,Kerala,M,Medium,8.5,2,tv,78.0
+A2410,45-54,49.5,Delhi,M,Low,12.0,4,tv,42.0
+A2411,18-24,21.0,Tamil Nadu,M,High,26.0,1,tv,48.0
+A2412,18-24,21.0,Kerala,M,Low,11.5,3,laptop,36.0
+A2413,45-54,49.5,Delhi,F,High,16.5,2,tv,60.0
+A2414,18-24,21.0,Maharashtra,F,Medium,14.0,3,laptop,90.0
+A2415,35-44,39.5,Delhi,F,Medium,5.5,4,mobile,78.0
+A2416,25-34,29.5,Maharashtra,M,Medium,17.0,3,laptop,60.0
+A2417,18-24,21.0,Maharashtra,M,Low,38.0,4,mobile,6.0
+A2418,45-54,49.5,Kerala,M,Medium,3.5,1,mobile,48.0
+A2419,18-24,21.0,Karnataka,M,High,22.0,1,tv,72.0
+A2420,25-34,29.5,Kerala,F,Low,9.5,1,mobile,48.0
+A2421,25-34,29.5,Delhi,F,Low,24.0,2,tv,18.0
+A2422,65+,70.0,Karnataka,F,High,10.0,4,tv,6.0
+A2423,18-24,21.0,Maharashtra,M,Medium,26.5,6,tv,84.0
+A2424,18-24,21.0,Tamil Nadu,M,Medium,27.5,6,tv,72.0
+A2425,55-64,59.5,Delhi,M,Medium,9.5,3,tv,42.0
+A2426,18-24,21.0,Maharashtra,M,High,18.5,3,mobile,78.0
+A2427,25-34,29.5,Kerala,F,Medium,10.5,3,mobile,24.0
+A2428,18-24,21.0,Kerala,M,High,28.5,2,tablet,48.0
+A2429,65+,70.0,Karnataka,M,Low,7.5,2,mobile,48.0
+A2430,25-34,29.5,Karnataka,F,Low,34.0,4,laptop,72.0
+A2431,25-34,29.5,Tamil Nadu,F,Low,18.0,2,mobile,78.0
+A2432,65+,70.0,Karnataka,M,High,6.0,2,laptop,42.0
+A2433,65+,70.0,Delhi,M,Medium,7.5,6,mobile,0.0
+A2434,18-24,21.0,Tamil Nadu,M,Medium,22.0,1,mobile,24.0
+A2435,45-54,49.5,Kerala,F,Medium,11.5,2,tv,66.0
+A2436,25-34,29.5,Karnataka,M,High,8.5,1,tv,84.0
+A2437,25-34,29.5,Delhi,M,Medium,39.5,1,tv,72.0
+A2438,18-24,21.0,Maharashtra,F,Medium,27.0,4,tv,12.0
+A2439,35-44,39.5,Maharashtra,M,Medium,3.5,4,mobile,60.0
+A2440,18-24,21.0,Maharashtra,M,High,24.5,3,mobile,84.0
+A2441,45-54,49.5,Maharashtra,M,Medium,4.5,3,tv,60.0
+A2442,18-24,21.0,Tamil Nadu,F,Low,23.0,4,mobile,12.0
+A2443,55-64,59.5,Delhi,F,Medium,6.5,2,mobile,78.0
+A2444,25-34,29.5,Delhi,M,Medium,18.0,5,tv,54.0
+A2445,18-24,21.0,Delhi,M,Low,19.0,3,tv,24.0
+A2446,35-44,39.5,Kerala,F,Low,6.5,3,mobile,72.0
+A2447,25-34,29.5,Karnataka,F,Low,37.5,2,laptop,84.0
+A2448,35-44,39.5,Maharashtra,F,Low,3.0,3,tablet,12.0
+A2449,55-64,59.5,Karnataka,M,Medium,5.5,4,laptop,66.0
+A2450,18-24,21.0,Maharashtra,M,High,12.0,1,mobile,54.0
+A2451,25-34,29.5,Maharashtra,M,High,16.0,5,mobile,18.0
+A2452,18-24,21.0,Tamil Nadu,F,Medium,18.5,3,tv,24.0
+A2453,45-54,49.5,Maharashtra,M,Low,7.0,6,tablet,84.0
+A2454,18-24,21.0,Maharashtra,M,Low,25.0,4,laptop,36.0
+A2455,35-44,39.5,Delhi,M,High,8.0,4,mobile,84.0
+A2456,35-44,39.5,Delhi,F,Low,19.5,3,tv,48.0
+A2457,35-44,39.5,Karnataka,M,High,4.0,4,mobile,84.0
+A2458,55-64,59.5,Tamil Nadu,F,Medium,12.5,4,mobile,42.0
+A2459,35-44,39.5,Maharashtra,F,Low,14.0,3,mobile,60.0
+A2460,25-34,29.5,Kerala,F,Low,21.0,6,mobile,24.0
+A2461,25-34,29.5,Kerala,M,High,21.5,1,mobile,30.0
+A2462,65+,70.0,Maharashtra,F,Low,3.0,5,mobile,84.0
+A2463,18-24,21.0,Maharashtra,M,Medium,12.0,4,mobile,42.0
+A2464,25-34,29.5,Karnataka,M,Medium,14.5,3,tv,60.0
+A2465,18-24,21.0,Karnataka,F,Low,17.5,2,tablet,54.0
+A2466,65+,70.0,Delhi,M,Low,9.0,3,mobile,72.0
+A2467,18-24,21.0,Kerala,M,Medium,9.5,3,tv,36.0
+A2468,18-24,21.0,Tamil Nadu,M,Medium,7.5,3,mobile,36.0
+A2469,25-34,29.5,Maharashtra,M,Medium,10.5,6,mobile,48.0
+A2470,45-54,49.5,Maharashtra,M,Medium,3.5,3,mobile,48.0
+A2471,55-64,59.5,Maharashtra,F,Low,3.5,2,mobile,24.0
+A2472,55-64,59.5,Maharashtra,M,Low,6.0,4,mobile,72.0
+A2473,18-24,21.0,Maharashtra,M,Low,18.0,1,mobile,60.0
+A2474,18-24,21.0,Maharashtra,M,High,17.5,2,mobile,36.0
+A2475,45-54,49.5,Kerala,M,Medium,17.5,4,mobile,36.0
+A2476,35-44,39.5,Tamil Nadu,F,High,10.5,1,mobile,24.0
+A2477,65+,70.0,Karnataka,F,Medium,19.0,4,tablet,12.0
+A2478,45-54,49.5,Maharashtra,M,Low,5.5,5,tablet,24.0
+A2479,25-34,29.5,Delhi,F,High,12.5,1,tv,60.0
+A2480,65+,70.0,Delhi,F,High,7.5,3,tv,84.0
+A2481,25-34,29.5,Tamil Nadu,M,Medium,23.5,3,mobile,12.0
+A2482,18-24,21.0,Karnataka,M,Medium,26.0,1,tablet,0.0
+A2483,25-34,29.5,Delhi,F,Medium,9.5,5,mobile,12.0
+A2484,45-54,49.5,Tamil Nadu,M,Medium,11.0,2,tv,72.0
+A2485,65+,70.0,Maharashtra,M,Low,10.0,6,mobile,12.0
+A2486,18-24,21.0,Maharashtra,F,High,15.5,2,laptop,24.0
+A2487,35-44,39.5,Tamil Nadu,M,High,26.0,3,mobile,78.0
+A2488,45-54,49.5,Delhi,F,Medium,5.0,4,tv,96.0
+A2489,18-24,21.0,Karnataka,M,Low,6.5,1,mobile,60.0
+A2490,18-24,21.0,Tamil Nadu,F,High,8.5,3,mobile,6.0
+A2491,55-64,59.5,Kerala,F,Low,6.5,2,mobile,12.0
+A2492,45-54,49.5,Maharashtra,F,Medium,7.0,5,tablet,66.0
+A2493,18-24,21.0,Maharashtra,F,Medium,9.5,2,mobile,60.0
+A2494,25-34,29.5,Karnataka,F,High,31.0,2,mobile,72.0
+A2495,18-24,21.0,Delhi,M,Low,39.0,5,tv,36.0
+A2496,65+,70.0,Karnataka,M,High,5.5,4,mobile,36.0
+A2497,65+,70.0,Tamil Nadu,M,Low,8.5,2,tv,18.0
+A2498,25-34,29.5,Karnataka,M,Medium,20.0,5,mobile,18.0
+A2499,18-24,21.0,Karnataka,F,Medium,50.0,3,mobile,78.0
